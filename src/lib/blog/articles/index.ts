@@ -1,7 +1,4 @@
-import type { BlogPost, BlogPostSummary } from "../types";
-import { legacyPosts } from "./legacy";
-import { toPostSummary } from "../types";
-
+// Auto-generated batch imports
 import { batch01 } from "./batch-01-hooks";
 import { batch02 } from "./batch-02-retention";
 import { batch03 } from "./batch-03-storytelling";
@@ -470,9 +467,208 @@ import { batch477 } from "./batch-477-content-gap-analysis";
 import { batch478 } from "./batch-478-predictive-analytics";
 import { batch479 } from "./batch-479-a-b-testing-framework";
 import { batch480 } from "./batch-480-custom-reports";
+import { batch481 } from "./batch-481-automation-workflow";
+import { batch482 } from "./batch-482-batch-production";
+import { batch483 } from "./batch-483-content-repurposing-system";
+import { batch484 } from "./batch-484-multi-platform-strategy";
+import { batch485 } from "./batch-485-ai-content-pipeline";
+import { batch486 } from "./batch-486-template-systems";
+import { batch487 } from "./batch-487-sop-creation";
+import { batch488 } from "./batch-488-team-management";
+import { batch489 } from "./batch-489-quality-control";
+import { batch490 } from "./batch-490-automation-tools-review";
+import { batch491 } from "./batch-491-personal-brand-youtube";
+import { batch492 } from "./batch-492-expert-positioning";
+import { batch493 } from "./batch-493-speaking-media";
+import { batch494 } from "./batch-494-book-deal-from-channel";
+import { batch495 } from "./batch-495-course-creation";
+import { batch496 } from "./batch-496-coaching-consulting";
+import { batch497 } from "./batch-497-community-building";
+import { batch498 } from "./batch-498-email-list-building";
+import { batch499 } from "./batch-499-personal-website";
+import { batch500 } from "./batch-500-media-kit";
+import { batch501 } from "./batch-501-retention-curve-analysis";
+import { batch502 } from "./batch-502-hook-optimization";
+import { batch503 } from "./batch-503-pattern-interrupts";
+import { batch504 } from "./batch-504-storytelling-psychology";
+import { batch505 } from "./batch-505-curiosity-gaps";
+import { batch506 } from "./batch-506-viewer-identity";
+import { batch507 } from "./batch-507-dopamine-pacing";
+import { batch508 } from "./batch-508-social-proof-in-video";
+import { batch509 } from "./batch-509-end-screen-optimization";
+import { batch510 } from "./batch-510-retention-benchmarks";
+import { batch511 } from "./batch-511-shorts-series-strategy";
+import { batch512 } from "./batch-512-shorts-remix-response";
+import { batch513 } from "./batch-513-shorts-live";
+import { batch514 } from "./batch-514-shorts-ads";
+import { batch515 } from "./batch-515-shorts-seo";
+import { batch516 } from "./batch-516-shorts-to-community";
+import { batch517 } from "./batch-517-shorts-analytics-deep";
+import { batch518 } from "./batch-518-shorts-trends-forecasting";
+import { batch519 } from "./batch-519-shorts-monetization-advanced";
+import { batch520 } from "./batch-520-shorts-repurposing";
+import { batch521 } from "./batch-521-livestream-setup";
+import { batch522 } from "./batch-522-livestream-content";
+import { batch523 } from "./batch-523-livestream-retention";
+import { batch524 } from "./batch-524-livestream-monetization";
+import { batch525 } from "./batch-525-livestream-to-video";
+import { batch526 } from "./batch-526-livestream-scheduling";
+import { batch527 } from "./batch-527-livestream-collabs";
+import { batch528 } from "./batch-528-livestream-tech";
+import { batch529 } from "./batch-529-livestream-analytics";
+import { batch530 } from "./batch-530-livestream-growth";
+import { batch531 } from "./batch-531-youtube-ads-basics";
+import { batch532 } from "./batch-532-ad-targeting";
+import { batch533 } from "./batch-533-ad-creative";
+import { batch534 } from "./batch-534-ad-budget";
+import { batch535 } from "./batch-535-channel-growth-ads";
+import { batch536 } from "./batch-536-video-action-campaigns";
+import { batch537 } from "./batch-537-shorts-ads";
+import { batch538 } from "./batch-538-ad-analytics";
+import { batch539 } from "./batch-539-ad-compliance";
+import { batch540 } from "./batch-540-organic-paid";
+import { batch541 } from "./batch-541-global-strategy";
+import { batch542 } from "./batch-542-translation";
+import { batch543 } from "./batch-543-multi-language-channel";
+import { batch544 } from "./batch-544-localization";
+import { batch545 } from "./batch-545-international-seo";
+import { batch546 } from "./batch-546-currency-payments";
+import { batch547 } from "./batch-547-time-zones";
+import { batch548 } from "./batch-548-cultural-nuances";
+import { batch549 } from "./batch-549-regional-platforms";
+import { batch550 } from "./batch-550-case-studies-global";
+import { batch551 } from "./batch-551-creator-burnout";
+import { batch552 } from "./batch-552-work-life-balance";
+import { batch553 } from "./batch-553-creative-block";
+import { batch554 } from "./batch-554-imposter-syndrome";
+import { batch555 } from "./batch-555-hate-criticism";
+import { batch556 } from "./batch-556-algorithm-anxiety";
+import { batch557 } from "./batch-557-physical-health";
+import { batch558 } from "./batch-558-financial-stability";
+import { batch559 } from "./batch-559-long-term-career";
+import { batch560 } from "./batch-560-support-systems";
+import { batch561 } from "./batch-561-copyright-basics";
+import { batch562 } from "./batch-562-music-licensing";
+import { batch563 } from "./batch-563-fair-use-deep";
+import { batch564 } from "./batch-564-contracts";
+import { batch565 } from "./batch-565-ftc-disclosure";
+import { batch566 } from "./batch-566-privacy-data";
+import { batch567 } from "./batch-567-child-safety";
+import { batch568 } from "./batch-568-defamation";
+import { batch569 } from "./batch-569-platform-policy";
+import { batch570 } from "./batch-570-business-entity";
+import { batch571 } from "./batch-571-ai-video-generation";
+import { batch572 } from "./batch-572-ai-avatars";
+import { batch573 } from "./batch-573-ai-voice-cloning";
+import { batch574 } from "./batch-574-virtual-production";
+import { batch575 } from "./batch-575-ar-vr-content";
+import { batch576 } from "./batch-576-web3-creators";
+import { batch577 } from "./batch-577-ai-analytics";
+import { batch578 } from "./batch-578-automated-channels";
+import { batch579 } from "./batch-579-platform-diversification";
+import { batch580 } from "./batch-580-future-trends";
+import { batch581 } from "./batch-581-course-channel";
+import { batch582 } from "./batch-582-tutorial-structure";
+import { batch583 } from "./batch-583-certification";
+import { batch584 } from "./batch-584-student-engagement";
+import { batch585 } from "./batch-585-visual-learning";
+import { batch586 } from "./batch-586-assessment-video";
+import { batch587 } from "./batch-587-series-curriculum";
+import { batch588 } from "./batch-588-monetize-education";
+import { batch589 } from "./batch-589-niche-education";
+import { batch590 } from "./batch-590-education-case-studies";
+import { batch591 } from "./batch-591-review-channel";
+import { batch592 } from "./batch-592-review-structure";
+import { batch593 } from "./batch-593-affiliate-tech";
+import { batch594 } from "./batch-594-early-access";
+import { batch595 } from "./batch-595-benchmarking";
+import { batch596 } from "./batch-596-long-term-review";
+import { batch597 } from "./batch-597-budget-vs-premium";
+import { batch598 } from "./batch-598-software-review";
+import { batch599 } from "./batch-599-gaming-hardware";
+import { batch600 } from "./batch-600-tech-news";
+import { batch601 } from "./batch-601-finance-channel";
+import { batch602 } from "./batch-602-explainer-finance";
+import { batch603 } from "./batch-603-investment-analysis";
+import { batch604 } from "./batch-604-trading-content";
+import { batch605 } from "./batch-605-finance-compliance";
+import { batch606 } from "./batch-606-business-case-study";
+import { batch607 } from "./batch-607-entrepreneurship";
+import { batch608 } from "./batch-608-side-hustle";
+import { batch609 } from "./batch-609-career-finance";
+import { batch610 } from "./batch-610-wealth-building";
+import { batch611 } from "./batch-611-fitness-channel";
+import { batch612 } from "./batch-612-workout-structure";
+import { batch613 } from "./batch-613-nutrition-content";
+import { batch614 } from "./batch-614-mental-health";
+import { batch615 } from "./batch-615-medical-education";
+import { batch616 } from "./batch-616-fitness-compliance";
+import { batch617 } from "./batch-617-transformation";
+import { batch618 } from "./batch-618-equipment-review";
+import { batch619 } from "./batch-619-coaching-business";
+import { batch620 } from "./batch-620-wellness-trends";
+import { batch621 } from "./batch-621-art-channel";
+import { batch622 } from "./batch-622-process-video";
+import { batch623 } from "./batch-623-tutorial-art";
+import { batch624 } from "./batch-624-craft-channel";
+import { batch625 } from "./batch-625-woodworking";
+import { batch626 } from "./batch-626-music-channel";
+import { batch627 } from "./batch-627-photography";
+import { batch628 } from "./batch-628-writing-channel";
+import { batch629 } from "./batch-629-collectibles";
+import { batch630 } from "./batch-630-maker-channel";
+import { batch631 } from "./batch-631-data-studio-looker";
+import { batch632 } from "./batch-632-bigquery-youtube";
+import { batch633 } from "./batch-633-cohort-analysis";
+import { batch634 } from "./batch-634-attribution";
+import { batch635 } from "./batch-635-ltv-modeling";
+import { batch636 } from "./batch-636-churn-prediction";
+import { batch637 } from "./batch-637-content-roi";
+import { batch638 } from "./batch-638-competitive-intel";
+import { batch639 } from "./batch-639-forecasting";
+import { batch640 } from "./batch-640-executive-dashboards";
+import { batch641 } from "./batch-641-community-tab";
+import { batch642 } from "./batch-642-comment-strategy";
+import { batch643 } from "./batch-643-superfans";
+import { batch644 } from "./batch-644-live-chat";
+import { batch645 } from "./batch-645-membership";
+import { batch646 } from "./batch-646-discord";
+import { batch647 } from "./batch-647-events";
+import { batch648 } from "./batch-648-ugc";
+import { batch649 } from "./batch-649-feedback-loops";
+import { batch650 } from "./batch-650-crisis-management";
+import { batch651 } from "./batch-651-camera-mastery";
+import { batch652 } from "./batch-652-lighting-mastery";
+import { batch653 } from "./batch-653-audio-mastery";
+import { batch654 } from "./batch-654-color-grading";
+import { batch655 } from "./batch-655-editing-mastery";
+import { batch656 } from "./batch-656-motion-graphics";
+import { batch657 } from "./batch-657-vfx-basics";
+import { batch658 } from "./batch-658-delivery-specs";
+import { batch659 } from "./batch-659-archive-backup";
+import { batch660 } from "./batch-660-gear-guides";
+import { batch661 } from "./batch-661-new-features";
+import { batch662 } from "./batch-662-shorts-features";
+import { batch663 } from "./batch-663-analytics-features";
+import { batch664 } from "./batch-664-monetization-features";
+import { batch665 } from "./batch-665-mobile-app";
+import { batch666 } from "./batch-666-api-developers";
+import { batch667 } from "./batch-667-brandconnect";
+import { batch668 } from "./batch-668-shopping";
+import { batch669 } from "./batch-669-courses";
+import { batch670 } from "./batch-670-experiments";
+import { batch671 } from "./batch-671-creator-economy-trends";
+import { batch672 } from "./batch-672-platform-economics";
+import { batch673 } from "./batch-673-industry-reports";
+import { batch674 } from "./batch-674-policy-impact";
+import { batch675 } from "./batch-675-unionization";
+import { batch676 } from "./batch-676-investment";
+import { batch677 } from "./batch-677-tools-market";
+import { batch678 } from "./batch-678-education-market";
+import { batch679 } from "./batch-679-global-markets";
+import { batch680 } from "./batch-680-future-of-work";
 
-export const posts: BlogPost[] = [
-  ...legacyPosts,
+export const allPosts = [
   ...batch01,
   ...batch02,
   ...batch03,
@@ -941,45 +1137,204 @@ export const posts: BlogPost[] = [
   ...batch478,
   ...batch479,
   ...batch480,
+  ...batch481,
+  ...batch482,
+  ...batch483,
+  ...batch484,
+  ...batch485,
+  ...batch486,
+  ...batch487,
+  ...batch488,
+  ...batch489,
+  ...batch490,
+  ...batch491,
+  ...batch492,
+  ...batch493,
+  ...batch494,
+  ...batch495,
+  ...batch496,
+  ...batch497,
+  ...batch498,
+  ...batch499,
+  ...batch500,
+  ...batch501,
+  ...batch502,
+  ...batch503,
+  ...batch504,
+  ...batch505,
+  ...batch506,
+  ...batch507,
+  ...batch508,
+  ...batch509,
+  ...batch510,
+  ...batch511,
+  ...batch512,
+  ...batch513,
+  ...batch514,
+  ...batch515,
+  ...batch516,
+  ...batch517,
+  ...batch518,
+  ...batch519,
+  ...batch520,
+  ...batch521,
+  ...batch522,
+  ...batch523,
+  ...batch524,
+  ...batch525,
+  ...batch526,
+  ...batch527,
+  ...batch528,
+  ...batch529,
+  ...batch530,
+  ...batch531,
+  ...batch532,
+  ...batch533,
+  ...batch534,
+  ...batch535,
+  ...batch536,
+  ...batch537,
+  ...batch538,
+  ...batch539,
+  ...batch540,
+  ...batch541,
+  ...batch542,
+  ...batch543,
+  ...batch544,
+  ...batch545,
+  ...batch546,
+  ...batch547,
+  ...batch548,
+  ...batch549,
+  ...batch550,
+  ...batch551,
+  ...batch552,
+  ...batch553,
+  ...batch554,
+  ...batch555,
+  ...batch556,
+  ...batch557,
+  ...batch558,
+  ...batch559,
+  ...batch560,
+  ...batch561,
+  ...batch562,
+  ...batch563,
+  ...batch564,
+  ...batch565,
+  ...batch566,
+  ...batch567,
+  ...batch568,
+  ...batch569,
+  ...batch570,
+  ...batch571,
+  ...batch572,
+  ...batch573,
+  ...batch574,
+  ...batch575,
+  ...batch576,
+  ...batch577,
+  ...batch578,
+  ...batch579,
+  ...batch580,
+  ...batch581,
+  ...batch582,
+  ...batch583,
+  ...batch584,
+  ...batch585,
+  ...batch586,
+  ...batch587,
+  ...batch588,
+  ...batch589,
+  ...batch590,
+  ...batch591,
+  ...batch592,
+  ...batch593,
+  ...batch594,
+  ...batch595,
+  ...batch596,
+  ...batch597,
+  ...batch598,
+  ...batch599,
+  ...batch600,
+  ...batch601,
+  ...batch602,
+  ...batch603,
+  ...batch604,
+  ...batch605,
+  ...batch606,
+  ...batch607,
+  ...batch608,
+  ...batch609,
+  ...batch610,
+  ...batch611,
+  ...batch612,
+  ...batch613,
+  ...batch614,
+  ...batch615,
+  ...batch616,
+  ...batch617,
+  ...batch618,
+  ...batch619,
+  ...batch620,
+  ...batch621,
+  ...batch622,
+  ...batch623,
+  ...batch624,
+  ...batch625,
+  ...batch626,
+  ...batch627,
+  ...batch628,
+  ...batch629,
+  ...batch630,
+  ...batch631,
+  ...batch632,
+  ...batch633,
+  ...batch634,
+  ...batch635,
+  ...batch636,
+  ...batch637,
+  ...batch638,
+  ...batch639,
+  ...batch640,
+  ...batch641,
+  ...batch642,
+  ...batch643,
+  ...batch644,
+  ...batch645,
+  ...batch646,
+  ...batch647,
+  ...batch648,
+  ...batch649,
+  ...batch650,
+  ...batch651,
+  ...batch652,
+  ...batch653,
+  ...batch654,
+  ...batch655,
+  ...batch656,
+  ...batch657,
+  ...batch658,
+  ...batch659,
+  ...batch660,
+  ...batch661,
+  ...batch662,
+  ...batch663,
+  ...batch664,
+  ...batch665,
+  ...batch666,
+  ...batch667,
+  ...batch668,
+  ...batch669,
+  ...batch670,
+  ...batch671,
+  ...batch672,
+  ...batch673,
+  ...batch674,
+  ...batch675,
+  ...batch676,
+  ...batch677,
+  ...batch678,
+  ...batch679,
+  ...batch680,
 ];
-
-export function getPost(slug: string): BlogPost | undefined {
-  return posts.find((post) => post.slug === slug);
-}
-
-export function getAllTags(): string[] {
-  const tagSet = new Set<string>();
-  posts.forEach((post) => {
-    post.tags.forEach((tag) => tagSet.add(tag));
-  });
-  return Array.from(tagSet).sort();
-}
-
-export function getPostsByTag(tag: string): BlogPost[] {
-  return posts.filter((post) => post.tags.includes(tag));
-}
-
-export function getPostSummaries(): BlogPostSummary[] {
-  return posts.map(toPostSummary);
-}
-
-export function getAllSlugs(): string[] {
-  return posts.map((post) => post.slug);
-}
-
-export function getRelatedPosts(postOrSlug: BlogPost | string, limit: number = 5): BlogPost[] {
-  const post = typeof postOrSlug === "string" ? getPost(postOrSlug) : postOrSlug;
-  if (!post) return [];
-  
-  const postTags = new Set(post.tags);
-  const scoredPosts = posts
-    .filter((p) => p.slug !== post.slug)
-    .map((p) => {
-      const sharedTags = p.tags.filter((tag) => postTags.has(tag)).length;
-      return { post: p, score: sharedTags };
-    })
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map(({ post }) => post);
-  return scoredPosts;
-}
