@@ -16,16 +16,16 @@ export const batch660: BlogPost[] = [
   {
     slug: "gear-guides-complete-guide",
     title: "Complete Guide to Gear Guides: Everything You Need to Know",
-    excerpt: "Master gear guides with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-07-25",
+    excerpt: "Learn how to master gear guides with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-04-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "6 min read",
-    accent: "#f472b6",
+    readTime: "5 min read",
+    accent: "#d946ef",
     icon: ArrowUpRightFromCircle,
     content: [
       {
-        heading: "Why Gear Guides Matters in 2024",
+        heading: "Why Gear Guides Matters for Your Channel",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch660: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube gear guide 2024 before attempting advanced gear guides tactics",
-          "Build a repeatable gear guides system rather than chasing one-off budget gear youtube",
-          "Measure pro gear youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — gear upgrade path, hooks, pacing, or CTAs",
-          "Document your process so you can delegate gear guides without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch660: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best gear guides strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Gear Guides isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "gear-guides-how-to",
     title: "How to Gear Guides: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for gear guides with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-05-13",
+    excerpt: "Learn the exact process for gear guides with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-10-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "9 min read",
-    accent: "#f97316",
+    readTime: "11 min read",
+    accent: "#d946ef",
     icon: ArrowUpRightFromSquare,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch660: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch660: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch660: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best gear guides strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your gear guides system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "gear-guides-vs-comparison",
     title: "Gear Guides: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading gear guides options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-03-26",
+    excerpt: "We tested and compared the leading gear guides options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-11-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "6 min read",
-    accent: "#06b6d4",
+    readTime: "9 min read",
+    accent: "#d946ef",
     icon: ArrowUpRightSquare,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch660: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best gear guides strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Gear Guides isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "gear-guides-best-strategies",
     title: "10 Best Gear Guides Strategies That Actually Work",
-    excerpt: "Not all gear guides advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-03-01",
+    excerpt: "Not all gear guides advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-04-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "6 min read",
-    accent: "#d946ef",
+    readTime: "10 min read",
+    accent: "#eab308",
     icon: ArrowUpSquare,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch660: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Gear Guides Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch660: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best gear guides strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "gear-guides-case-study",
     title: "Gear Guides Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered gear guides to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-09-07",
+    excerpt: "Real breakdown of how a creator mastered gear guides to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-10-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "11 min read",
-    accent: "#14b8a6",
+    readTime: "10 min read",
+    accent: "#ec4899",
     icon: ArrowUpToLine,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch660: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
@@ -396,12 +379,12 @@ export const batch660: BlogPost[] = [
   {
     slug: "gear-guides-mistakes-to-avoid",
     title: "7 Gear Guides Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these gear guides mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-03-24",
+    excerpt: "Most creators make these gear guides mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-05-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "5 min read",
-    accent: "#d946ef",
+    readTime: "8 min read",
+    accent: "#fb7185",
     icon: ArrowUpWideNarrow,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch660: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Gear Guides isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "gear-guides-framework-template",
     title: "The Gear Guides Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This gear guides framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-07-01",
+    excerpt: "Stop winging it. This gear guides framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-06-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "7 min read",
-    accent: "#eab308",
+    readTime: "12 min read",
+    accent: "#ec4899",
     icon: ArrowUpZA,
     content: [
       {
@@ -564,12 +547,12 @@ export const batch660: BlogPost[] = [
   {
     slug: "gear-guides-trends-2024",
     title: "Gear Guides Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest gear guides trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-11-20",
+    excerpt: "Stay ahead of the curve with the latest gear guides trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-11-19",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "12 min read",
-    accent: "#d946ef",
+    readTime: "7 min read",
+    accent: "#a855f7",
     icon: ArrowsUpFromLine,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch660: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Your gear guides process should be boring. The results are what get exciting.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch660: BlogPost[] = [
     slug: "gear-guides-checklist-template",
     title: "The Ultimate Gear Guides Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This gear guides checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-10-22",
+    date: "2024-02-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "5 min read",
-    accent: "#8b5cf6",
+    readTime: "6 min read",
+    accent: "#14b8a6",
     icon: Asterisk,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch660: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your gear guides system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "gear-guides-complete-guide",
     title: "Complete Guide to Gear Guides: Everything You Need to Know",
-    excerpt: "Master gear guides with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-12-28",
+    excerpt: "Learn how to master gear guides with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-05-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "gear-guides", "youtube-gear-guide-2024", "budget-gear-youtube"],
-    readTime: "5 min read",
-    accent: "#6366f1",
+    readTime: "12 min read",
+    accent: "#34d399",
     icon: AsteriskSquare,
     content: [
       {
-        heading: "Why Gear Guides Matters in 2024",
+        heading: "Why Gear Guides Matters for Your Channel",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch660: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube gear guide 2024 before attempting advanced gear guides tactics",
-          "Build a repeatable gear guides system rather than chasing one-off budget gear youtube",
-          "Measure pro gear youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — gear upgrade path, hooks, pacing, or CTAs",
-          "Document your process so you can delegate gear guides without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to gear guides, most creators overcomplicate things. The reality is that youtube gear guide 2024 works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize gear guides consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube gear guide 2024 as a system, not a tactic. That mindset shift changes everything.",

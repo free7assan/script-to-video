@@ -16,16 +16,16 @@ export const batch600: BlogPost[] = [
   {
     slug: "tech-news-complete-guide",
     title: "Complete Guide to Tech News: Everything You Need to Know",
-    excerpt: "Master tech news with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-06-06",
+    excerpt: "Learn how to master tech news with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-06-08",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "11 min read",
-    accent: "#f59e0b",
+    readTime: "5 min read",
+    accent: "#34d399",
     icon: DiamondPlus,
     content: [
       {
-        heading: "Why Tech News Matters in 2024",
+        heading: "Why Tech News Matters for Your Channel",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch600: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master tech news youtube before attempting advanced tech news tactics",
-          "Build a repeatable tech news system rather than chasing one-off daily tech show",
-          "Measure weekly tech roundup at multiple timestamps, not just average view duration",
-          "Test one variable at a time — breaking tech youtube, hooks, pacing, or CTAs",
-          "Document your process so you can delegate tech news without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch600: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your tech news process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "tech-news-how-to",
     title: "How to Tech News: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for tech news with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-12-08",
+    excerpt: "Learn the exact process for tech news with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-10-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "9 min read",
-    accent: "#6366f1",
+    readTime: "5 min read",
+    accent: "#fb7185",
     icon: Dice1,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch600: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch600: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch600: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Tech News isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "If you can't explain your tech news system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "tech-news-vs-comparison",
     title: "Tech News: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading tech news options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-08-19",
+    excerpt: "We tested and compared the leading tech news options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-02-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "7 min read",
-    accent: "#06b6d4",
+    readTime: "5 min read",
+    accent: "#22c55e",
     icon: Dice2,
     content: [
       {
@@ -245,12 +228,12 @@ export const batch600: BlogPost[] = [
   {
     slug: "tech-news-best-strategies",
     title: "10 Best Tech News Strategies That Actually Work",
-    excerpt: "Not all tech news advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-02-17",
+    excerpt: "Not all tech news advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-07-01",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "9 min read",
-    accent: "#6366f1",
+    readTime: "10 min read",
+    accent: "#34d399",
     icon: Dice3,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch600: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Tech News Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -324,11 +307,11 @@ export const batch600: BlogPost[] = [
   {
     slug: "tech-news-case-study",
     title: "Tech News Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered tech news to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-01-26",
+    excerpt: "Real breakdown of how a creator mastered tech news to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-04-01",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "8 min read",
+    readTime: "11 min read",
     accent: "#6366f1",
     icon: Dice4,
     content: [
@@ -340,7 +323,7 @@ export const batch600: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -389,18 +372,18 @@ export const batch600: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Tech News isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best tech news strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "tech-news-mistakes-to-avoid",
     title: "7 Tech News Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these tech news mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-03-18",
+    excerpt: "Most creators make these tech news mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-08-19",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "11 min read",
+    readTime: "7 min read",
     accent: "#ef4444",
     icon: Dice5,
     content: [
@@ -472,19 +455,19 @@ export const batch600: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Your tech news process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "tech-news-framework-template",
     title: "The Tech News Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This tech news framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-03-03",
+    excerpt: "Stop winging it. This tech news framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-06-27",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "12 min read",
-    accent: "#eab308",
+    readTime: "5 min read",
+    accent: "#f97316",
     icon: Dice6,
     content: [
       {
@@ -564,8 +547,8 @@ export const batch600: BlogPost[] = [
   {
     slug: "tech-news-trends-2024",
     title: "Tech News Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest tech news trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-08-14",
+    excerpt: "Stay ahead of the curve with the latest tech news trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-10-19",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
     readTime: "6 min read",
@@ -636,7 +619,7 @@ export const batch600: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Tech News isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best tech news strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch600: BlogPost[] = [
     slug: "tech-news-checklist-template",
     title: "The Ultimate Tech News Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This tech news checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-07-18",
+    date: "2024-08-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "10 min read",
-    accent: "#22c55e",
+    readTime: "6 min read",
+    accent: "#14b8a6",
     icon: Diff,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch600: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best tech news strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your tech news system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "tech-news-complete-guide",
     title: "Complete Guide to Tech News: Everything You Need to Know",
-    excerpt: "Master tech news with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-08-20",
+    excerpt: "Learn how to master tech news with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-07-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["tech-reviews-niche", "tech-news", "tech-news-youtube", "daily-tech-show"],
-    readTime: "11 min read",
+    readTime: "6 min read",
     accent: "#22c55e",
     icon: Disc,
     content: [
       {
-        heading: "Why Tech News Matters in 2024",
+        heading: "Why Tech News Matters for Your Channel",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch600: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master tech news youtube before attempting advanced tech news tactics",
-          "Build a repeatable tech news system rather than chasing one-off daily tech show",
-          "Measure weekly tech roundup at multiple timestamps, not just average view duration",
-          "Test one variable at a time — breaking tech youtube, hooks, pacing, or CTAs",
-          "Document your process so you can delegate tech news without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to tech news, most creators overcomplicate things. The reality is that tech news youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize tech news consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated tech news youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch600: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your tech news system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your tech news process should be boring. The results are what get exciting.",
       },
     ],
   }

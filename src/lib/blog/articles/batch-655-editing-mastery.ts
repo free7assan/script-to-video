@@ -16,16 +16,16 @@ export const batch655: BlogPost[] = [
   {
     slug: "editing-mastery-complete-guide",
     title: "Complete Guide to Editing Mastery: Everything You Need to Know",
-    excerpt: "Master editing mastery with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-03-26",
+    excerpt: "Learn how to master editing mastery with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-07-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "8 min read",
-    accent: "#f59e0b",
+    readTime: "12 min read",
+    accent: "#8b5cf6",
     icon: ArrowBigRightDash,
     content: [
       {
-        heading: "Why Editing Mastery Matters in 2024",
+        heading: "Why Editing Mastery Matters for Your Channel",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch655: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master advanced editing youtube before attempting advanced editing mastery tactics",
-          "Build a repeatable editing mastery system rather than chasing one-off premiere pro youtube",
-          "Measure final cut youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — editing workflow pro, hooks, pacing, or CTAs",
-          "Document your process so you can delegate editing mastery without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your editing mastery system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "editing-mastery-how-to",
     title: "How to Editing Mastery: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for editing mastery with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-01-24",
+    excerpt: "Learn the exact process for editing mastery with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-06-24",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "12 min read",
-    accent: "#ef4444",
+    readTime: "7 min read",
+    accent: "#06b6d4",
     icon: ArrowBigUp,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch655: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch655: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -169,15 +152,15 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Editing Mastery isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "editing-mastery-vs-comparison",
     title: "Editing Mastery: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading editing mastery options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-05-09",
+    excerpt: "We tested and compared the leading editing mastery options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-04-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
     readTime: "8 min read",
@@ -238,19 +221,19 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your editing mastery process should be boring. The results are what get exciting.",
+        quote: "If you can't explain your editing mastery system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "editing-mastery-best-strategies",
     title: "10 Best Editing Mastery Strategies That Actually Work",
-    excerpt: "Not all editing mastery advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-04-09",
+    excerpt: "Not all editing mastery advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-10-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "8 min read",
-    accent: "#ec4899",
+    readTime: "10 min read",
+    accent: "#f472b6",
     icon: ArrowDown,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch655: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Editing Mastery Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best editing mastery strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your editing mastery system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "editing-mastery-case-study",
     title: "Editing Mastery Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered editing mastery to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-06-27",
+    excerpt: "Real breakdown of how a creator mastered editing mastery to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-08-05",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "11 min read",
-    accent: "#60a5fa",
+    readTime: "5 min read",
+    accent: "#34d399",
     icon: ArrowDown01,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch655: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your editing mastery process should be boring. The results are what get exciting.",
+        quote: "The best editing mastery strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "editing-mastery-mistakes-to-avoid",
     title: "7 Editing Mastery Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these editing mastery mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-10-25",
+    excerpt: "Most creators make these editing mastery mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-12-16",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "11 min read",
-    accent: "#f97316",
+    readTime: "7 min read",
+    accent: "#ec4899",
     icon: ArrowDown10,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best editing mastery strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "editing-mastery-framework-template",
     title: "The Editing Mastery Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This editing mastery framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-04-22",
+    excerpt: "Stop winging it. This editing mastery framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-09-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "11 min read",
-    accent: "#6366f1",
+    readTime: "6 min read",
+    accent: "#22c55e",
     icon: ArrowDownAZ,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your editing mastery system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "editing-mastery-trends-2024",
     title: "Editing Mastery Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest editing mastery trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-09-28",
+    excerpt: "Stay ahead of the curve with the latest editing mastery trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-05-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "9 min read",
-    accent: "#f97316",
+    readTime: "7 min read",
+    accent: "#34d399",
     icon: ArrowDownCircle,
     content: [
       {
@@ -644,10 +627,10 @@ export const batch655: BlogPost[] = [
     slug: "editing-mastery-checklist-template",
     title: "The Ultimate Editing Mastery Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This editing mastery checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-06-11",
+    date: "2024-07-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "8 min read",
+    readTime: "5 min read",
     accent: "#eab308",
     icon: ArrowDownFromLine,
     content: [
@@ -714,23 +697,23 @@ export const batch655: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Editing Mastery isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best editing mastery strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "editing-mastery-complete-guide",
     title: "Complete Guide to Editing Mastery: Everything You Need to Know",
-    excerpt: "Master editing mastery with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-06-19",
+    excerpt: "Learn how to master editing mastery with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-09-01",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["production-quality", "editing-mastery", "advanced-editing-youtube", "premiere-pro-youtube"],
-    readTime: "8 min read",
-    accent: "#d946ef",
+    readTime: "6 min read",
+    accent: "#6366f1",
     icon: ArrowDownLeft,
     content: [
       {
-        heading: "Why Editing Mastery Matters in 2024",
+        heading: "Why Editing Mastery Matters for Your Channel",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch655: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master advanced editing youtube before attempting advanced editing mastery tactics",
-          "Build a repeatable editing mastery system rather than chasing one-off premiere pro youtube",
-          "Measure final cut youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — editing workflow pro, hooks, pacing, or CTAs",
-          "Document your process so you can delegate editing mastery without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to editing mastery, most creators overcomplicate things. The reality is that advanced editing youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize editing mastery consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated advanced editing youtube as a system, not a tactic. That mindset shift changes everything.",

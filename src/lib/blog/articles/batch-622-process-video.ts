@@ -16,16 +16,16 @@ export const batch622: BlogPost[] = [
   {
     slug: "process-video-complete-guide",
     title: "Complete Guide to Process Video: Everything You Need to Know",
-    excerpt: "Master process video with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-02-25",
+    excerpt: "Learn how to master process video with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-09-20",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "12 min read",
-    accent: "#f97316",
+    readTime: "7 min read",
+    accent: "#8b5cf6",
     icon: GalleryHorizontalEnd,
     content: [
       {
-        heading: "Why Process Video Matters in 2024",
+        heading: "Why Process Video Matters for Your Channel",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch622: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master art process video before attempting advanced process video tactics",
-          "Build a repeatable process video system rather than chasing one-off timelapse art",
-          "Measure speedpaint youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — behind art, hooks, pacing, or CTAs",
-          "Document your process so you can delegate process video without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best process video strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your process video process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "process-video-how-to",
     title: "How to Process Video: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for process video with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-07-16",
+    excerpt: "Learn the exact process for process video with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-09-27",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "6 min read",
-    accent: "#34d399",
+    readTime: "9 min read",
+    accent: "#14b8a6",
     icon: GalleryThumbnails,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch622: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch622: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best process video strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "process-video-vs-comparison",
     title: "Process Video: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading process video options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-05-23",
+    excerpt: "We tested and compared the leading process video options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-08-13",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "7 min read",
-    accent: "#fb7185",
+    readTime: "9 min read",
+    accent: "#06b6d4",
     icon: GalleryVertical,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Process Video isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "process-video-best-strategies",
     title: "10 Best Process Video Strategies That Actually Work",
-    excerpt: "Not all process video advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-06-04",
+    excerpt: "Not all process video advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-04-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
     readTime: "7 min read",
-    accent: "#06b6d4",
+    accent: "#d946ef",
     icon: GalleryVerticalEnd,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch622: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Process Video Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -324,12 +307,12 @@ export const batch622: BlogPost[] = [
   {
     slug: "process-video-case-study",
     title: "Process Video Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered process video to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-10-27",
+    excerpt: "Real breakdown of how a creator mastered process video to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-10-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "12 min read",
-    accent: "#ec4899",
+    readTime: "9 min read",
+    accent: "#14b8a6",
     icon: Gamepad,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch622: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -389,18 +372,18 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Process Video isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Your process video process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "process-video-mistakes-to-avoid",
     title: "7 Process Video Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these process video mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-09-14",
+    excerpt: "Most creators make these process video mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-07-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "10 min read",
+    readTime: "7 min read",
     accent: "#ec4899",
     icon: Gamepad2,
     content: [
@@ -472,19 +455,19 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Process Video isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "process-video-framework-template",
     title: "The Process Video Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This process video framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-04-17",
+    excerpt: "Stop winging it. This process video framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-09-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "11 min read",
-    accent: "#f59e0b",
+    readTime: "9 min read",
+    accent: "#fb7185",
     icon: GamepadDirectional,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best process video strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "process-video-trends-2024",
     title: "Process Video Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest process video trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-12-10",
+    excerpt: "Stay ahead of the curve with the latest process video trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-05-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "7 min read",
-    accent: "#eab308",
+    readTime: "8 min read",
+    accent: "#8b5cf6",
     icon: GanttChartSquare,
     content: [
       {
@@ -644,11 +627,11 @@ export const batch622: BlogPost[] = [
     slug: "process-video-checklist-template",
     title: "The Ultimate Process Video Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This process video checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-04-12",
+    date: "2024-10-22",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
-    readTime: "9 min read",
-    accent: "#a855f7",
+    readTime: "8 min read",
+    accent: "#f97316",
     icon: GapHorizontal,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your process video process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "process-video-complete-guide",
     title: "Complete Guide to Process Video: Everything You Need to Know",
-    excerpt: "Master process video with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-11-19",
+    excerpt: "Learn how to master process video with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-08-19",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["creative-arts-niche", "process-video", "art-process-video", "timelapse-art"],
     readTime: "9 min read",
-    accent: "#ec4899",
+    accent: "#f59e0b",
     icon: GapVertical,
     content: [
       {
-        heading: "Why Process Video Matters in 2024",
+        heading: "Why Process Video Matters for Your Channel",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch622: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master art process video before attempting advanced process video tactics",
-          "Build a repeatable process video system rather than chasing one-off timelapse art",
-          "Measure speedpaint youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — behind art, hooks, pacing, or CTAs",
-          "Document your process so you can delegate process video without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to process video, most creators overcomplicate things. The reality is that art process video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize process video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated art process video as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch622: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your process video system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your process video process should be boring. The results are what get exciting.",
       },
     ],
   }

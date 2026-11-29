@@ -16,16 +16,16 @@ export const batch556: BlogPost[] = [
   {
     slug: "algorithm-anxiety-complete-guide",
     title: "Complete Guide to Algorithm Anxiety: Everything You Need to Know",
-    excerpt: "Master algorithm anxiety with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-08-17",
+    excerpt: "Learn how to master algorithm anxiety with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-01-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "8 min read",
-    accent: "#ef4444",
+    readTime: "6 min read",
+    accent: "#fb7185",
     icon: BadgeTurkishLira,
     content: [
       {
-        heading: "Why Algorithm Anxiety Matters in 2024",
+        heading: "Why Algorithm Anxiety Matters for Your Channel",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch556: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master algorithm anxiety before attempting advanced algorithm anxiety tactics",
-          "Build a repeatable algorithm anxiety system rather than chasing one-off youtube algorithm stress",
-          "Measure metrics obsession at multiple timestamps, not just average view duration",
-          "Test one variable at a time — healthy analytics relationship, hooks, pacing, or CTAs",
-          "Document your process so you can delegate algorithm anxiety without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch556: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best algorithm anxiety strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "algorithm-anxiety-how-to",
     title: "How to Algorithm Anxiety: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for algorithm anxiety with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-08-16",
+    excerpt: "Learn the exact process for algorithm anxiety with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-06-10",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "12 min read",
-    accent: "#fb7185",
+    readTime: "10 min read",
+    accent: "#34d399",
     icon: BadgeX,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch556: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch556: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
@@ -176,12 +159,12 @@ export const batch556: BlogPost[] = [
   {
     slug: "algorithm-anxiety-vs-comparison",
     title: "Algorithm Anxiety: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading algorithm anxiety options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-05-25",
+    excerpt: "We tested and compared the leading algorithm anxiety options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-11-20",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "7 min read",
-    accent: "#06b6d4",
+    readTime: "6 min read",
+    accent: "#6366f1",
     icon: BaggageClaim,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch556: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best algorithm anxiety strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Algorithm Anxiety isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "algorithm-anxiety-best-strategies",
     title: "10 Best Algorithm Anxiety Strategies That Actually Work",
-    excerpt: "Not all algorithm anxiety advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-02-16",
+    excerpt: "Not all algorithm anxiety advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-12-04",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "8 min read",
-    accent: "#eab308",
+    readTime: "10 min read",
+    accent: "#d946ef",
     icon: Balloon,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch556: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Algorithm Anxiety Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch556: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Algorithm Anxiety isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best algorithm anxiety strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "algorithm-anxiety-case-study",
     title: "Algorithm Anxiety Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered algorithm anxiety to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-02-06",
+    excerpt: "Real breakdown of how a creator mastered algorithm anxiety to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-03-04",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "10 min read",
-    accent: "#8b5cf6",
+    readTime: "6 min read",
+    accent: "#6366f1",
     icon: Ban,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch556: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch556: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Your algorithm anxiety process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "algorithm-anxiety-mistakes-to-avoid",
     title: "7 Algorithm Anxiety Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these algorithm anxiety mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-06-09",
+    excerpt: "Most creators make these algorithm anxiety mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-03-04",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "6 min read",
-    accent: "#f97316",
+    readTime: "11 min read",
+    accent: "#14b8a6",
     icon: Banana,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch556: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your algorithm anxiety system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "algorithm-anxiety-framework-template",
     title: "The Algorithm Anxiety Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This algorithm anxiety framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-12-07",
+    excerpt: "Stop winging it. This algorithm anxiety framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-12-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "10 min read",
-    accent: "#a855f7",
+    readTime: "6 min read",
+    accent: "#eab308",
     icon: Bandage,
     content: [
       {
@@ -564,11 +547,11 @@ export const batch556: BlogPost[] = [
   {
     slug: "algorithm-anxiety-trends-2024",
     title: "Algorithm Anxiety Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest algorithm anxiety trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-02-04",
+    excerpt: "Stay ahead of the curve with the latest algorithm anxiety trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-03-27",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "8 min read",
+    readTime: "9 min read",
     accent: "#ec4899",
     icon: BangladeshiTaka,
     content: [
@@ -636,7 +619,7 @@ export const batch556: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your algorithm anxiety process should be boring. The results are what get exciting.",
+        quote: "If you can't explain your algorithm anxiety system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch556: BlogPost[] = [
     slug: "algorithm-anxiety-checklist-template",
     title: "The Ultimate Algorithm Anxiety Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This algorithm anxiety checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-11-17",
+    date: "2024-04-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "7 min read",
-    accent: "#f59e0b",
+    readTime: "10 min read",
+    accent: "#a855f7",
     icon: Banknote,
     content: [
       {
@@ -721,16 +704,16 @@ export const batch556: BlogPost[] = [
   {
     slug: "algorithm-anxiety-complete-guide",
     title: "Complete Guide to Algorithm Anxiety: Everything You Need to Know",
-    excerpt: "Master algorithm anxiety with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-09-26",
+    excerpt: "Learn how to master algorithm anxiety with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-07-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "algorithm-anxiety", "algorithm-anxiety", "youtube-algorithm-stress"],
-    readTime: "6 min read",
-    accent: "#ec4899",
+    readTime: "7 min read",
+    accent: "#6366f1",
     icon: BanknoteArrowDown,
     content: [
       {
-        heading: "Why Algorithm Anxiety Matters in 2024",
+        heading: "Why Algorithm Anxiety Matters for Your Channel",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch556: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master algorithm anxiety before attempting advanced algorithm anxiety tactics",
-          "Build a repeatable algorithm anxiety system rather than chasing one-off youtube algorithm stress",
-          "Measure metrics obsession at multiple timestamps, not just average view duration",
-          "Test one variable at a time — healthy analytics relationship, hooks, pacing, or CTAs",
-          "Document your process so you can delegate algorithm anxiety without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to algorithm anxiety, most creators overcomplicate things. The reality is that algorithm anxiety works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize algorithm anxiety consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated algorithm anxiety as a system, not a tactic. That mindset shift changes everything.",

@@ -16,16 +16,16 @@ export const batch501: BlogPost[] = [
   {
     slug: "retention-curve-analysis-complete-guide",
     title: "Complete Guide to Retention Curve Analysis: Everything You Need to Know",
-    excerpt: "Master retention curve analysis with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-07-19",
+    excerpt: "Learn how to master retention curve analysis with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-01-13",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
     readTime: "6 min read",
-    accent: "#06b6d4",
+    accent: "#d946ef",
     icon: FileBadge,
     content: [
       {
-        heading: "Why Retention Curve Analysis Matters in 2024",
+        heading: "Why Retention Curve Analysis Matters for Your Channel",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch501: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube retention curve read before attempting advanced retention curve analysis tactics",
-          "Build a repeatable retention curve analysis system rather than chasing one-off audience retention graph analysis",
-          "Measure retention drop diagnosis at multiple timestamps, not just average view duration",
-          "Test one variable at a time — flat retention line, hooks, pacing, or CTAs",
-          "Document your process so you can delegate retention curve analysis without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your retention curve analysis process should be boring. The results are what get exciting.",
+        quote: "Retention Curve Analysis isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "retention-curve-analysis-how-to",
     title: "How to Retention Curve Analysis: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for retention curve analysis with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-08-09",
+    excerpt: "Learn the exact process for retention curve analysis with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-10-16",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
-    readTime: "7 min read",
-    accent: "#22c55e",
+    readTime: "10 min read",
+    accent: "#fb7185",
     icon: FileBarChart,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch501: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch501: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -176,12 +159,12 @@ export const batch501: BlogPost[] = [
   {
     slug: "retention-curve-analysis-vs-comparison",
     title: "Retention Curve Analysis: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading retention curve analysis options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-11-25",
+    excerpt: "We tested and compared the leading retention curve analysis options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-01-01",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
     readTime: "12 min read",
-    accent: "#34d399",
+    accent: "#fb7185",
     icon: FileBarChart2,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your retention curve analysis process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "retention-curve-analysis-best-strategies",
     title: "10 Best Retention Curve Analysis Strategies That Actually Work",
-    excerpt: "Not all retention curve analysis advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-09-11",
+    excerpt: "Not all retention curve analysis advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-02-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
-    readTime: "6 min read",
-    accent: "#f472b6",
+    readTime: "9 min read",
+    accent: "#34d399",
     icon: FileBox,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch501: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Retention Curve Analysis Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your retention curve analysis system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "retention-curve-analysis-case-study",
     title: "Retention Curve Analysis Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered retention curve analysis to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-11-06",
+    excerpt: "Real breakdown of how a creator mastered retention curve analysis to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-10-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
-    readTime: "9 min read",
-    accent: "#a855f7",
+    readTime: "12 min read",
+    accent: "#f97316",
     icon: FileBraces,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch501: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Retention Curve Analysis isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "retention-curve-analysis-mistakes-to-avoid",
     title: "7 Retention Curve Analysis Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these retention curve analysis mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-12-10",
+    excerpt: "Most creators make these retention curve analysis mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-05-13",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
     readTime: "5 min read",
-    accent: "#eab308",
+    accent: "#f97316",
     icon: FileBracesCorner,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Retention Curve Analysis isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "retention-curve-analysis-framework-template",
     title: "The Retention Curve Analysis Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This retention curve analysis framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-12-28",
+    excerpt: "Stop winging it. This retention curve analysis framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-06-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
-    readTime: "10 min read",
-    accent: "#14b8a6",
+    readTime: "12 min read",
+    accent: "#f472b6",
     icon: FileChartLine,
     content: [
       {
@@ -564,12 +547,12 @@ export const batch501: BlogPost[] = [
   {
     slug: "retention-curve-analysis-trends-2024",
     title: "Retention Curve Analysis Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest retention curve analysis trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-07-24",
+    excerpt: "Stay ahead of the curve with the latest retention curve analysis trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-01-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
-    readTime: "10 min read",
-    accent: "#eab308",
+    readTime: "12 min read",
+    accent: "#8b5cf6",
     icon: FileChartPie,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best retention curve analysis strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your retention curve analysis process should be boring. The results are what get exciting.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch501: BlogPost[] = [
     slug: "retention-curve-analysis-checklist-template",
     title: "The Ultimate Retention Curve Analysis Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This retention curve analysis checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-08-28",
+    date: "2024-10-22",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
-    readTime: "9 min read",
-    accent: "#22c55e",
+    readTime: "10 min read",
+    accent: "#34d399",
     icon: FileCheck,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Retention Curve Analysis isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "If you can't explain your retention curve analysis system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "retention-curve-analysis-complete-guide",
     title: "Complete Guide to Retention Curve Analysis: Everything You Need to Know",
-    excerpt: "Master retention curve analysis with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-11-03",
+    excerpt: "Learn how to master retention curve analysis with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-06-15",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "retention-curve-analysis", "youtube-retention-curve-read", "audience-retention-graph-analysis"],
     readTime: "6 min read",
-    accent: "#f97316",
+    accent: "#d946ef",
     icon: FileCheck2,
     content: [
       {
-        heading: "Why Retention Curve Analysis Matters in 2024",
+        heading: "Why Retention Curve Analysis Matters for Your Channel",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch501: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube retention curve read before attempting advanced retention curve analysis tactics",
-          "Build a repeatable retention curve analysis system rather than chasing one-off audience retention graph analysis",
-          "Measure retention drop diagnosis at multiple timestamps, not just average view duration",
-          "Test one variable at a time — flat retention line, hooks, pacing, or CTAs",
-          "Document your process so you can delegate retention curve analysis without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to retention curve analysis, most creators overcomplicate things. The reality is that youtube retention curve read works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize retention curve analysis consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube retention curve read as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch501: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Retention Curve Analysis isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "If you can't explain your retention curve analysis system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   }

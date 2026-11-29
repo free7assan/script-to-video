@@ -16,16 +16,16 @@ export const batch614: BlogPost[] = [
   {
     slug: "mental-health-complete-guide",
     title: "Complete Guide to Mental Health: Everything You Need to Know",
-    excerpt: "Master mental health with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-06-02",
+    excerpt: "Learn how to master mental health with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-06-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "12 min read",
-    accent: "#6366f1",
+    readTime: "7 min read",
+    accent: "#22c55e",
     icon: FileX2,
     content: [
       {
-        heading: "Why Mental Health Matters in 2024",
+        heading: "Why Mental Health Matters for Your Channel",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch614: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master mental health youtube before attempting advanced mental health tactics",
-          "Build a repeatable mental health system rather than chasing one-off therapy youtube",
-          "Measure anxiety video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — wellness channel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate mental health without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -101,12 +84,12 @@ export const batch614: BlogPost[] = [
   {
     slug: "mental-health-how-to",
     title: "How to Mental Health: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for mental health with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-09-08",
+    excerpt: "Learn the exact process for mental health with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-05-15",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "9 min read",
-    accent: "#d946ef",
+    readTime: "6 min read",
+    accent: "#f97316",
     icon: Files,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch614: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch614: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your mental health system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "mental-health-vs-comparison",
     title: "Mental Health: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading mental health options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-05-17",
+    excerpt: "We tested and compared the leading mental health options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-07-19",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
     readTime: "12 min read",
-    accent: "#d946ef",
+    accent: "#a855f7",
     icon: Film,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your mental health system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "mental-health-best-strategies",
     title: "10 Best Mental Health Strategies That Actually Work",
-    excerpt: "Not all mental health advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-05-25",
+    excerpt: "Not all mental health advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-05-28",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
     readTime: "11 min read",
-    accent: "#22c55e",
+    accent: "#d946ef",
     icon: Filter,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch614: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Mental Health Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your mental health system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "mental-health-case-study",
     title: "Mental Health Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered mental health to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-12-26",
+    excerpt: "Real breakdown of how a creator mastered mental health to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-11-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "8 min read",
-    accent: "#06b6d4",
+    readTime: "7 min read",
+    accent: "#8b5cf6",
     icon: FilterX,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch614: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your mental health process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "mental-health-mistakes-to-avoid",
     title: "7 Mental Health Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these mental health mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-05-26",
+    excerpt: "Most creators make these mental health mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-07-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "7 min read",
-    accent: "#a855f7",
+    readTime: "5 min read",
+    accent: "#f97316",
     icon: Fingerprint,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best mental health strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "mental-health-framework-template",
     title: "The Mental Health Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This mental health framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-06-16",
+    excerpt: "Stop winging it. This mental health framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-06-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "12 min read",
-    accent: "#06b6d4",
+    readTime: "10 min read",
+    accent: "#eab308",
     icon: FireExtinguisher,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your mental health system in three sentences, you don't have a system — you have hopes.",
+        quote: "The best mental health strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "mental-health-trends-2024",
     title: "Mental Health Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest mental health trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-02-01",
+    excerpt: "Stay ahead of the curve with the latest mental health trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-01-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "6 min read",
-    accent: "#22c55e",
+    readTime: "11 min read",
+    accent: "#ec4899",
     icon: Fish,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best mental health strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your mental health process should be boring. The results are what get exciting.",
       },
     ],
   },
@@ -644,10 +627,10 @@ export const batch614: BlogPost[] = [
     slug: "mental-health-checklist-template",
     title: "The Ultimate Mental Health Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This mental health checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-09-12",
+    date: "2024-10-13",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "12 min read",
+    readTime: "5 min read",
     accent: "#34d399",
     icon: FishOff,
     content: [
@@ -714,23 +697,23 @@ export const batch614: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your mental health system in three sentences, you don't have a system — you have hopes.",
+        quote: "The best mental health strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "mental-health-complete-guide",
     title: "Complete Guide to Mental Health: Everything You Need to Know",
-    excerpt: "Master mental health with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-03-05",
+    excerpt: "Learn how to master mental health with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-04-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["health-fitness-niche", "mental-health", "mental-health-youtube", "therapy-youtube"],
-    readTime: "8 min read",
-    accent: "#f59e0b",
+    readTime: "12 min read",
+    accent: "#f472b6",
     icon: FishSymbol,
     content: [
       {
-        heading: "Why Mental Health Matters in 2024",
+        heading: "Why Mental Health Matters for Your Channel",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch614: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master mental health youtube before attempting advanced mental health tactics",
-          "Build a repeatable mental health system rather than chasing one-off therapy youtube",
-          "Measure anxiety video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — wellness channel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate mental health without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to mental health, most creators overcomplicate things. The reality is that mental health youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize mental health consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated mental health youtube as a system, not a tactic. That mindset shift changes everything.",

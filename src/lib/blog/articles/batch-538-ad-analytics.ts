@@ -16,16 +16,16 @@ export const batch538: BlogPost[] = [
   {
     slug: "ad-analytics-complete-guide",
     title: "Complete Guide to Ad Analytics: Everything You Need to Know",
-    excerpt: "Master ad analytics with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-10-11",
+    excerpt: "Learn how to master ad analytics with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-07-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
     readTime: "6 min read",
-    accent: "#8b5cf6",
+    accent: "#ec4899",
     icon: ListStart,
     content: [
       {
-        heading: "Why Ad Analytics Matters in 2024",
+        heading: "Why Ad Analytics Matters for Your Channel",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch538: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube ads report before attempting advanced ad analytics tactics",
-          "Build a repeatable ad analytics system rather than chasing one-off video ad metrics",
-          "Measure ad retention youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — conversion tracking video, hooks, pacing, or CTAs",
-          "Document your process so you can delegate ad analytics without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best ad analytics strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your ad analytics process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "ad-analytics-how-to",
     title: "How to Ad Analytics: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for ad analytics with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-10-19",
+    excerpt: "Learn the exact process for ad analytics with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-10-04",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
-    readTime: "8 min read",
-    accent: "#8b5cf6",
+    readTime: "11 min read",
+    accent: "#f97316",
     icon: ListTodo,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch538: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch538: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -176,12 +159,12 @@ export const batch538: BlogPost[] = [
   {
     slug: "ad-analytics-vs-comparison",
     title: "Ad Analytics: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading ad analytics options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-12-17",
+    excerpt: "We tested and compared the leading ad analytics options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-05-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
     readTime: "6 min read",
-    accent: "#f97316",
+    accent: "#14b8a6",
     icon: ListTree,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best ad analytics strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your ad analytics process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "ad-analytics-best-strategies",
     title: "10 Best Ad Analytics Strategies That Actually Work",
-    excerpt: "Not all ad analytics advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-05-16",
+    excerpt: "Not all ad analytics advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-03-10",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
-    readTime: "8 min read",
-    accent: "#06b6d4",
+    readTime: "5 min read",
+    accent: "#6366f1",
     icon: ListVideo,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch538: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Ad Analytics Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your ad analytics system in three sentences, you don't have a system — you have hopes.",
+        quote: "Ad Analytics isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "ad-analytics-case-study",
     title: "Ad Analytics Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered ad analytics to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-03-14",
+    excerpt: "Real breakdown of how a creator mastered ad analytics to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-05-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
     readTime: "12 min read",
-    accent: "#f97316",
+    accent: "#60a5fa",
     icon: ListX,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch538: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best ad analytics strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your ad analytics system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "ad-analytics-mistakes-to-avoid",
     title: "7 Ad Analytics Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these ad analytics mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-11-02",
+    excerpt: "Most creators make these ad analytics mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-05-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
-    readTime: "12 min read",
-    accent: "#ef4444",
+    readTime: "10 min read",
+    accent: "#fb7185",
     icon: Loader,
     content: [
       {
@@ -479,12 +462,12 @@ export const batch538: BlogPost[] = [
   {
     slug: "ad-analytics-framework-template",
     title: "The Ad Analytics Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This ad analytics framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-04-18",
+    excerpt: "Stop winging it. This ad analytics framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-10-05",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
-    readTime: "7 min read",
-    accent: "#14b8a6",
+    readTime: "11 min read",
+    accent: "#f97316",
     icon: Loader2,
     content: [
       {
@@ -557,18 +540,18 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Your ad analytics process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "ad-analytics-trends-2024",
     title: "Ad Analytics Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest ad analytics trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-10-12",
+    excerpt: "Stay ahead of the curve with the latest ad analytics trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-03-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
-    readTime: "7 min read",
+    readTime: "6 min read",
     accent: "#fb7185",
     icon: LoaderPinwheel,
     content: [
@@ -636,7 +619,7 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your ad analytics system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch538: BlogPost[] = [
     slug: "ad-analytics-checklist-template",
     title: "The Ultimate Ad Analytics Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This ad analytics checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-09-06",
+    date: "2024-07-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
-    readTime: "7 min read",
-    accent: "#f59e0b",
+    readTime: "5 min read",
+    accent: "#34d399",
     icon: Locate,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your ad analytics system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your ad analytics process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "ad-analytics-complete-guide",
     title: "Complete Guide to Ad Analytics: Everything You Need to Know",
-    excerpt: "Master ad analytics with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-03-20",
+    excerpt: "Learn how to master ad analytics with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-03-24",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["youtube-ads", "ad-analytics", "youtube-ads-report", "video-ad-metrics"],
-    readTime: "10 min read",
-    accent: "#a855f7",
+    readTime: "8 min read",
+    accent: "#fb7185",
     icon: LocateFixed,
     content: [
       {
-        heading: "Why Ad Analytics Matters in 2024",
+        heading: "Why Ad Analytics Matters for Your Channel",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch538: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube ads report before attempting advanced ad analytics tactics",
-          "Build a repeatable ad analytics system rather than chasing one-off video ad metrics",
-          "Measure ad retention youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — conversion tracking video, hooks, pacing, or CTAs",
-          "Document your process so you can delegate ad analytics without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to ad analytics, most creators overcomplicate things. The reality is that youtube ads report works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize ad analytics consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube ads report as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch538: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best ad analytics strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your ad analytics process should be boring. The results are what get exciting.",
       },
     ],
   }

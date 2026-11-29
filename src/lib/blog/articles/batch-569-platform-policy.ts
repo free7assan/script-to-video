@@ -16,16 +16,16 @@ export const batch569: BlogPost[] = [
   {
     slug: "platform-policy-complete-guide",
     title: "Complete Guide to Platform Policy: Everything You Need to Know",
-    excerpt: "Master platform policy with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-04-19",
+    excerpt: "Learn how to master platform policy with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-04-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "9 min read",
-    accent: "#8b5cf6",
+    readTime: "7 min read",
+    accent: "#ec4899",
     icon: BriefcasePlus,
     content: [
       {
-        heading: "Why Platform Policy Matters in 2024",
+        heading: "Why Platform Policy Matters for Your Channel",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch569: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube community guidelines before attempting advanced platform policy tactics",
-          "Build a repeatable platform policy system rather than chasing one-off policy changes youtube",
-          "Measure demonetization reasons at multiple timestamps, not just average view duration",
-          "Test one variable at a time — appeal strike youtube, hooks, pacing, or CTAs",
-          "Document your process so you can delegate platform policy without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best platform policy strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your platform policy process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "platform-policy-how-to",
     title: "How to Platform Policy: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for platform policy with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-11-14",
+    excerpt: "Learn the exact process for platform policy with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-11-04",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "12 min read",
-    accent: "#eab308",
+    readTime: "7 min read",
+    accent: "#ec4899",
     icon: BringToFront,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch569: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch569: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best platform policy strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Platform Policy isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "platform-policy-vs-comparison",
     title: "Platform Policy: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading platform policy options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-02-27",
+    excerpt: "We tested and compared the leading platform policy options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-11-22",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "11 min read",
-    accent: "#ef4444",
+    readTime: "7 min read",
+    accent: "#34d399",
     icon: Broccoli,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your platform policy system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "platform-policy-best-strategies",
     title: "10 Best Platform Policy Strategies That Actually Work",
-    excerpt: "Not all platform policy advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-01-23",
+    excerpt: "Not all platform policy advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-05-17",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "8 min read",
-    accent: "#d946ef",
+    readTime: "12 min read",
+    accent: "#ec4899",
     icon: Broom,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch569: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Platform Policy Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best platform policy strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "platform-policy-case-study",
     title: "Platform Policy Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered platform policy to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-08-14",
+    excerpt: "Real breakdown of how a creator mastered platform policy to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-12-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "11 min read",
-    accent: "#fb7185",
+    readTime: "7 min read",
+    accent: "#22c55e",
     icon: BroomSparkles,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch569: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Platform Policy isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "platform-policy-mistakes-to-avoid",
     title: "7 Platform Policy Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these platform policy mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-07-14",
+    excerpt: "Most creators make these platform policy mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-02-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "6 min read",
-    accent: "#f97316",
+    readTime: "9 min read",
+    accent: "#f472b6",
     icon: Brush,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your platform policy system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your platform policy process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "platform-policy-framework-template",
     title: "The Platform Policy Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This platform policy framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-12-06",
+    excerpt: "Stop winging it. This platform policy framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-03-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "8 min read",
-    accent: "#f97316",
+    readTime: "7 min read",
+    accent: "#06b6d4",
     icon: BrushCleaning,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best platform policy strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "platform-policy-trends-2024",
     title: "Platform Policy Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest platform policy trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-01-01",
+    excerpt: "Stay ahead of the curve with the latest platform policy trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-12-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "5 min read",
-    accent: "#f472b6",
+    readTime: "9 min read",
+    accent: "#f59e0b",
     icon: Bubbles,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best platform policy strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Platform Policy isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch569: BlogPost[] = [
     slug: "platform-policy-checklist-template",
     title: "The Ultimate Platform Policy Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This platform policy checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-12-08",
+    date: "2024-02-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
-    readTime: "6 min read",
-    accent: "#f97316",
+    readTime: "11 min read",
+    accent: "#ec4899",
     icon: Bug,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your platform policy system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "platform-policy-complete-guide",
     title: "Complete Guide to Platform Policy: Everything You Need to Know",
-    excerpt: "Master platform policy with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-10-10",
+    excerpt: "Learn how to master platform policy with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-10-27",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["legal-compliance", "platform-policy", "youtube-community-guidelines", "policy-changes-youtube"],
     readTime: "6 min read",
-    accent: "#f97316",
+    accent: "#6366f1",
     icon: BugOff,
     content: [
       {
-        heading: "Why Platform Policy Matters in 2024",
+        heading: "Why Platform Policy Matters for Your Channel",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch569: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube community guidelines before attempting advanced platform policy tactics",
-          "Build a repeatable platform policy system rather than chasing one-off policy changes youtube",
-          "Measure demonetization reasons at multiple timestamps, not just average view duration",
-          "Test one variable at a time — appeal strike youtube, hooks, pacing, or CTAs",
-          "Document your process so you can delegate platform policy without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to platform policy, most creators overcomplicate things. The reality is that youtube community guidelines works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize platform policy consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube community guidelines as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch569: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your platform policy system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   }

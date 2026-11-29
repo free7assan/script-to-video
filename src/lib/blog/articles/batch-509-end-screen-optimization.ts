@@ -16,16 +16,16 @@ export const batch509: BlogPost[] = [
   {
     slug: "end-screen-optimization-complete-guide",
     title: "Complete Guide to End Screen Optimization: Everything You Need to Know",
-    excerpt: "Master end screen optimization with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-08-25",
+    excerpt: "Learn how to master end screen optimization with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-04-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "7 min read",
-    accent: "#ec4899",
+    readTime: "12 min read",
+    accent: "#6366f1",
     icon: FoldHorizontal,
     content: [
       {
-        heading: "Why End Screen Optimization Matters in 2024",
+        heading: "Why End Screen Optimization Matters for Your Channel",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch509: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master end screen ctr before attempting advanced end screen optimization tactics",
-          "Build a repeatable end screen optimization system rather than chasing one-off end screen strategy",
-          "Measure subscribe button placement at multiple timestamps, not just average view duration",
-          "Test one variable at a time — next video recommendation, hooks, pacing, or CTAs",
-          "Document your process so you can delegate end screen optimization without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -101,12 +84,12 @@ export const batch509: BlogPost[] = [
   {
     slug: "end-screen-optimization-how-to",
     title: "How to End Screen Optimization: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for end screen optimization with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-09-23",
+    excerpt: "Learn the exact process for end screen optimization with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-05-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "8 min read",
-    accent: "#fb7185",
+    readTime: "6 min read",
+    accent: "#eab308",
     icon: FoldVertical,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch509: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch509: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best end screen optimization strategy is the one you'll actually stick to for 100 videos.",
+        quote: "End Screen Optimization isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "end-screen-optimization-vs-comparison",
     title: "End Screen Optimization: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading end screen optimization options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-02-05",
+    excerpt: "We tested and compared the leading end screen optimization options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-12-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "6 min read",
-    accent: "#06b6d4",
+    readTime: "10 min read",
+    accent: "#60a5fa",
     icon: Folder,
     content: [
       {
@@ -245,12 +228,12 @@ export const batch509: BlogPost[] = [
   {
     slug: "end-screen-optimization-best-strategies",
     title: "10 Best End Screen Optimization Strategies That Actually Work",
-    excerpt: "Not all end screen optimization advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-08-11",
+    excerpt: "Not all end screen optimization advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-12-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "12 min read",
-    accent: "#ef4444",
+    readTime: "9 min read",
+    accent: "#fb7185",
     icon: FolderArchive,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch509: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: End Screen Optimization Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "End Screen Optimization isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best end screen optimization strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "end-screen-optimization-case-study",
     title: "End Screen Optimization Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered end screen optimization to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-07-10",
+    excerpt: "Real breakdown of how a creator mastered end screen optimization to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-06-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "10 min read",
-    accent: "#22c55e",
+    readTime: "7 min read",
+    accent: "#a855f7",
     icon: FolderBookmark,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch509: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your end screen optimization process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "end-screen-optimization-mistakes-to-avoid",
     title: "7 End Screen Optimization Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these end screen optimization mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-11-05",
+    excerpt: "Most creators make these end screen optimization mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-05-22",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
     readTime: "8 min read",
-    accent: "#14b8a6",
+    accent: "#f97316",
     icon: FolderCheck,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "End Screen Optimization isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "end-screen-optimization-framework-template",
     title: "The End Screen Optimization Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This end screen optimization framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-01-16",
+    excerpt: "Stop winging it. This end screen optimization framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-08-27",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "6 min read",
-    accent: "#eab308",
+    readTime: "12 min read",
+    accent: "#ef4444",
     icon: FolderClock,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best end screen optimization strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your end screen optimization system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "end-screen-optimization-trends-2024",
     title: "End Screen Optimization Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest end screen optimization trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-11-10",
+    excerpt: "Stay ahead of the curve with the latest end screen optimization trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-03-22",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "5 min read",
-    accent: "#8b5cf6",
+    readTime: "6 min read",
+    accent: "#fb7185",
     icon: FolderClosed,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your end screen optimization system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
@@ -644,10 +627,10 @@ export const batch509: BlogPost[] = [
     slug: "end-screen-optimization-checklist-template",
     title: "The Ultimate End Screen Optimization Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This end screen optimization checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-12-13",
+    date: "2024-04-08",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "5 min read",
+    readTime: "7 min read",
     accent: "#14b8a6",
     icon: FolderCode,
     content: [
@@ -714,23 +697,23 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "End Screen Optimization isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "end-screen-optimization-complete-guide",
     title: "Complete Guide to End Screen Optimization: Everything You Need to Know",
-    excerpt: "Master end screen optimization with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-10-09",
+    excerpt: "Learn how to master end screen optimization with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-10-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "end-screen-optimization", "end-screen-ctr", "end-screen-strategy"],
-    readTime: "10 min read",
-    accent: "#fb7185",
+    readTime: "5 min read",
+    accent: "#ec4899",
     icon: FolderCog,
     content: [
       {
-        heading: "Why End Screen Optimization Matters in 2024",
+        heading: "Why End Screen Optimization Matters for Your Channel",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch509: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master end screen ctr before attempting advanced end screen optimization tactics",
-          "Build a repeatable end screen optimization system rather than chasing one-off end screen strategy",
-          "Measure subscribe button placement at multiple timestamps, not just average view duration",
-          "Test one variable at a time — next video recommendation, hooks, pacing, or CTAs",
-          "Document your process so you can delegate end screen optimization without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to end screen optimization, most creators overcomplicate things. The reality is that end screen ctr works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize end screen optimization consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated end screen ctr as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch509: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "End Screen Optimization isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   }

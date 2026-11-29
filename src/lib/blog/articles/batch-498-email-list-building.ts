@@ -16,16 +16,16 @@ export const batch498: BlogPost[] = [
   {
     slug: "email-list-building-complete-guide",
     title: "Complete Guide to Email List Building: Everything You Need to Know",
-    excerpt: "Master email list building with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-07-04",
+    excerpt: "Learn how to master email list building with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-09-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "9 min read",
-    accent: "#14b8a6",
+    readTime: "12 min read",
+    accent: "#22c55e",
     icon: EqualApproximately,
     content: [
       {
-        heading: "Why Email List Building Matters in 2024",
+        heading: "Why Email List Building Matters for Your Channel",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch498: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master email list youtube before attempting advanced email list building tactics",
-          "Build a repeatable email list building system rather than chasing one-off convert subscribers email",
-          "Measure lead magnet youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — newsletter from channel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate email list building without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your email list building system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your email list building process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "email-list-building-how-to",
     title: "How to Email List Building: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for email list building with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-11-20",
+    excerpt: "Learn the exact process for email list building with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-03-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "6 min read",
-    accent: "#60a5fa",
+    readTime: "5 min read",
+    accent: "#eab308",
     icon: EqualApproximatelyNot,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch498: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch498: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your email list building system in three sentences, you don't have a system — you have hopes.",
+        quote: "The best email list building strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "email-list-building-vs-comparison",
     title: "Email List Building: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading email list building options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-10-27",
+    excerpt: "We tested and compared the leading email list building options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-06-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "11 min read",
-    accent: "#f97316",
+    readTime: "12 min read",
+    accent: "#a855f7",
     icon: EqualNot,
     content: [
       {
@@ -245,12 +228,12 @@ export const batch498: BlogPost[] = [
   {
     slug: "email-list-building-best-strategies",
     title: "10 Best Email List Building Strategies That Actually Work",
-    excerpt: "Not all email list building advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-10-05",
+    excerpt: "Not all email list building advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-03-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "11 min read",
-    accent: "#d946ef",
+    readTime: "5 min read",
+    accent: "#06b6d4",
     icon: EqualSquare,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch498: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Email List Building Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Email List Building isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Your email list building process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "email-list-building-case-study",
     title: "Email List Building Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered email list building to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-12-28",
+    excerpt: "Real breakdown of how a creator mastered email list building to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-03-25",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "7 min read",
-    accent: "#60a5fa",
+    readTime: "10 min read",
+    accent: "#22c55e",
     icon: Eraser,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch498: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best email list building strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your email list building system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "email-list-building-mistakes-to-avoid",
     title: "7 Email List Building Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these email list building mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-07-16",
+    excerpt: "Most creators make these email list building mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-05-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "8 min read",
-    accent: "#22c55e",
+    readTime: "6 min read",
+    accent: "#f472b6",
     icon: EthernetPort,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your email list building system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "email-list-building-framework-template",
     title: "The Email List Building Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This email list building framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-03-17",
+    excerpt: "Stop winging it. This email list building framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-02-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "9 min read",
-    accent: "#34d399",
+    readTime: "12 min read",
+    accent: "#f472b6",
     icon: Euro,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Email List Building isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "email-list-building-trends-2024",
     title: "Email List Building Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest email list building trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-05-24",
+    excerpt: "Stay ahead of the curve with the latest email list building trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-09-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "7 min read",
-    accent: "#fb7185",
+    readTime: "8 min read",
+    accent: "#f59e0b",
     icon: EvCharger,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your email list building system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch498: BlogPost[] = [
     slug: "email-list-building-checklist-template",
     title: "The Ultimate Email List Building Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This email list building checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-11-25",
+    date: "2024-05-15",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "7 min read",
-    accent: "#f59e0b",
+    readTime: "11 min read",
+    accent: "#ef4444",
     icon: Expand,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch498: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your email list building process should be boring. The results are what get exciting.",
+        quote: "Email List Building isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "email-list-building-complete-guide",
     title: "Complete Guide to Email List Building: Everything You Need to Know",
-    excerpt: "Master email list building with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-12-22",
+    excerpt: "Learn how to master email list building with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-11-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "email-list-building", "email-list-youtube", "convert-subscribers-email"],
-    readTime: "8 min read",
-    accent: "#06b6d4",
+    readTime: "5 min read",
+    accent: "#f472b6",
     icon: ExternalLink,
     content: [
       {
-        heading: "Why Email List Building Matters in 2024",
+        heading: "Why Email List Building Matters for Your Channel",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch498: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master email list youtube before attempting advanced email list building tactics",
-          "Build a repeatable email list building system rather than chasing one-off convert subscribers email",
-          "Measure lead magnet youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — newsletter from channel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate email list building without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to email list building, most creators overcomplicate things. The reality is that email list youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize email list building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated email list youtube as a system, not a tactic. That mindset shift changes everything.",

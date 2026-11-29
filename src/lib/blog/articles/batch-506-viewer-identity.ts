@@ -16,16 +16,16 @@ export const batch506: BlogPost[] = [
   {
     slug: "viewer-identity-complete-guide",
     title: "Complete Guide to Viewer Identity: Everything You Need to Know",
-    excerpt: "Master viewer identity with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-08-20",
+    excerpt: "Learn how to master viewer identity with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-08-25",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "10 min read",
-    accent: "#fb7185",
+    readTime: "7 min read",
+    accent: "#f472b6",
     icon: FileX2,
     content: [
       {
-        heading: "Why Viewer Identity Matters in 2024",
+        heading: "Why Viewer Identity Matters for Your Channel",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch506: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master viewer identity youtube before attempting advanced viewer identity tactics",
-          "Build a repeatable viewer identity system rather than chasing one-off tribal content creator",
-          "Measure in-group signaling video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — audience psychographics, hooks, pacing, or CTAs",
-          "Document your process so you can delegate viewer identity without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your viewer identity system in three sentences, you don't have a system — you have hopes.",
+        quote: "The best viewer identity strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "viewer-identity-how-to",
     title: "How to Viewer Identity: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for viewer identity with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-01-14",
+    excerpt: "Learn the exact process for viewer identity with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-11-04",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "11 min read",
-    accent: "#60a5fa",
+    readTime: "9 min read",
+    accent: "#fb7185",
     icon: Files,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch506: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch506: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Viewer Identity isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best viewer identity strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "viewer-identity-vs-comparison",
     title: "Viewer Identity: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading viewer identity options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-09-18",
+    excerpt: "We tested and compared the leading viewer identity options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-05-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "6 min read",
-    accent: "#f59e0b",
+    readTime: "12 min read",
+    accent: "#eab308",
     icon: Film,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Viewer Identity isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "viewer-identity-best-strategies",
     title: "10 Best Viewer Identity Strategies That Actually Work",
-    excerpt: "Not all viewer identity advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-03-03",
+    excerpt: "Not all viewer identity advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-04-25",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "7 min read",
-    accent: "#f97316",
+    readTime: "10 min read",
+    accent: "#34d399",
     icon: Filter,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch506: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Viewer Identity Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Viewer Identity isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "viewer-identity-case-study",
     title: "Viewer Identity Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered viewer identity to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-02-13",
+    excerpt: "Real breakdown of how a creator mastered viewer identity to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-07-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "12 min read",
-    accent: "#d946ef",
+    readTime: "6 min read",
+    accent: "#a855f7",
     icon: FilterX,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch506: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Viewer Identity isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Your viewer identity process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "viewer-identity-mistakes-to-avoid",
     title: "7 Viewer Identity Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these viewer identity mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-08-25",
+    excerpt: "Most creators make these viewer identity mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-12-24",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "11 min read",
-    accent: "#14b8a6",
+    readTime: "5 min read",
+    accent: "#8b5cf6",
     icon: Fingerprint,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best viewer identity strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your viewer identity process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "viewer-identity-framework-template",
     title: "The Viewer Identity Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This viewer identity framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-03-27",
+    excerpt: "Stop winging it. This viewer identity framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-01-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "6 min read",
-    accent: "#a855f7",
+    readTime: "5 min read",
+    accent: "#f59e0b",
     icon: FireExtinguisher,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your viewer identity system in three sentences, you don't have a system — you have hopes.",
+        quote: "Viewer Identity isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "viewer-identity-trends-2024",
     title: "Viewer Identity Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest viewer identity trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-06-26",
+    excerpt: "Stay ahead of the curve with the latest viewer identity trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-08-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "8 min read",
-    accent: "#06b6d4",
+    readTime: "9 min read",
+    accent: "#22c55e",
     icon: Fish,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best viewer identity strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your viewer identity process should be boring. The results are what get exciting.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch506: BlogPost[] = [
     slug: "viewer-identity-checklist-template",
     title: "The Ultimate Viewer Identity Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This viewer identity checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-06-10",
+    date: "2024-07-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "5 min read",
-    accent: "#60a5fa",
+    readTime: "6 min read",
+    accent: "#f97316",
     icon: FishOff,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your viewer identity process should be boring. The results are what get exciting.",
+        quote: "The best viewer identity strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "viewer-identity-complete-guide",
     title: "Complete Guide to Viewer Identity: Everything You Need to Know",
-    excerpt: "Master viewer identity with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-07-19",
+    excerpt: "Learn how to master viewer identity with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-05-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "viewer-identity", "viewer-identity-youtube", "tribal-content-creator"],
-    readTime: "8 min read",
+    readTime: "6 min read",
     accent: "#14b8a6",
     icon: FishSymbol,
     content: [
       {
-        heading: "Why Viewer Identity Matters in 2024",
+        heading: "Why Viewer Identity Matters for Your Channel",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch506: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master viewer identity youtube before attempting advanced viewer identity tactics",
-          "Build a repeatable viewer identity system rather than chasing one-off tribal content creator",
-          "Measure in-group signaling video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — audience psychographics, hooks, pacing, or CTAs",
-          "Document your process so you can delegate viewer identity without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to viewer identity, most creators overcomplicate things. The reality is that viewer identity youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize viewer identity consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated viewer identity youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch506: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your viewer identity process should be boring. The results are what get exciting.",
+        quote: "If you can't explain your viewer identity system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   }

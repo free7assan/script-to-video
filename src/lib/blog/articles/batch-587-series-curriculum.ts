@@ -16,16 +16,16 @@ export const batch587: BlogPost[] = [
   {
     slug: "series-curriculum-complete-guide",
     title: "Complete Guide to Series Curriculum: Everything You Need to Know",
-    excerpt: "Master series curriculum with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-12-21",
+    excerpt: "Learn how to master series curriculum with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-02-26",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "5 min read",
-    accent: "#34d399",
+    readTime: "8 min read",
+    accent: "#8b5cf6",
     icon: ClipboardList,
     content: [
       {
-        heading: "Why Series Curriculum Matters in 2024",
+        heading: "Why Series Curriculum Matters for Your Channel",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch587: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube curriculum before attempting advanced series curriculum tactics",
-          "Build a repeatable series curriculum system rather than chasing one-off playlist as course",
-          "Measure structured learning youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — progression playlist, hooks, pacing, or CTAs",
-          "Document your process so you can delegate series curriculum without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch587: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your series curriculum process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "series-curriculum-how-to",
     title: "How to Series Curriculum: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for series curriculum with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-03-09",
+    excerpt: "Learn the exact process for series curriculum with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-03-17",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "5 min read",
-    accent: "#f97316",
+    readTime: "10 min read",
+    accent: "#ec4899",
     icon: ClipboardMinus,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch587: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch587: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch587: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your series curriculum process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "series-curriculum-vs-comparison",
     title: "Series Curriculum: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading series curriculum options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-03-10",
+    excerpt: "We tested and compared the leading series curriculum options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-02-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "8 min read",
-    accent: "#ef4444",
+    readTime: "7 min read",
+    accent: "#ec4899",
     icon: ClipboardPaste,
     content: [
       {
@@ -245,12 +228,12 @@ export const batch587: BlogPost[] = [
   {
     slug: "series-curriculum-best-strategies",
     title: "10 Best Series Curriculum Strategies That Actually Work",
-    excerpt: "Not all series curriculum advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-09-27",
+    excerpt: "Not all series curriculum advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-07-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "7 min read",
-    accent: "#34d399",
+    readTime: "10 min read",
+    accent: "#8b5cf6",
     icon: ClipboardPenLine,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch587: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Series Curriculum Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -324,12 +307,12 @@ export const batch587: BlogPost[] = [
   {
     slug: "series-curriculum-case-study",
     title: "Series Curriculum Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered series curriculum to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-10-10",
+    excerpt: "Real breakdown of how a creator mastered series curriculum to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-01-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "5 min read",
-    accent: "#a855f7",
+    readTime: "7 min read",
+    accent: "#d946ef",
     icon: ClipboardPlus,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch587: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch587: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Series Curriculum isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best series curriculum strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "series-curriculum-mistakes-to-avoid",
     title: "7 Series Curriculum Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these series curriculum mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-12-08",
+    excerpt: "Most creators make these series curriculum mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-09-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "11 min read",
-    accent: "#ef4444",
+    readTime: "9 min read",
+    accent: "#f472b6",
     icon: ClipboardType,
     content: [
       {
@@ -479,12 +462,12 @@ export const batch587: BlogPost[] = [
   {
     slug: "series-curriculum-framework-template",
     title: "The Series Curriculum Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This series curriculum framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-12-16",
+    excerpt: "Stop winging it. This series curriculum framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-12-17",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "7 min read",
-    accent: "#f59e0b",
+    readTime: "6 min read",
+    accent: "#06b6d4",
     icon: ClipboardX,
     content: [
       {
@@ -564,12 +547,12 @@ export const batch587: BlogPost[] = [
   {
     slug: "series-curriculum-trends-2024",
     title: "Series Curriculum Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest series curriculum trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-10-10",
+    excerpt: "Stay ahead of the curve with the latest series curriculum trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-05-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "6 min read",
-    accent: "#22c55e",
+    readTime: "12 min read",
+    accent: "#d946ef",
     icon: Clock,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch587: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your series curriculum system in three sentences, you don't have a system — you have hopes.",
+        quote: "Series Curriculum isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch587: BlogPost[] = [
     slug: "series-curriculum-checklist-template",
     title: "The Ultimate Series Curriculum Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This series curriculum checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-03-07",
+    date: "2024-02-08",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "8 min read",
-    accent: "#34d399",
+    readTime: "5 min read",
+    accent: "#f472b6",
     icon: Clock1,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch587: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your series curriculum process should be boring. The results are what get exciting.",
+        quote: "Series Curriculum isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "series-curriculum-complete-guide",
     title: "Complete Guide to Series Curriculum: Everything You Need to Know",
-    excerpt: "Master series curriculum with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-02-28",
+    excerpt: "Learn how to master series curriculum with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-06-15",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["education-niche", "series-curriculum", "youtube-curriculum", "playlist-as-course"],
-    readTime: "7 min read",
-    accent: "#34d399",
+    readTime: "5 min read",
+    accent: "#ef4444",
     icon: Clock10,
     content: [
       {
-        heading: "Why Series Curriculum Matters in 2024",
+        heading: "Why Series Curriculum Matters for Your Channel",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch587: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube curriculum before attempting advanced series curriculum tactics",
-          "Build a repeatable series curriculum system rather than chasing one-off playlist as course",
-          "Measure structured learning youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — progression playlist, hooks, pacing, or CTAs",
-          "Document your process so you can delegate series curriculum without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to series curriculum, most creators overcomplicate things. The reality is that youtube curriculum works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize series curriculum consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube curriculum as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch587: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best series curriculum strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your series curriculum system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   }

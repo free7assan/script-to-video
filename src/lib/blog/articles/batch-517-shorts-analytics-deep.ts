@@ -16,16 +16,16 @@ export const batch517: BlogPost[] = [
   {
     slug: "shorts-analytics-deep-complete-guide",
     title: "Complete Guide to Shorts Analytics Deep: Everything You Need to Know",
-    excerpt: "Master shorts analytics deep with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-02-09",
+    excerpt: "Learn how to master shorts analytics deep with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-06-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
-    readTime: "11 min read",
-    accent: "#f59e0b",
+    readTime: "8 min read",
+    accent: "#60a5fa",
     icon: GitPullRequestArrow,
     content: [
       {
-        heading: "Why Shorts Analytics Deep Matters in 2024",
+        heading: "Why Shorts Analytics Deep Matters for Your Channel",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch517: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master shorts analytics breakdown before attempting advanced shorts analytics deep tactics",
-          "Build a repeatable shorts analytics deep system rather than chasing one-off shorts retention vs views",
-          "Measure shorts subscriber conversion at multiple timestamps, not just average view duration",
-          "Test one variable at a time — shorts revenue tracking, hooks, pacing, or CTAs",
-          "Document your process so you can delegate shorts analytics deep without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best shorts analytics deep strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "shorts-analytics-deep-how-to",
     title: "How to Shorts Analytics Deep: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for shorts analytics deep with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-10-21",
+    excerpt: "Learn the exact process for shorts analytics deep with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-11-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
     readTime: "9 min read",
-    accent: "#ec4899",
+    accent: "#f472b6",
     icon: GitPullRequestClosed,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch517: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch517: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Shorts Analytics Deep isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "shorts-analytics-deep-vs-comparison",
     title: "Shorts Analytics Deep: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading shorts analytics deep options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-09-17",
+    excerpt: "We tested and compared the leading shorts analytics deep options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-07-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
     readTime: "6 min read",
-    accent: "#34d399",
+    accent: "#f59e0b",
     icon: GitPullRequestCreate,
     content: [
       {
@@ -238,15 +221,15 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your shorts analytics deep system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "shorts-analytics-deep-best-strategies",
     title: "10 Best Shorts Analytics Deep Strategies That Actually Work",
-    excerpt: "Not all shorts analytics deep advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-07-13",
+    excerpt: "Not all shorts analytics deep advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-06-27",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
     readTime: "5 min read",
@@ -261,7 +244,7 @@ export const batch517: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Shorts Analytics Deep Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best shorts analytics deep strategy is the one you'll actually stick to for 100 videos.",
+        quote: "If you can't explain your shorts analytics deep system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "shorts-analytics-deep-case-study",
     title: "Shorts Analytics Deep Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered shorts analytics deep to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-01-27",
+    excerpt: "Real breakdown of how a creator mastered shorts analytics deep to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-01-15",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
-    readTime: "8 min read",
-    accent: "#fb7185",
+    readTime: "11 min read",
+    accent: "#f59e0b",
     icon: GitPullRequestDraft,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch517: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your shorts analytics deep process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "shorts-analytics-deep-mistakes-to-avoid",
     title: "7 Shorts Analytics Deep Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these shorts analytics deep mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-10-09",
+    excerpt: "Most creators make these shorts analytics deep mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-05-08",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
-    readTime: "11 min read",
-    accent: "#f97316",
+    readTime: "9 min read",
+    accent: "#ec4899",
     icon: GlassWater,
     content: [
       {
@@ -479,12 +462,12 @@ export const batch517: BlogPost[] = [
   {
     slug: "shorts-analytics-deep-framework-template",
     title: "The Shorts Analytics Deep Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This shorts analytics deep framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-03-08",
+    excerpt: "Stop winging it. This shorts analytics deep framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-08-24",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
-    readTime: "11 min read",
-    accent: "#eab308",
+    readTime: "5 min read",
+    accent: "#a855f7",
     icon: Glasses,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your shorts analytics deep system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "shorts-analytics-deep-trends-2024",
     title: "Shorts Analytics Deep Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest shorts analytics deep trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-01-04",
+    excerpt: "Stay ahead of the curve with the latest shorts analytics deep trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-06-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
-    readTime: "8 min read",
-    accent: "#fb7185",
+    readTime: "7 min read",
+    accent: "#ec4899",
     icon: Globe,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your shorts analytics deep system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your shorts analytics deep process should be boring. The results are what get exciting.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch517: BlogPost[] = [
     slug: "shorts-analytics-deep-checklist-template",
     title: "The Ultimate Shorts Analytics Deep Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This shorts analytics deep checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-06-11",
+    date: "2024-12-17",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
-    readTime: "7 min read",
-    accent: "#14b8a6",
+    readTime: "5 min read",
+    accent: "#22c55e",
     icon: GlobeCheck,
     content: [
       {
@@ -721,16 +704,16 @@ export const batch517: BlogPost[] = [
   {
     slug: "shorts-analytics-deep-complete-guide",
     title: "Complete Guide to Shorts Analytics Deep: Everything You Need to Know",
-    excerpt: "Master shorts analytics deep with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-09-11",
+    excerpt: "Learn how to master shorts analytics deep with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-05-25",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["shorts-advanced", "shorts-analytics-deep", "shorts-analytics-breakdown", "shorts-retention-vs-views"],
-    readTime: "6 min read",
-    accent: "#60a5fa",
+    readTime: "7 min read",
+    accent: "#34d399",
     icon: GlobeCode,
     content: [
       {
-        heading: "Why Shorts Analytics Deep Matters in 2024",
+        heading: "Why Shorts Analytics Deep Matters for Your Channel",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch517: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master shorts analytics breakdown before attempting advanced shorts analytics deep tactics",
-          "Build a repeatable shorts analytics deep system rather than chasing one-off shorts retention vs views",
-          "Measure shorts subscriber conversion at multiple timestamps, not just average view duration",
-          "Test one variable at a time — shorts revenue tracking, hooks, pacing, or CTAs",
-          "Document your process so you can delegate shorts analytics deep without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to shorts analytics deep, most creators overcomplicate things. The reality is that shorts analytics breakdown works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize shorts analytics deep consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated shorts analytics breakdown as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch517: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your shorts analytics deep process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   }

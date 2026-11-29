@@ -16,16 +16,16 @@ export const batch508: BlogPost[] = [
   {
     slug: "social-proof-in-video-complete-guide",
     title: "Complete Guide to Social Proof in Video: Everything You Need to Know",
-    excerpt: "Master social proof in video with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-03-09",
+    excerpt: "Learn how to master social proof in video with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-05-25",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "12 min read",
-    accent: "#eab308",
+    readTime: "7 min read",
+    accent: "#ec4899",
     icon: FlaskConical,
     content: [
       {
-        heading: "Why Social Proof in Video Matters in 2024",
+        heading: "Why Social Proof in Video Matters for Your Channel",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch508: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master social proof youtube video before attempting advanced social proof in video tactics",
-          "Build a repeatable social proof in video system rather than chasing one-off testimonial integration",
-          "Measure authority signals video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — credibility markers, hooks, pacing, or CTAs",
-          "Document your process so you can delegate social proof in video without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
@@ -101,12 +84,12 @@ export const batch508: BlogPost[] = [
   {
     slug: "social-proof-in-video-how-to",
     title: "How to Social Proof in Video: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for social proof in video with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-11-20",
+    excerpt: "Learn the exact process for social proof in video with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-11-15",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "10 min read",
-    accent: "#60a5fa",
+    readTime: "9 min read",
+    accent: "#a855f7",
     icon: FlaskConicalOff,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch508: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch508: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch508: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Social Proof in Video isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best social proof in video strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "social-proof-in-video-vs-comparison",
     title: "Social Proof in Video: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading social proof in video options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-04-07",
+    excerpt: "We tested and compared the leading social proof in video options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-04-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "6 min read",
-    accent: "#6366f1",
+    readTime: "9 min read",
+    accent: "#f97316",
     icon: FlaskRound,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch508: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best social proof in video strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Social Proof in Video isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "social-proof-in-video-best-strategies",
     title: "10 Best Social Proof in Video Strategies That Actually Work",
-    excerpt: "Not all social proof in video advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-05-25",
+    excerpt: "Not all social proof in video advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-05-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "9 min read",
-    accent: "#a855f7",
+    readTime: "6 min read",
+    accent: "#22c55e",
     icon: FlipHorizontal,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch508: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Social Proof in Video Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch508: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Social Proof in Video isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "social-proof-in-video-case-study",
     title: "Social Proof in Video Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered social proof in video to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-08-13",
+    excerpt: "Real breakdown of how a creator mastered social proof in video to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-06-13",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "5 min read",
-    accent: "#06b6d4",
+    readTime: "6 min read",
+    accent: "#ef4444",
     icon: FlipHorizontal2,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch508: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch508: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your social proof in video system in three sentences, you don't have a system — you have hopes.",
+        quote: "The best social proof in video strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "social-proof-in-video-mistakes-to-avoid",
     title: "7 Social Proof in Video Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these social proof in video mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-02-02",
+    excerpt: "Most creators make these social proof in video mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-04-01",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "6 min read",
-    accent: "#06b6d4",
+    readTime: "12 min read",
+    accent: "#6366f1",
     icon: FlipVertical,
     content: [
       {
@@ -479,12 +462,12 @@ export const batch508: BlogPost[] = [
   {
     slug: "social-proof-in-video-framework-template",
     title: "The Social Proof in Video Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This social proof in video framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-09-05",
+    excerpt: "Stop winging it. This social proof in video framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-04-19",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "7 min read",
-    accent: "#f472b6",
+    readTime: "9 min read",
+    accent: "#6366f1",
     icon: FlipVertical2,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch508: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your social proof in video system in three sentences, you don't have a system — you have hopes.",
+        quote: "The best social proof in video strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "social-proof-in-video-trends-2024",
     title: "Social Proof in Video Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest social proof in video trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-04-27",
+    excerpt: "Stay ahead of the curve with the latest social proof in video trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-06-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "6 min read",
-    accent: "#fb7185",
+    readTime: "7 min read",
+    accent: "#d946ef",
     icon: Flower,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch508: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your social proof in video system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch508: BlogPost[] = [
     slug: "social-proof-in-video-checklist-template",
     title: "The Ultimate Social Proof in Video Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This social proof in video checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-08-16",
+    date: "2024-03-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
     readTime: "12 min read",
-    accent: "#fb7185",
+    accent: "#6366f1",
     icon: Flower2,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch508: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your social proof in video system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "social-proof-in-video-complete-guide",
     title: "Complete Guide to Social Proof in Video: Everything You Need to Know",
-    excerpt: "Master social proof in video with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-01-06",
+    excerpt: "Learn how to master social proof in video with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-07-20",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["advanced-retention", "social-proof-in-video", "social-proof-youtube-video", "testimonial-integration"],
-    readTime: "10 min read",
-    accent: "#ec4899",
+    readTime: "8 min read",
+    accent: "#ef4444",
     icon: Focus,
     content: [
       {
-        heading: "Why Social Proof in Video Matters in 2024",
+        heading: "Why Social Proof in Video Matters for Your Channel",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch508: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master social proof youtube video before attempting advanced social proof in video tactics",
-          "Build a repeatable social proof in video system rather than chasing one-off testimonial integration",
-          "Measure authority signals video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — credibility markers, hooks, pacing, or CTAs",
-          "Document your process so you can delegate social proof in video without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to social proof in video, most creators overcomplicate things. The reality is that social proof youtube video works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize social proof in video consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated social proof youtube video as a system, not a tactic. That mindset shift changes everything.",

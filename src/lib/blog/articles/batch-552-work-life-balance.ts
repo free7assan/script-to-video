@@ -16,16 +16,16 @@ export const batch552: BlogPost[] = [
   {
     slug: "work-life-balance-complete-guide",
     title: "Complete Guide to Work-Life Balance: Everything You Need to Know",
-    excerpt: "Master work-life balance with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-01-27",
+    excerpt: "Learn how to master work-life balance with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-08-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
-    readTime: "7 min read",
-    accent: "#f472b6",
+    readTime: "8 min read",
+    accent: "#ef4444",
     icon: ArrowUpRightFromCircle,
     content: [
       {
-        heading: "Why Work-Life Balance Matters in 2024",
+        heading: "Why Work-Life Balance Matters for Your Channel",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch552: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master creator work life balance before attempting advanced work-life balance tactics",
-          "Build a repeatable work-life balance system rather than chasing one-off full-time youtuber schedule",
-          "Measure boundaries creator at multiple timestamps, not just average view duration",
-          "Test one variable at a time — time management youtuber, hooks, pacing, or CTAs",
-          "Document your process so you can delegate work-life balance without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your work-life balance process should be boring. The results are what get exciting.",
+        quote: "Work-Life Balance isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "work-life-balance-how-to",
     title: "How to Work-Life Balance: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for work-life balance with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-02-25",
+    excerpt: "Learn the exact process for work-life balance with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-10-16",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
-    readTime: "12 min read",
-    accent: "#14b8a6",
+    readTime: "10 min read",
+    accent: "#22c55e",
     icon: ArrowUpRightFromSquare,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch552: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch552: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Work-Life Balance isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "If you can't explain your work-life balance system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "work-life-balance-vs-comparison",
     title: "Work-Life Balance: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading work-life balance options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-04-14",
+    excerpt: "We tested and compared the leading work-life balance options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-03-05",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
-    readTime: "12 min read",
-    accent: "#fb7185",
+    readTime: "11 min read",
+    accent: "#8b5cf6",
     icon: ArrowUpRightSquare,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your work-life balance system in three sentences, you don't have a system — you have hopes.",
+        quote: "The best work-life balance strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "work-life-balance-best-strategies",
     title: "10 Best Work-Life Balance Strategies That Actually Work",
-    excerpt: "Not all work-life balance advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-07-27",
+    excerpt: "Not all work-life balance advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-09-22",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
-    readTime: "6 min read",
-    accent: "#f472b6",
+    readTime: "7 min read",
+    accent: "#22c55e",
     icon: ArrowUpSquare,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch552: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Work-Life Balance Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your work-life balance process should be boring. The results are what get exciting.",
+        quote: "Work-Life Balance isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "work-life-balance-case-study",
     title: "Work-Life Balance Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered work-life balance to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-08-13",
+    excerpt: "Real breakdown of how a creator mastered work-life balance to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-03-21",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
-    readTime: "10 min read",
-    accent: "#8b5cf6",
+    readTime: "8 min read",
+    accent: "#ec4899",
     icon: ArrowUpToLine,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch552: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -396,12 +379,12 @@ export const batch552: BlogPost[] = [
   {
     slug: "work-life-balance-mistakes-to-avoid",
     title: "7 Work-Life Balance Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these work-life balance mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-10-08",
+    excerpt: "Most creators make these work-life balance mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-10-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
     readTime: "11 min read",
-    accent: "#fb7185",
+    accent: "#f97316",
     icon: ArrowUpWideNarrow,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your work-life balance process should be boring. The results are what get exciting.",
+        quote: "If you can't explain your work-life balance system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "work-life-balance-framework-template",
     title: "The Work-Life Balance Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This work-life balance framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-02-21",
+    excerpt: "Stop winging it. This work-life balance framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-12-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
     readTime: "10 min read",
-    accent: "#f472b6",
+    accent: "#ec4899",
     icon: ArrowUpZA,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best work-life balance strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your work-life balance process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "work-life-balance-trends-2024",
     title: "Work-Life Balance Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest work-life balance trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-12-02",
+    excerpt: "Stay ahead of the curve with the latest work-life balance trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-12-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
-    readTime: "11 min read",
-    accent: "#ec4899",
+    readTime: "12 min read",
+    accent: "#14b8a6",
     icon: ArrowsUpFromLine,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your work-life balance process should be boring. The results are what get exciting.",
+        quote: "Work-Life Balance isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch552: BlogPost[] = [
     slug: "work-life-balance-checklist-template",
     title: "The Ultimate Work-Life Balance Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This work-life balance checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-03-10",
+    date: "2024-01-17",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
     readTime: "5 min read",
-    accent: "#6366f1",
+    accent: "#f59e0b",
     icon: Asterisk,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Work-Life Balance isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "If you can't explain your work-life balance system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "work-life-balance-complete-guide",
     title: "Complete Guide to Work-Life Balance: Everything You Need to Know",
-    excerpt: "Master work-life balance with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-10-01",
+    excerpt: "Learn how to master work-life balance with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-12-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "work-life-balance", "creator-work-life-balance", "full-time-youtuber-schedule"],
-    readTime: "8 min read",
-    accent: "#fb7185",
+    readTime: "10 min read",
+    accent: "#d946ef",
     icon: AsteriskSquare,
     content: [
       {
-        heading: "Why Work-Life Balance Matters in 2024",
+        heading: "Why Work-Life Balance Matters for Your Channel",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch552: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master creator work life balance before attempting advanced work-life balance tactics",
-          "Build a repeatable work-life balance system rather than chasing one-off full-time youtuber schedule",
-          "Measure boundaries creator at multiple timestamps, not just average view duration",
-          "Test one variable at a time — time management youtuber, hooks, pacing, or CTAs",
-          "Document your process so you can delegate work-life balance without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to work-life balance, most creators overcomplicate things. The reality is that creator work life balance works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize work-life balance consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator work life balance as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch552: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best work-life balance strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   }

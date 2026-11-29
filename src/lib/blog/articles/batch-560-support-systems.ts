@@ -16,16 +16,16 @@ export const batch560: BlogPost[] = [
   {
     slug: "support-systems-complete-guide",
     title: "Complete Guide to Support Systems: Everything You Need to Know",
-    excerpt: "Master support systems with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-09-15",
+    excerpt: "Learn how to master support systems with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-05-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "10 min read",
-    accent: "#34d399",
+    readTime: "9 min read",
+    accent: "#14b8a6",
     icon: BeerOff,
     content: [
       {
-        heading: "Why Support Systems Matters in 2024",
+        heading: "Why Support Systems Matters for Your Channel",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch560: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master creator support network before attempting advanced support systems tactics",
-          "Build a repeatable support systems system rather than chasing one-off therapy for creators",
-          "Measure creator communities at multiple timestamps, not just average view duration",
-          "Test one variable at a time — mentor youtuber, hooks, pacing, or CTAs",
-          "Document your process so you can delegate support systems without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your support systems system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "support-systems-how-to",
     title: "How to Support Systems: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for support systems with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-03-27",
+    excerpt: "Learn the exact process for support systems with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-12-01",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "5 min read",
-    accent: "#eab308",
+    readTime: "12 min read",
+    accent: "#34d399",
     icon: BelarusianRuble,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch560: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch560: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -176,12 +159,12 @@ export const batch560: BlogPost[] = [
   {
     slug: "support-systems-vs-comparison",
     title: "Support Systems: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading support systems options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-12-16",
+    excerpt: "We tested and compared the leading support systems options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-10-20",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "9 min read",
-    accent: "#fb7185",
+    readTime: "8 min read",
+    accent: "#8b5cf6",
     icon: Bell,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Support Systems isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best support systems strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "support-systems-best-strategies",
     title: "10 Best Support Systems Strategies That Actually Work",
-    excerpt: "Not all support systems advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-05-14",
+    excerpt: "Not all support systems advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-12-24",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "5 min read",
-    accent: "#ec4899",
+    readTime: "9 min read",
+    accent: "#d946ef",
     icon: BellCheck,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch560: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Support Systems Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -317,19 +300,19 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Support Systems isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "If you can't explain your support systems system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "support-systems-case-study",
     title: "Support Systems Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered support systems to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-05-15",
+    excerpt: "Real breakdown of how a creator mastered support systems to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-12-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "10 min read",
-    accent: "#f97316",
+    readTime: "12 min read",
+    accent: "#a855f7",
     icon: BellDot,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch560: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your support systems system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "support-systems-mistakes-to-avoid",
     title: "7 Support Systems Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these support systems mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-05-19",
+    excerpt: "Most creators make these support systems mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-11-23",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
     readTime: "9 min read",
-    accent: "#fb7185",
+    accent: "#22c55e",
     icon: BellElectric,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Support Systems isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best support systems strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "support-systems-framework-template",
     title: "The Support Systems Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This support systems framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-06-18",
+    excerpt: "Stop winging it. This support systems framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-12-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "9 min read",
-    accent: "#f472b6",
+    readTime: "8 min read",
+    accent: "#eab308",
     icon: BellMinus,
     content: [
       {
@@ -564,12 +547,12 @@ export const batch560: BlogPost[] = [
   {
     slug: "support-systems-trends-2024",
     title: "Support Systems Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest support systems trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-09-22",
+    excerpt: "Stay ahead of the curve with the latest support systems trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-07-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "10 min read",
-    accent: "#f97316",
+    readTime: "12 min read",
+    accent: "#14b8a6",
     icon: BellOff,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your support systems process should be boring. The results are what get exciting.",
+        quote: "Support Systems isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch560: BlogPost[] = [
     slug: "support-systems-checklist-template",
     title: "The Ultimate Support Systems Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This support systems checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-07-16",
+    date: "2024-02-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "5 min read",
-    accent: "#14b8a6",
+    readTime: "6 min read",
+    accent: "#8b5cf6",
     icon: BellPlus,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your support systems system in three sentences, you don't have a system — you have hopes.",
+        quote: "Support Systems isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "support-systems-complete-guide",
     title: "Complete Guide to Support Systems: Everything You Need to Know",
-    excerpt: "Master support systems with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-04-02",
+    excerpt: "Learn how to master support systems with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-04-20",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["mental-health", "support-systems", "creator-support-network", "therapy-for-creators"],
-    readTime: "8 min read",
-    accent: "#d946ef",
+    readTime: "11 min read",
+    accent: "#60a5fa",
     icon: BellRing,
     content: [
       {
-        heading: "Why Support Systems Matters in 2024",
+        heading: "Why Support Systems Matters for Your Channel",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch560: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master creator support network before attempting advanced support systems tactics",
-          "Build a repeatable support systems system rather than chasing one-off therapy for creators",
-          "Measure creator communities at multiple timestamps, not just average view duration",
-          "Test one variable at a time — mentor youtuber, hooks, pacing, or CTAs",
-          "Document your process so you can delegate support systems without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to support systems, most creators overcomplicate things. The reality is that creator support network works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize support systems consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated creator support network as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch560: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Support Systems isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   }

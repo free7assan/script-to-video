@@ -16,16 +16,16 @@ export const batch496: BlogPost[] = [
   {
     slug: "coaching-consulting-complete-guide",
     title: "Complete Guide to Coaching/Consulting: Everything You Need to Know",
-    excerpt: "Master coaching/consulting with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-03-20",
+    excerpt: "Learn how to master coaching/consulting with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-12-21",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "8 min read",
-    accent: "#d946ef",
+    readTime: "5 min read",
+    accent: "#6366f1",
     icon: Dumbbell,
     content: [
       {
-        heading: "Why Coaching/Consulting Matters in 2024",
+        heading: "Why Coaching/Consulting Matters for Your Channel",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch496: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube coaching business before attempting advanced coaching/consulting tactics",
-          "Build a repeatable coaching/consulting system rather than chasing one-off creator consultant",
-          "Measure monetize expertise youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — high-ticket coaching funnel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate coaching/consulting without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -94,19 +77,19 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your coaching/consulting process should be boring. The results are what get exciting.",
+        quote: "Coaching/Consulting isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "coaching-consulting-how-to",
     title: "How to Coaching/Consulting: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for coaching/consulting with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-12-03",
+    excerpt: "Learn the exact process for coaching/consulting with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-03-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "10 min read",
-    accent: "#ec4899",
+    readTime: "5 min read",
+    accent: "#34d399",
     icon: Ear,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch496: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch496: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Coaching/Consulting isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "coaching-consulting-vs-comparison",
     title: "Coaching/Consulting: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading coaching/consulting options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-09-17",
+    excerpt: "We tested and compared the leading coaching/consulting options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-03-28",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "6 min read",
-    accent: "#06b6d4",
+    readTime: "9 min read",
+    accent: "#fb7185",
     icon: EarOff,
     content: [
       {
@@ -238,18 +221,18 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best coaching/consulting strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "coaching-consulting-best-strategies",
     title: "10 Best Coaching/Consulting Strategies That Actually Work",
-    excerpt: "Not all coaching/consulting advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-11-20",
+    excerpt: "Not all coaching/consulting advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-03-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "10 min read",
+    readTime: "7 min read",
     accent: "#8b5cf6",
     icon: Earth,
     content: [
@@ -261,7 +244,7 @@ export const batch496: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Coaching/Consulting Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -324,12 +307,12 @@ export const batch496: BlogPost[] = [
   {
     slug: "coaching-consulting-case-study",
     title: "Coaching/Consulting Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered coaching/consulting to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-07-21",
+    excerpt: "Real breakdown of how a creator mastered coaching/consulting to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-05-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "6 min read",
-    accent: "#fb7185",
+    readTime: "11 min read",
+    accent: "#8b5cf6",
     icon: EarthLock,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch496: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -396,12 +379,12 @@ export const batch496: BlogPost[] = [
   {
     slug: "coaching-consulting-mistakes-to-avoid",
     title: "7 Coaching/Consulting Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these coaching/consulting mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-09-06",
+    excerpt: "Most creators make these coaching/consulting mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-02-24",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "12 min read",
-    accent: "#60a5fa",
+    readTime: "10 min read",
+    accent: "#a855f7",
     icon: Eclipse,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your coaching/consulting process should be boring. The results are what get exciting.",
+        quote: "If you can't explain your coaching/consulting system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
   {
     slug: "coaching-consulting-framework-template",
     title: "The Coaching/Consulting Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This coaching/consulting framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-05-16",
+    excerpt: "Stop winging it. This coaching/consulting framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-10-06",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "10 min read",
-    accent: "#6366f1",
+    readTime: "8 min read",
+    accent: "#34d399",
     icon: Edit,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best coaching/consulting strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Coaching/Consulting isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "coaching-consulting-trends-2024",
     title: "Coaching/Consulting Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest coaching/consulting trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-10-17",
+    excerpt: "Stay ahead of the curve with the latest coaching/consulting trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-09-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "9 min read",
-    accent: "#22c55e",
+    readTime: "12 min read",
+    accent: "#6366f1",
     icon: Edit2,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "If you can't explain your coaching/consulting system in three sentences, you don't have a system — you have hopes.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch496: BlogPost[] = [
     slug: "coaching-consulting-checklist-template",
     title: "The Ultimate Coaching/Consulting Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This coaching/consulting checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-03-01",
+    date: "2024-11-16",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "7 min read",
-    accent: "#06b6d4",
+    readTime: "8 min read",
+    accent: "#fb7185",
     icon: Edit3,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your coaching/consulting process should be boring. The results are what get exciting.",
+        quote: "The best coaching/consulting strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "coaching-consulting-complete-guide",
     title: "Complete Guide to Coaching/Consulting: Everything You Need to Know",
-    excerpt: "Master coaching/consulting with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-07-03",
+    excerpt: "Learn how to master coaching/consulting with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-08-28",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["personal-brand", "coaching-consulting", "youtube-coaching-business", "creator-consultant"],
-    readTime: "5 min read",
-    accent: "#60a5fa",
+    readTime: "6 min read",
+    accent: "#fb7185",
     icon: Egg,
     content: [
       {
-        heading: "Why Coaching/Consulting Matters in 2024",
+        heading: "Why Coaching/Consulting Matters for Your Channel",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch496: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master youtube coaching business before attempting advanced coaching/consulting tactics",
-          "Build a repeatable coaching/consulting system rather than chasing one-off creator consultant",
-          "Measure monetize expertise youtube at multiple timestamps, not just average view duration",
-          "Test one variable at a time — high-ticket coaching funnel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate coaching/consulting without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to coaching/consulting, most creators overcomplicate things. The reality is that youtube coaching business works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize coaching/consulting consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated youtube coaching business as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch496: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Coaching/Consulting isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   }

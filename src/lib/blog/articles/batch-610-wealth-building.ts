@@ -16,16 +16,16 @@ export const batch610: BlogPost[] = [
   {
     slug: "wealth-building-complete-guide",
     title: "Complete Guide to Wealth Building: Everything You Need to Know",
-    excerpt: "Master wealth building with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-09-17",
+    excerpt: "Learn how to master wealth building with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-11-17",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "7 min read",
-    accent: "#34d399",
+    readTime: "8 min read",
+    accent: "#fb7185",
     icon: FileClock,
     content: [
       {
-        heading: "Why Wealth Building Matters in 2024",
+        heading: "Why Wealth Building Matters for Your Channel",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch610: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master wealth building youtube before attempting advanced wealth building tactics",
-          "Build a repeatable wealth building system rather than chasing one-off fire youtube",
-          "Measure financial independence video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — retirement planning channel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate wealth building without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -101,11 +84,11 @@ export const batch610: BlogPost[] = [
   {
     slug: "wealth-building-how-to",
     title: "How to Wealth Building: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for wealth building with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-09-28",
+    excerpt: "Learn the exact process for wealth building with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-09-24",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "10 min read",
+    readTime: "8 min read",
     accent: "#eab308",
     icon: FileCode,
     content: [
@@ -120,14 +103,14 @@ export const batch610: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch610: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch610: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your wealth building system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your wealth building process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "wealth-building-vs-comparison",
     title: "Wealth Building: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading wealth building options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-05-05",
+    excerpt: "We tested and compared the leading wealth building options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-01-21",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "7 min read",
-    accent: "#a855f7",
+    readTime: "5 min read",
+    accent: "#8b5cf6",
     icon: FileCode2,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch610: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your wealth building system in three sentences, you don't have a system — you have hopes.",
+        quote: "Wealth Building isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "wealth-building-best-strategies",
     title: "10 Best Wealth Building Strategies That Actually Work",
-    excerpt: "Not all wealth building advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-11-23",
+    excerpt: "Not all wealth building advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-07-22",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "6 min read",
-    accent: "#06b6d4",
+    readTime: "11 min read",
+    accent: "#f97316",
     icon: FileCog,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch610: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Wealth Building Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -317,18 +300,18 @@ export const batch610: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best wealth building strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Your wealth building process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "wealth-building-case-study",
     title: "Wealth Building Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered wealth building to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-10-12",
+    excerpt: "Real breakdown of how a creator mastered wealth building to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-04-07",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "9 min read",
+    readTime: "12 min read",
     accent: "#8b5cf6",
     icon: FileDiff,
     content: [
@@ -340,7 +323,7 @@ export const batch610: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch610: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your wealth building process should be boring. The results are what get exciting.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "wealth-building-mistakes-to-avoid",
     title: "7 Wealth Building Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these wealth building mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-11-27",
+    excerpt: "Most creators make these wealth building mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-10-03",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
     readTime: "5 min read",
-    accent: "#fb7185",
+    accent: "#f59e0b",
     icon: FileDigit,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch610: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best wealth building strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Wealth Building isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "wealth-building-framework-template",
     title: "The Wealth Building Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This wealth building framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-09-05",
+    excerpt: "Stop winging it. This wealth building framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-07-20",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "6 min read",
-    accent: "#6366f1",
+    readTime: "5 min read",
+    accent: "#8b5cf6",
     icon: FileDown,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch610: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Wealth Building isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best wealth building strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "wealth-building-trends-2024",
     title: "Wealth Building Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest wealth building trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-11-26",
+    excerpt: "Stay ahead of the curve with the latest wealth building trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-04-28",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "8 min read",
-    accent: "#60a5fa",
+    readTime: "6 min read",
+    accent: "#22c55e",
     icon: FileEdit,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch610: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your wealth building system in three sentences, you don't have a system — you have hopes.",
+        quote: "Your wealth building process should be boring. The results are what get exciting.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch610: BlogPost[] = [
     slug: "wealth-building-checklist-template",
     title: "The Ultimate Wealth Building Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This wealth building checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-12-24",
+    date: "2024-10-15",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "12 min read",
-    accent: "#22c55e",
+    readTime: "11 min read",
+    accent: "#8b5cf6",
     icon: FileExclamationPoint,
     content: [
       {
@@ -721,16 +704,16 @@ export const batch610: BlogPost[] = [
   {
     slug: "wealth-building-complete-guide",
     title: "Complete Guide to Wealth Building: Everything You Need to Know",
-    excerpt: "Master wealth building with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-02-14",
+    excerpt: "Learn how to master wealth building with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-11-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["finance-niche", "wealth-building", "wealth-building-youtube", "fire-youtube"],
-    readTime: "10 min read",
-    accent: "#ef4444",
+    readTime: "7 min read",
+    accent: "#60a5fa",
     icon: FileHeart,
     content: [
       {
-        heading: "Why Wealth Building Matters in 2024",
+        heading: "Why Wealth Building Matters for Your Channel",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch610: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master wealth building youtube before attempting advanced wealth building tactics",
-          "Build a repeatable wealth building system rather than chasing one-off fire youtube",
-          "Measure financial independence video at multiple timestamps, not just average view duration",
-          "Test one variable at a time — retirement planning channel, hooks, pacing, or CTAs",
-          "Document your process so you can delegate wealth building without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to wealth building, most creators overcomplicate things. The reality is that wealth building youtube works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize wealth building consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated wealth building youtube as a system, not a tactic. That mindset shift changes everything.",

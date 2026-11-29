@@ -5,7 +5,7 @@
  * Based on keyword-research-goscript.md strategy
  */
 
-import { writeFileSync, existsSync, mkdirSync } from "fs";
+import { writeFileSync, existsSync, mkdirSync, readdirSync } from "fs";
 import { join } from "path";
 
 // ============================================================================
@@ -1478,24 +1478,506 @@ const BATCHES: BatchDefinition[] = [
   { number: 678, focus: "Education Market", cluster: "Creator Economy", targetKeywords: ["creator education market", "creator courses", "creator coaching market", "learn YouTube business"] },
   { number: 679, focus: "Global Markets", cluster: "Creator Economy", targetKeywords: ["creator economy global", "international creator economy", "Asia creator economy", "Europe creator economy"] },
   { number: 680, focus: "Future of Work", cluster: "Creator Economy", targetKeywords: ["creator as career", "future of creator work", "creator profession", "sustainable creator career"] },
+
+  // ============================================================================
+  // PHASE 3: CLUSTERS 31-40 (Batches 681-1080) - 4,000 Additional Articles
+  // ============================================================================
+
+  // Cluster 31: YouTube Shorts Mastery 2.0 (681-690)
+  { number: 681, focus: "Shorts Algorithm 2025", cluster: "Shorts Mastery 2.0", targetKeywords: ["YouTube Shorts algorithm 2025", "Shorts viral formula 2025", "Shorts reach update", "algorithm Shorts changes"] },
+  { number: 682, focus: "Shorts Monetization Deep", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts monetization 2025", "Shorts RPM breakdown", "Shorts revenue calculator", "Shorts ad revenue share"] },
+  { number: 683, focus: "Shorts SEO Mastery", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts SEO 2025", "Shorts search ranking", "Shorts keyword optimization", "Shorts discoverability tips"] },
+  { number: 684, focus: "Shorts Content Strategy", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts content pillars", "Shorts content calendar", "Shorts series planning", "Shorts batch creation"] },
+  { number: 685, focus: "Shorts Editing Pro", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts editing advanced", "CapCut Pro features", "Premiere Shorts workflow", "Shorts transitions tutorial"] },
+  { number: 686, focus: "Shorts Thumbnail Strategy", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts cover image", "Shorts thumbnail design", "Shorts click through rate", "Shorts cover best practices"] },
+  { number: 687, focus: "Shorts Community Building", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts community posts", "Shorts comments strategy", "Shorts engagement tactics", "Shorts to community tab"] },
+  { number: 688, focus: "Shorts Cross-Platform", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts to Reels", "Shorts to TikTok", "cross post Shorts", "vertical video distribution"] },
+  { number: 689, focus: "Shorts Analytics Advanced", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts analytics deep dive", "Shorts retention analysis", "Shorts subscriber conversion", "Shorts revenue tracking"] },
+  { number: 690, focus: "Shorts Trends 2025", cluster: "Shorts Mastery 2.0", targetKeywords: ["Shorts trends 2025", "viral Shorts formats 2025", "Shorts predictions 2025", "Shorts format evolution"] },
+
+  // Cluster 32: Advanced Faceless/Automation (691-700)
+  { number: 691, focus: "Faceless Channel 2025", cluster: "Advanced Faceless", targetKeywords: ["faceless YouTube 2025", "cash cow YouTube 2025", "faceless channel trends", "automated channel 2025"] },
+  { number: 692, focus: "AI Video Generation Pro", cluster: "Advanced Faceless", targetKeywords: ["Sora YouTube 2025", "Veo 2 YouTube", "Runway Gen-4", "AI video generator 2025"] },
+  { number: 693, focus: "AI Voice Cloning Advanced", cluster: "Advanced Faceless", targetKeywords: ["ElevenLabs v3", "voice cloning 2025", "AI voiceover YouTube", "multilingual AI voice"] },
+  { number: 694, focus: "AI Avatar Channels", cluster: "Advanced Faceless", targetKeywords: ["HeyGen 2025", "Synthesia 2025", "AI avatar YouTube channel", "digital twin creator 2025"] },
+  { number: 695, focus: "Fully Automated Pipeline", cluster: "Advanced Faceless", targetKeywords: ["fully automated YouTube", "no-human channel", "AI agent creator", "autonomous content pipeline"] },
+  { number: 696, focus: "Faceless Niches 2025", cluster: "Advanced Faceless", targetKeywords: ["profitable faceless niches 2025", "high CPM faceless", "faceless channel ideas 2025", "low competition faceless"] },
+  { number: 697, focus: "Stock Footage Mastery", cluster: "Advanced Faceless", targetKeywords: ["premium stock footage", "Storyblocks 2025", "Artgrid alternatives", "B-roll strategy advanced"] },
+  { number: 698, focus: "Whiteboard/Animation AI", cluster: "Advanced Faceless", targetKeywords: ["AI whiteboard animation", "Doodly AI", "VideoScribe AI", "explainer video AI 2025"] },
+  { number: 699, focus: "Compilation Legal 2025", cluster: "Advanced Faceless", targetKeywords: ["fair use 2025 YouTube", "compilation channel legal", "transformative content", "copyright safe compilation"] },
+  { number: 700, focus: "Faceless Team Scaling", cluster: "Advanced Faceless", targetKeywords: ["scale faceless channel", "outsource faceless YouTube", "faceless channel agency", "multiple faceless channels"] },
+
+  // Cluster 33: Scriptwriting Mastery 2.0 (701-710)
+  { number: 701, focus: "Script Formulas 2025", cluster: "Scriptwriting 2.0", targetKeywords: ["YouTube script formula 2025", "viral script structure", "script template 2025", "winning script format"] },
+  { number: 702, focus: "AI Script Writing", cluster: "Scriptwriting 2.0", targetKeywords: ["ChatGPT script writing", "Claude YouTube script", "AI script generator", "prompt engineering scripts"] },
+  { number: 703, focus: "Retention Scripting", cluster: "Scriptwriting 2.0", targetKeywords: ["retention script technique", "hook writing mastery", "open loops script", "cliffhanger scripting"] },
+  { number: 704, focus: "Storytelling Frameworks", cluster: "Scriptwriting 2.0", targetKeywords: ["storytelling framework video", "narrative structure YouTube", "hero journey script", "three act script"] },
+  { number: 705, focus: "Educational Scripts", cluster: "Scriptwriting 2.0", targetKeywords: ["educational video script", "tutorial script structure", "how-to script template", "course video script"] },
+  { number: 706, focus: "Entertainment Scripts", cluster: "Scriptwriting 2.0", targetKeywords: ["entertainment video script", "commentary script", "reaction video script", "storytime script"] },
+  { number: 707, focus: "Shorts Scripts", cluster: "Scriptwriting 2.0", targetKeywords: ["Shorts script template", "vertical video script", "60 second script", "Shorts hook script"] },
+  { number: 708, focus: "Livestream Scripts", cluster: "Scriptwriting 2.0", targetKeywords: ["live stream script", "stream outline template", "live show structure", "stream talking points"] },
+  { number: 709, focus: "Script Editing Pro", cluster: "Scriptwriting 2.0", targetKeywords: ["edit YouTube script", "script optimization", "cut fluff script", "pacing script"] },
+  { number: 710, focus: "Script Collaboration", cluster: "Scriptwriting 2.0", targetKeywords: ["co-write script", "script collaboration tools", "writer creator workflow", "ghostwriter YouTube"] },
+
+  // Cluster 34: Channel Growth Mastery (711-720)
+  { number: 711, focus: "Channel Audit 2025", cluster: "Channel Growth", targetKeywords: ["YouTube channel audit 2025", "channel analysis tool", "free channel audit", "channel health check"] },
+  { number: 712, focus: "Competitor Intelligence", cluster: "Channel Growth", targetKeywords: ["YouTube competitor analysis 2025", "spy competitor channel", "competitor gap analysis", "niche competitor research"] },
+  { number: 713, focus: "Content Strategy Pro", cluster: "Channel Growth", targetKeywords: ["YouTube content strategy 2025", "content pillar strategy", "video topic planning", "content roadmap YouTube"] },
+  { number: 714, focus: "Growth Frameworks", cluster: "Channel Growth", targetKeywords: ["YouTube growth framework", "channel growth system", "growth strategy YouTube", "systematic channel growth"] },
+  { number: 715, focus: "Niche Selection 2025", cluster: "Channel Growth", targetKeywords: ["profitable YouTube niche 2025", "niche research YouTube", "low competition niche", "high RPM niche 2025"] },
+  { number: 716, focus: "Brand Building YouTube", cluster: "Channel Growth", targetKeywords: ["YouTube brand strategy", "channel branding 2025", "visual identity YouTube", "brand voice YouTube"] },
+  { number: 717, focus: "Audience Building", cluster: "Channel Growth", targetKeywords: ["build audience YouTube", "subscriber growth strategy", "audience retention YouTube", "community growth"] },
+  { number: 718, focus: "Cross-Platform Growth", cluster: "Channel Growth", targetKeywords: ["multi-platform creator", "YouTube to TikTok growth", "cross-platform strategy", "omnichannel creator"] },
+  { number: 719, focus: "Viral Growth Tactics", cluster: "Channel Growth", targetKeywords: ["viral YouTube strategy", "explosive growth YouTube", "breakout video strategy", "viral replication"] },
+  { number: 720, focus: "Sustainable Growth", cluster: "Channel Growth", targetKeywords: ["sustainable YouTube growth", "long-term channel growth", "consistent growth YouTube", "compound growth channel"] },
+
+  // Cluster 35: Thumbnail & Packaging 2.0 (721-730)
+  { number: 721, focus: "Thumbnail Psychology 2025", cluster: "Thumbnail 2.0", targetKeywords: ["thumbnail psychology 2025", "CTR psychology YouTube", "click triggers 2025", "thumbnail science"] },
+  { number: 722, focus: "AI Thumbnail Generation", cluster: "Thumbnail 2.0", targetKeywords: ["AI thumbnail generator 2025", "Midjourney thumbnail", "DALL-E 3 thumbnail", "Ideogram thumbnail"] },
+  { number: 723, focus: "Thumbnail A/B Testing", cluster: "Thumbnail 2.0", targetKeywords: ["YouTube thumbnail test 2025", "A/B test thumbnail tool", "thumbnail testing free", "CTR optimization test"] },
+  { number: 724, focus: "Face Thumbnails Pro", cluster: "Thumbnail 2.0", targetKeywords: ["face thumbnail 2025", "expression thumbnail", "emotional thumbnail", "face vs no face test"] },
+  { number: 725, focus: "Text & Typography", cluster: "Thumbnail 2.0", targetKeywords: ["thumbnail text 2025", "thumbnail font trends", "readable thumbnail text", "text placement thumbnail"] },
+  { number: 726, focus: "Color & Contrast", cluster: "Thumbnail 2.0", targetKeywords: ["thumbnail color 2025", "color psychology YouTube", "contrast thumbnail", "brand color thumbnail"] },
+  { number: 727, focus: "Before/After Mastery", cluster: "Thumbnail 2.0", targetKeywords: ["transformation thumbnail", "result thumbnail design", "proof thumbnail", "case study thumbnail"] },
+  { number: 728, focus: "Title-Thumbnail Match", cluster: "Thumbnail 2.0", targetKeywords: ["title thumbnail combination", "packaging optimization", "title thumbnail alignment", "CTR title thumbnail"] },
+  { number: 729, focus: "Thumbnail Tools 2025", cluster: "Thumbnail 2.0", targetKeywords: ["thumbnail maker 2025", "Canva thumbnail 2025", "Photoshop thumbnail", "AI thumbnail tools"] },
+  { number: 730, focus: "Thumbnail Case Studies", cluster: "Thumbnail 2.0", targetKeywords: ["MrBeast thumbnail 2025", "viral thumbnail breakdown", "thumbnail evolution", "top creator thumbnail"] },
+
+  // Cluster 36: YouTube SEO & Discovery 2.0 (731-740)
+  { number: 731, focus: "Keyword Research 2025", cluster: "SEO 2.0", targetKeywords: ["YouTube keyword research 2025", "keyword tool YouTube", "search volume YouTube", "keyword difficulty YouTube"] },
+  { number: 732, focus: "Video SEO Checklist 2025", cluster: "SEO 2.0", targetKeywords: ["YouTube SEO checklist 2025", "video SEO 2025", "rank YouTube videos 2025", "ranking factors 2025"] },
+  { number: 733, focus: "Tags & Hashtags 2025", cluster: "SEO 2.0", targetKeywords: ["YouTube tags 2025", "hashtags YouTube 2025", "tag strategy 2025", "hashtag optimization"] },
+  { number: 734, focus: "Description SEO 2025", cluster: "SEO 2.0", targetKeywords: ["YouTube description 2025", "description template 2025", "description links SEO", "timestamp SEO 2025"] },
+  { number: 735, focus: "Technical SEO 2025", cluster: "SEO 2.0", targetKeywords: ["video filename SEO", "metadata optimization 2025", "technical SEO YouTube", "upload optimization"] },
+  { number: 736, focus: "Playlist & Series SEO", cluster: "SEO 2.0", targetKeywords: ["playlist SEO 2025", "series playlist strategy", "playlist ranking YouTube", "session watch time"] },
+  { number: 737, focus: "Channel Authority SEO", cluster: "SEO 2.0", targetKeywords: ["channel keywords 2025", "channel authority YouTube", "topical authority YouTube", "E-E-A-T YouTube"] },
+  { number: 738, focus: "Google Video SEO 2025", cluster: "SEO 2.0", targetKeywords: ["Google video SEO 2025", "video schema 2025", "rich snippets video", "Google search video"] },
+  { number: 739, focus: "Trending & Viral Topics", cluster: "SEO 2.0", targetKeywords: ["trending topics YouTube 2025", "Google Trends YouTube", "exploding topics", "viral topic finder 2025"] },
+  { number: 740, focus: "Suggested & Browse SEO", cluster: "SEO 2.0", targetKeywords: ["suggested video 2025", "browse features YouTube", "impression CTR 2025", "homepage algorithm"] },
+
+  // Cluster 37: Monetization Mastery 2.0 (741-750)
+  { number: 741, focus: "AdSense Optimization 2025", cluster: "Monetization 2.0", targetKeywords: ["AdSense optimization 2025", "increase RPM 2025", "high CPM niches 2025", "AdSense payment 2025"] },
+  { number: 742, focus: "Sponsorship Mastery", cluster: "Monetization 2.0", targetKeywords: ["sponsorship pricing 2025", "brand deal negotiation", "sponsorship rate card", "media kit 2025"] },
+  { number: 743, focus: "Affiliate Marketing 2025", cluster: "Monetization 2.0", targetKeywords: ["affiliate marketing 2025", "best affiliate programs", "Amazon Associates 2025", "affiliate disclosure"] },
+  { number: 744, focus: "Digital Products 2025", cluster: "Monetization 2.0", targetKeywords: ["digital products 2025", "course creator 2025", "membership site 2025", "digital product funnel"] },
+  { number: 745, focus: "Merch & Physical Products", cluster: "Monetization 2.0", targetKeywords: ["YouTube merch 2025", "print on demand 2025", "merch shelf YouTube", "merch design 2025"] },
+  { number: 746, focus: "Membership & Patreon", cluster: "Monetization 2.0", targetKeywords: ["YouTube membership 2025", "Patreon 2025", "fan funding 2025", "membership tiers 2025"] },
+  { number: 747, focus: "Brand Deals Agency", cluster: "Monetization 2.0", targetKeywords: ["brand deals 2025", "creator agency 2025", "brand outreach 2025", "sponsorship platform"] },
+  { number: 748, focus: "Service Business", cluster: "Monetization 2.0", targetKeywords: ["YouTube consultant 2025", "channel management 2025", "creator services 2025", "agency services YouTube"] },
+  { number: 749, focus: "Tax & Legal 2025", cluster: "Monetization 2.0", targetKeywords: ["creator taxes 2025", "LLC YouTuber 2025", "tax deductions creator", "1099 creator 2025"] },
+  { number: 750, focus: "Exit & Acquisition", cluster: "Monetization 2.0", targetKeywords: ["sell YouTube channel 2025", "channel valuation 2025", "channel acquisition 2025", "flip YouTube channel"] },
+
+  // Cluster 38: AI Tools for Creators 2.0 (751-760)
+  { number: 751, focus: "AI Script Tools 2025", cluster: "AI Tools 2.0", targetKeywords: ["AI script writer 2025", "ChatGPT 5 script", "Claude 4 script", "best AI script tool 2025"] },
+  { number: 752, focus: "AI Video Editing 2025", cluster: "AI Tools 2.0", targetKeywords: ["AI video editor 2025", "Descript 2025", "CapCut AI 2025", "auto edit AI 2025"] },
+  { number: 753, focus: "AI Thumbnail 2025", cluster: "AI Tools 2.0", targetKeywords: ["AI thumbnail 2025", "Midjourney v7", "DALL-E 4", "Ideogram 2 thumbnail"] },
+  { number: 754, focus: "AI Avatar & Video 2025", cluster: "AI Tools 2.0", targetKeywords: ["HeyGen 2025", "Synthesia 2025", "AI avatar 2025", "digital twin 2025"] },
+  { number: 755, focus: "AI Research 2025", cluster: "AI Tools 2.0", targetKeywords: ["Perplexity 2025", "ChatGPT search", "AI research YouTube", "deep research AI"] },
+  { number: 756, focus: "AI Repurposing 2025", cluster: "AI Tools 2.0", targetKeywords: ["Opus Clip 2025", "Video.ai 2025", "repurpose AI 2025", "long to short AI 2025"] },
+  { number: 757, focus: "AI Analytics 2025", cluster: "AI Tools 2.0", targetKeywords: ["AI YouTube analytics 2025", "predictive analytics 2025", "AI channel insights 2025", "viral prediction 2025"] },
+  { number: 758, focus: "AI Workflow 2025", cluster: "AI Tools 2.0", targetKeywords: ["AI creator workflow 2025", "automate YouTube AI 2025", "AI content pipeline 2025", "creator AI stack 2025"] },
+  { number: 759, focus: "AI Ethics & Disclosure 2025", cluster: "AI Tools 2.0", targetKeywords: ["AI disclosure 2025", "synthetic media label 2025", "AI content policy 2025", "transparent AI 2025"] },
+  { number: 760, focus: "Future of AI 2025", cluster: "AI Tools 2.0", targetKeywords: ["Sora 2025", "Veo 3", "generative video 2025", "AI creator economy 2026"] },
+
+  // Cluster 39: Niche Mastery Deep Dives (761-770)
+  { number: 761, focus: "Education Mastery", cluster: "Niche Mastery", targetKeywords: ["educational YouTube 2025", "EdTech YouTube 2025", "course channel 2025", "teaching YouTube 2025"] },
+  { number: 762, focus: "Tech Reviews Mastery", cluster: "Niche Mastery", targetKeywords: ["tech review 2025", "gadget review 2025", "smartphone review 2025", "tech affiliate 2025"] },
+  { number: 763, focus: "Finance Mastery", cluster: "Niche Mastery", targetKeywords: ["finance YouTube 2025", "investing YouTube 2025", "personal finance 2025", "crypto YouTube 2025"] },
+  { number: 764, focus: "Fitness Mastery", cluster: "Niche Mastery", targetKeywords: ["fitness YouTube 2025", "workout channel 2025", "health YouTube 2025", "trainer YouTube 2025"] },
+  { number: 765, focus: "Beauty & Fashion", cluster: "Niche Mastery", targetKeywords: ["beauty YouTube 2025", "fashion YouTube 2025", "GRWM 2025", "beauty affiliate 2025"] },
+  { number: 766, focus: "Gaming Mastery", cluster: "Niche Mastery", targetKeywords: ["gaming YouTube 2025", "lets play 2025", "gaming commentary 2025", "gaming Shorts 2025"] },
+  { number: 767, focus: "Travel & Lifestyle", cluster: "Niche Mastery", targetKeywords: ["travel YouTube 2025", "travel vlog 2025", "budget travel 2025", "digital nomad YouTube"] },
+  { number: 768, focus: "Cooking & Food", cluster: "Niche Mastery", targetKeywords: ["cooking YouTube 2025", "recipe video 2025", "food YouTube 2025", "ASMR cooking 2025"] },
+  { number: 769, focus: "DIY & Crafts", cluster: "Niche Mastery", targetKeywords: ["DIY YouTube 2025", "crafts YouTube 2025", "woodworking 2025", "maker channel 2025"] },
+  { number: 770, focus: "Business & Entrepreneurship", cluster: "Niche Mastery", targetKeywords: ["business YouTube 2025", "entrepreneur 2025", "startup YouTube 2025", "side hustle 2025"] },
+
+  // Cluster 40: Advanced Analytics & BI 2.0 (771-780)
+  { number: 771, focus: "Retention Mastery 2025", cluster: "Analytics 2.0", targetKeywords: ["retention graph 2025", "audience retention 2025", "retention benchmark 2025", "AVD YouTube 2025"] },
+  { number: 772, focus: "CTR Mastery 2025", cluster: "Analytics 2.0", targetKeywords: ["CTR benchmark 2025", "improve CTR 2025", "click-through rate 2025", "impression CTR 2025"] },
+  { number: 773, focus: "Traffic Sources 2025", cluster: "Analytics 2.0", targetKeywords: ["traffic sources 2025", "browse features 2025", "suggested video 2025", "search traffic 2025"] },
+  { number: 774, focus: "Subscriber Analytics 2025", cluster: "Analytics 2.0", targetKeywords: ["subscriber growth 2025", "subscriber velocity 2025", "churn rate 2025", "subscriber quality 2025"] },
+  { number: 775, focus: "Revenue Analytics 2025", cluster: "Analytics 2.0", targetKeywords: ["revenue analytics 2025", "RPM vs CPM 2025", "monetization metrics 2025", "revenue per mille 2025"] },
+  { number: 776, focus: "Competitive Benchmarking", cluster: "Analytics 2.0", targetKeywords: ["benchmark channel 2025", "competitor metrics 2025", "industry benchmarks 2025", "channel comparison 2025"] },
+  { number: 777, focus: "Content Gap Analysis 2025", cluster: "Analytics 2.0", targetKeywords: ["content gap 2025", "topic gap 2025", "keyword gap 2025", "opportunity finder 2025"] },
+  { number: 778, focus: "Predictive Analytics 2025", cluster: "Analytics 2.0", targetKeywords: ["predict views 2025", "viral prediction 2025", "AI performance 2025", "trend forecasting 2025"] },
+  { number: 779, focus: "A/B Testing Framework 2025", cluster: "Analytics 2.0", targetKeywords: ["A/B test YouTube 2025", "experiment YouTube 2025", "test video 2025", "data-driven 2025"] },
+  { number: 780, focus: "Custom Reports & Dashboards", cluster: "Analytics 2.0", targetKeywords: ["Looker Studio 2025", "custom reports 2025", "YouTube dashboard 2025", "automated reporting 2025"] },
+
+  // Cluster 41: Livestreaming Mastery 2.0 (781-790)
+  { number: 781, focus: "Livestream Setup 2025", cluster: "Livestreaming 2.0", targetKeywords: ["YouTube live setup 2025", "streaming equipment 2025", "OBS settings 2025", "stream overlay 2025"] },
+  { number: 782, focus: "Livestream Content 2025", cluster: "Livestreaming 2.0", targetKeywords: ["live stream ideas 2025", "streaming content plan 2025", "live show format 2025", "recurring live series 2025"] },
+  { number: 783, focus: "Livestream Retention 2025", cluster: "Livestreaming 2.0", targetKeywords: ["live stream retention 2025", "keep viewers live 2025", "live chat engagement 2025", "stream watch time 2025"] },
+  { number: 784, focus: "Livestream Monetization 2025", cluster: "Livestreaming 2.0", targetKeywords: ["Super Chat 2025", "YouTube memberships live 2025", "live sponsorship 2025", "monetize live 2025"] },
+  { number: 785, focus: "Livestream to Video 2025", cluster: "Livestreaming 2.0", targetKeywords: ["repurpose live stream 2025", "stream to video 2025", "highlights from live 2025", "VOD strategy 2025"] },
+  { number: 786, focus: "Livestream Scheduling 2025", cluster: "Livestreaming 2.0", targetKeywords: ["live stream schedule 2025", "best time go live 2025", "stream frequency 2025", "live consistency 2025"] },
+  { number: 787, focus: "Livestream Collabs 2025", cluster: "Livestreaming 2.0", targetKeywords: ["co-stream 2025", "guest live stream 2025", "interview live 2025", "collab streaming 2025"] },
+  { number: 788, focus: "Livestream Tech 2025", cluster: "Livestreaming 2.0", targetKeywords: ["Stream Deck 2025", "Elgato 2025", "Restream 2025", "multistream 2025"] },
+  { number: 789, focus: "Livestream Analytics 2025", cluster: "Livestreaming 2.0", targetKeywords: ["live analytics 2025", "concurrent viewers 2025", "peak viewers 2025", "live stream metrics 2025"] },
+  { number: 790, focus: "Livestream Growth 2025", cluster: "Livestreaming 2.0", targetKeywords: ["grow with live 2025", "live subscribers 2025", "live discovery 2025", "stream to video funnel 2025"] },
+
+  // Cluster 42: YouTube Ads & Paid Growth 2.0 (791-800)
+  { number: 791, focus: "YouTube Ads 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["YouTube ads 2025", "Google Ads video 2025", "YouTube advertising 2025", "video ad campaign 2025"] },
+  { number: 792, focus: "Ad Targeting 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["YouTube ad targeting 2025", "custom intent 2025", "placement targeting 2025", "remarketing video 2025"] },
+  { number: 793, focus: "Ad Creative 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["YouTube ad creative 2025", "video ad script 2025", "high converting video ad 2025", "ad hook 2025"] },
+  { number: 794, focus: "Ad Budget 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["YouTube ads budget 2025", "video ad spend 2025", "CPV bidding 2025", "ROAS video ads 2025"] },
+  { number: 795, focus: "Channel Growth Ads 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["promote channel ads 2025", "subscriber campaign 2025", "channel trailer ad 2025", "growth ads 2025"] },
+  { number: 796, focus: "Video Action Campaigns 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["YouTube video action 2025", "conversion campaigns 2025", "lead gen video ads 2025", "sales video ads 2025"] },
+  { number: 797, focus: "Shorts Ads 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["Shorts ads 2025", "vertical video ads 2025", "Shorts advertising 2025", "Shorts ad creative 2025"] },
+  { number: 798, focus: "Ad Analytics 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["YouTube ads report 2025", "video ad metrics 2025", "ad retention 2025", "conversion tracking 2025"] },
+  { number: 799, focus: "Ad Compliance 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["YouTube ad policy 2025", "disapproved ads 2025", "ad compliance 2025", "branded content ads 2025"] },
+  { number: 800, focus: "Organic + Paid 2025", cluster: "YouTube Ads 2.0", targetKeywords: ["organic paid strategy 2025", "boost videos 2025", "amplify content 2025", "hybrid growth 2025"] },
+
+  // Cluster 43: International & Multilingual 2.0 (801-810)
+  { number: 801, focus: "Global Strategy 2025", cluster: "International 2.0", targetKeywords: ["international YouTube 2025", "global audience 2025", "multilingual channel 2025", "worldwide YouTube 2025"] },
+  { number: 802, focus: "Translation & Dubbing 2025", cluster: "International 2.0", targetKeywords: ["translate videos 2025", "video translation 2025", "subtitle translation 2025", "dubbing YouTube 2025"] },
+  { number: 803, focus: "Multi-Language Channel 2025", cluster: "International 2.0", targetKeywords: ["multiple language 2025", "separate channel language 2025", "single channel multilingual 2025", "language strategy 2025"] },
+  { number: 804, focus: "Localization 2025", cluster: "International 2.0", targetKeywords: ["YouTube localization 2025", "cultural adaptation 2025", "local trends 2025", "regional content 2025"] },
+  { number: 805, focus: "International SEO 2025", cluster: "International 2.0", targetKeywords: ["YouTube SEO international 2025", "global keyword research 2025", "hreflang video 2025", "international discoverability 2025"] },
+  { number: 806, focus: "Currency & Payments 2025", cluster: "International 2.0", targetKeywords: ["international payments 2025", "AdSense currencies 2025", "international sponsorship 2025", "global monetization 2025"] },
+  { number: 807, focus: "Time Zones & Scheduling 2025", cluster: "International 2.0", targetKeywords: ["global schedule 2025", "posting time international 2025", "time zone strategy 2025", "worldwide timing 2025"] },
+  { number: 808, focus: "Cultural Nuances 2025", cluster: "International 2.0", targetKeywords: ["cultural content 2025", "avoid cultural mistakes 2025", "inclusive creator 2025", "global appeal 2025"] },
+  { number: 809, focus: "Regional Platforms 2025", cluster: "International 2.0", targetKeywords: ["YouTube vs Bilibili 2025", "YouTube vs VK 2025", "regional video platforms 2025", "China video strategy 2025"] },
+  { number: 810, focus: "Global Case Studies 2025", cluster: "International 2.0", targetKeywords: ["international success 2025", "global creator case study 2025", "cross-border growth 2025", "viral worldwide 2025"] },
+
+  // Cluster 44: Creator Mental Health & Sustainability 2.0 (811-820)
+  { number: 811, focus: "Burnout Prevention 2025", cluster: "Mental Health 2.0", targetKeywords: ["YouTube burnout 2025", "creator burnout signs 2025", "recover from burnout 2025", "sustainable YouTube 2025"] },
+  { number: 812, focus: "Work-Life Balance 2025", cluster: "Mental Health 2.0", targetKeywords: ["creator work life 2025", "full-time YouTuber schedule 2025", "boundaries creator 2025", "time management 2025"] },
+  { number: 813, focus: "Creative Block 2025", cluster: "Mental Health 2.0", targetKeywords: ["creator block 2025", "video idea drought 2025", "creative rut 2025", "inspiration creator 2025"] },
+  { number: 814, focus: "Imposter Syndrome 2025", cluster: "Mental Health 2.0", targetKeywords: ["imposter syndrome 2025", "YouTube imposter 2025", "confidence camera 2025", "self-doubt 2025"] },
+  { number: 815, focus: "Hate & Criticism 2025", cluster: "Mental Health 2.0", targetKeywords: ["handle hate 2025", "negative comments 2025", "criticism creator 2025", "trolls YouTube 2025"] },
+  { number: 816, focus: "Algorithm Anxiety 2025", cluster: "Mental Health 2.0", targetKeywords: ["algorithm anxiety 2025", "YouTube algorithm stress 2025", "metrics obsession 2025", "healthy analytics 2025"] },
+  { number: 817, focus: "Physical Health 2025", cluster: "Mental Health 2.0", targetKeywords: ["creator physical health 2025", "desk setup 2025", "eye strain 2025", "voice care 2025"] },
+  { number: 818, focus: "Financial Stability 2025", cluster: "Mental Health 2.0", targetKeywords: ["creator financial planning 2025", "income diversification 2025", "emergency fund 2025", "tax planning 2025"] },
+  { number: 819, focus: "Long-Term Career 2025", cluster: "Mental Health 2.0", targetKeywords: ["YouTube career 2025", "creator career path 2025", "pivot career 2025", "exit strategy 2025"] },
+  { number: 820, focus: "Support Systems 2025", cluster: "Mental Health 2.0", targetKeywords: ["creator support 2025", "therapy creators 2025", "creator communities 2025", "mentor YouTuber 2025"] },
+
+  // Cluster 45: Legal, Compliance & Safety 2.0 (821-830)
+  { number: 821, focus: "Copyright 2025", cluster: "Legal 2.0", targetKeywords: ["YouTube copyright 2025", "fair use 2025", "copyright strike 2025", "Content ID 2025"] },
+  { number: 822, focus: "Music Licensing 2025", cluster: "Legal 2.0", targetKeywords: ["YouTube music license 2025", "royalty free music 2025", "Epidemic Sound 2025", "Artlist 2025"] },
+  { number: 823, focus: "Fair Use Deep 2025", cluster: "Legal 2.0", targetKeywords: ["fair use explained 2025", "transformative use 2025", "commentary fair use 2025", "reaction fair use 2025"] },
+  { number: 824, focus: "Contracts 2025", cluster: "Legal 2.0", targetKeywords: ["brand contract 2025", "sponsorship agreement 2025", "creator contract 2025", "legal review 2025"] },
+  { number: 825, focus: "FTC Disclosure 2025", cluster: "Legal 2.0", targetKeywords: ["FTC disclosure 2025", "sponsored disclosure 2025", "affiliate disclosure 2025", "ad disclosure rules 2025"] },
+  { number: 826, focus: "Privacy & Data 2025", cluster: "Legal 2.0", targetKeywords: ["YouTube privacy 2025", "GDPR creator 2025", "data collection 2025", "viewer data 2025"] },
+  { number: 827, focus: "Child Safety 2025", cluster: "Legal 2.0", targetKeywords: ["YouTube kids 2025", "COPPA 2025", "made for kids 2025", "family friendly 2025"] },
+  { number: 828, focus: "Defamation 2025", cluster: "Legal 2.0", targetKeywords: ["defamation 2025", "legal risk creator 2025", "liability video 2025", "legal protection 2025"] },
+  { number: 829, focus: "Platform Policy 2025", cluster: "Legal 2.0", targetKeywords: ["community guidelines 2025", "policy changes 2025", "demonetization 2025", "appeal strike 2025"] },
+  { number: 830, focus: "Business Entity 2025", cluster: "Legal 2.0", targetKeywords: ["LLC YouTuber 2025", "S-corp creator 2025", "business structure 2025", "incorporate channel 2025"] },
+
+  // Cluster 46: Emerging Tech & Future-Proofing 2.0 (831-840)
+  { number: 831, focus: "AI Video Generation 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["Sora 2025", "Veo 2 2025", "Runway Gen-4 2025", "AI video 2025 creator"] },
+  { number: 832, focus: "AI Avatars 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["AI avatar 2025", "HeyGen 2025", "Synthesia 2025", "digital twin 2025"] },
+  { number: 833, focus: "AI Voice Cloning 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["voice cloning 2025", "ElevenLabs 2025", "AI narrator 2025", "voice AI ethics 2025"] },
+  { number: 834, focus: "Virtual Production 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["virtual production 2025", "Unreal Engine 2025", "LED wall 2025", "virtual set 2025"] },
+  { number: 835, focus: "AR/VR Content 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["VR YouTube 2025", "AR video 2025", "spatial video 2025", "immersive content 2025"] },
+  { number: 836, focus: "Web3 & Creators 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["Web3 YouTube 2025", "crypto creator 2025", "NFT YouTube 2025", "token-gated 2025"] },
+  { number: 837, focus: "AI Analytics 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["predictive analytics 2025", "viral prediction 2025", "AI channel audit 2025", "performance forecast 2025"] },
+  { number: 838, focus: "Automated Channels 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["fully automated 2025", "AI channel 2025", "no-human YouTube 2025", "agent creator 2025"] },
+  { number: 839, focus: "Platform Diversification 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["YouTube alternatives 2025", "Rumble 2025", "Odysee 2025", "decentralized video 2025"] },
+  { number: 840, focus: "Future Trends 2025", cluster: "Emerging Tech 2.0", targetKeywords: ["YouTube 2026 predictions", "creator economy 2026", "video future 2026", "next YouTube feature 2026"] },
+
+  // Cluster 47: Niche Deep-Dives: Education & EdTech 2.0 (841-850)
+  { number: 841, focus: "Course Channel 2025", cluster: "Education 2.0", targetKeywords: ["online course 2025", "teach YouTube 2025", "educational channel 2025", "EdTech YouTube 2025"] },
+  { number: 842, focus: "Tutorial Structure 2025", cluster: "Education 2.0", targetKeywords: ["educational video 2025", "how to teach 2025", "lesson plan video 2025", "pedagogy YouTube 2025"] },
+  { number: 843, focus: "Certification 2025", cluster: "Education 2.0", targetKeywords: ["YouTube certification 2025", "course completion 2025", "credential video 2025", "learning path 2025"] },
+  { number: 844, focus: "Student Engagement 2025", cluster: "Education 2.0", targetKeywords: ["engage students 2025", "homework video 2025", "practice problems 2025", "active learning 2025"] },
+  { number: 845, focus: "Visual Learning 2025", cluster: "Education 2.0", targetKeywords: ["visual explanation 2025", "animation education 2025", "diagram video 2025", "concept visualization 2025"] },
+  { number: 846, focus: "Assessment Video 2025", cluster: "Education 2.0", targetKeywords: ["quiz video 2025", "test knowledge 2025", "interactive video 2025", "formative assessment 2025"] },
+  { number: 847, focus: "Series Curriculum 2025", cluster: "Education 2.0", targetKeywords: ["YouTube curriculum 2025", "playlist as course 2025", "structured learning 2025", "progression playlist 2025"] },
+  { number: 848, focus: "Monetize Education 2025", cluster: "Education 2.0", targetKeywords: ["monetize educational 2025", "course sales 2025", "teacher income 2025", "EdTech revenue 2025"] },
+  { number: 849, focus: "Niche Education 2025", cluster: "Education 2.0", targetKeywords: ["coding YouTube 2025", "language learning 2025", "math YouTube 2025", "science channel 2025"] },
+  { number: 850, focus: "Education Case Studies 2025", cluster: "Education 2.0", targetKeywords: ["educational success 2025", "Khan Academy 2025", "Crash Course 2025", "TED-Ed 2025"] },
+
+  // Cluster 48: Niche Deep-Dives: Tech & Reviews 2.0 (851-860)
+  { number: 851, focus: "Review Channel 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["tech review 2025", "gadget review 2025", "product review 2025", "review channel 2025"] },
+  { number: 852, focus: "Review Structure 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["tech review template 2025", "product review format 2025", "review video 2025", "comparison review 2025"] },
+  { number: 853, focus: "Affiliate Tech 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["tech affiliate 2025", "Amazon Associates 2025", "best tech affiliate 2025", "commission tech 2025"] },
+  { number: 854, focus: "Early Access 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["early access 2025", "PR sample 2025", "embargo 2025", "review unit 2025"] },
+  { number: 855, focus: "Benchmarking 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["tech benchmark 2025", "performance testing 2025", "benchmark methodology 2025", "scientific review 2025"] },
+  { number: 856, focus: "Long-term Review 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["long term review 2025", "6 month review 2025", "durability test 2025", "update review 2025"] },
+  { number: 857, focus: "Budget vs Premium 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["budget vs premium 2025", "value tech 2025", "best bang for buck 2025", "budget alternative 2025"] },
+  { number: 858, focus: "Software Review 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["software review 2025", "app review 2025", "SaaS review 2025", "productivity software 2025"] },
+  { number: 859, focus: "Gaming Hardware 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["gaming hardware 2025", "PC build 2025", "GPU review 2025", "peripheral review 2025"] },
+  { number: 860, focus: "Tech News 2025", cluster: "Tech Reviews 2.0", targetKeywords: ["tech news 2025", "daily tech show 2025", "weekly tech 2025", "breaking tech 2025"] },
+
+  // Cluster 49: Niche Deep-Dives: Finance & Business 2.0 (861-870)
+  { number: 861, focus: "Finance Channel 2025", cluster: "Finance 2.0", targetKeywords: ["finance YouTube 2025", "personal finance 2025", "investing channel 2025", "money YouTube 2025"] },
+  { number: 862, focus: "Explainer Finance 2025", cluster: "Finance 2.0", targetKeywords: ["finance explainer 2025", "compound interest 2025", "ETF explained 2025", "tax video 2025"] },
+  { number: 863, focus: "Investment Analysis 2025", cluster: "Finance 2.0", targetKeywords: ["stock analysis 2025", "portfolio review 2025", "earnings breakdown 2025", "investment thesis 2025"] },
+  { number: 864, focus: "Trading Content 2025", cluster: "Finance 2.0", targetKeywords: ["trading YouTube 2025", "day trading 2025", "technical analysis 2025", "crypto trading 2025"] },
+  { number: 865, focus: "Finance Compliance 2025", cluster: "Finance 2.0", targetKeywords: ["finance compliance 2025", "financial advice 2025", "SEC creator 2025", "investment disclaimer 2025"] },
+  { number: 866, focus: "Business Case Study 2025", cluster: "Finance 2.0", targetKeywords: ["business case study 2025", "startup story 2025", "company breakdown 2025", "business model 2025"] },
+  { number: 867, focus: "Entrepreneurship 2025", cluster: "Finance 2.0", targetKeywords: ["entrepreneur 2025", "startup founder 2025", "build in public 2025", "business journey 2025"] },
+  { number: 868, focus: "Side Hustle 2025", cluster: "Finance 2.0", targetKeywords: ["side hustle 2025", "passive income 2025", "make money online 2025", "side business 2025"] },
+  { number: 869, focus: "Career Finance 2025", cluster: "Finance 2.0", targetKeywords: ["career finance 2025", "salary negotiation 2025", "job search 2025", "career growth 2025"] },
+  { number: 870, focus: "Wealth Building 2025", cluster: "Finance 2.0", targetKeywords: ["wealth building 2025", "FIRE 2025", "financial independence 2025", "retirement planning 2025"] },
+
+  // Cluster 50: Niche Deep-Dives: Health, Fitness & Wellness 2.0 (871-880)
+  { number: 871, focus: "Fitness Channel 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["fitness YouTube 2025", "workout channel 2025", "personal trainer 2025", "gym YouTube 2025"] },
+  { number: 872, focus: "Workout Structure 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["workout video 2025", "follow along 2025", "exercise tutorial 2025", "form guide 2025"] },
+  { number: 873, focus: "Nutrition Content 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["nutrition YouTube 2025", "meal prep 2025", "diet explanation 2025", "healthy recipes 2025"] },
+  { number: 874, focus: "Mental Health 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["mental health 2025", "therapy YouTube 2025", "anxiety video 2025", "wellness channel 2025"] },
+  { number: 875, focus: "Medical Education 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["medical YouTube 2025", "doctor YouTube 2025", "health education 2025", "patient education 2025"] },
+  { number: 876, focus: "Fitness Compliance 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["fitness disclaimer 2025", "medical advice 2025", "supplement disclosure 2025", "health claim 2025"] },
+  { number: 877, focus: "Transformation 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["transformation 2025", "before after 2025", "progress video 2025", "journey fitness 2025"] },
+  { number: 878, focus: "Equipment Review 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["fitness equipment 2025", "home gym 2025", "gear review 2025", "budget equipment 2025"] },
+  { number: 879, focus: "Coaching Business 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["online coaching 2025", "YouTube to coaching 2025", "fitness program 2025", "trainer business 2025"] },
+  { number: 880, focus: "Wellness Trends 2025", cluster: "Health/Fitness 2.0", targetKeywords: ["wellness trends 2025", "biohacking 2025", "longevity 2025", "health optimization 2025"] },
+
+  // Cluster 51: Niche Deep-Dives: Creative Arts & Hobbies 2.0 (881-890)
+  { number: 881, focus: "Art Channel 2025", cluster: "Creative Arts 2.0", targetKeywords: ["art YouTube 2025", "drawing YouTube 2025", "painting channel 2025", "digital art 2025"] },
+  { number: 882, focus: "Process Video 2025", cluster: "Creative Arts 2.0", targetKeywords: ["art process 2025", "timelapse art 2025", "speedpaint 2025", "behind art 2025"] },
+  { number: 883, focus: "Tutorial Art 2025", cluster: "Creative Arts 2.0", targetKeywords: ["art tutorial 2025", "how to draw 2025", "painting technique 2025", "art lesson 2025"] },
+  { number: 884, focus: "Craft Channel 2025", cluster: "Creative Arts 2.0", targetKeywords: ["craft YouTube 2025", "DIY YouTube 2025", "handmade channel 2025", "crafting 2025"] },
+  { number: 885, focus: "Woodworking 2025", cluster: "Creative Arts 2.0", targetKeywords: ["woodworking 2025", "furniture making 2025", "carpentry YouTube 2025", "woodworking channel 2025"] },
+  { number: 886, focus: "Music Channel 2025", cluster: "Creative Arts 2.0", targetKeywords: ["music YouTube 2025", "producer YouTube 2025", "beat making 2025", "music tutorial 2025"] },
+  { number: 887, focus: "Photography 2025", cluster: "Creative Arts 2.0", targetKeywords: ["photography 2025", "photo tutorial 2025", "camera review 2025", "editing photo 2025"] },
+  { number: 888, focus: "Writing Channel 2025", cluster: "Creative Arts 2.0", targetKeywords: ["writing YouTube 2025", "author YouTube 2025", "creative writing 2025", "publish book 2025"] },
+  { number: 889, focus: "Collectibles 2025", cluster: "Creative Arts 2.0", targetKeywords: ["collectibles 2025", "unboxing channel 2025", "trading card 2025", "hobby channel 2025"] },
+  { number: 890, focus: "Maker Channel 2025", cluster: "Creative Arts 2.0", targetKeywords: ["maker YouTube 2025", "3D printing 2025", "electronics project 2025", "engineering YouTube 2025"] },
+
+  // Cluster 52: Advanced Data & Business Intelligence 2.0 (891-900)
+  { number: 891, focus: "Looker Studio 2025", cluster: "Data/BI 2.0", targetKeywords: ["Looker Studio 2025", "Data Studio 2025", "YouTube data viz 2025", "custom reports 2025"] },
+  { number: 892, focus: "BigQuery YouTube 2025", cluster: "Data/BI 2.0", targetKeywords: ["BigQuery 2025", "SQL YouTube 2025", "advanced analytics 2025", "raw data 2025"] },
+  { number: 893, focus: "Cohort Analysis 2025", cluster: "Data/BI 2.0", targetKeywords: ["cohort analysis 2025", "subscriber cohorts 2025", "viewer cohorts 2025", "retention cohorts 2025"] },
+  { number: 894, focus: "Attribution 2025", cluster: "Data/BI 2.0", targetKeywords: ["YouTube attribution 2025", "multi-touch 2025", "marketing attribution 2025", "conversion path 2025"] },
+  { number: 895, focus: "LTV Modeling 2025", cluster: "Data/BI 2.0", targetKeywords: ["YouTube LTV 2025", "subscriber lifetime value 2025", "viewer LTV 2025", "revenue per subscriber 2025"] },
+  { number: 896, focus: "Churn Prediction 2025", cluster: "Data/BI 2.0", targetKeywords: ["churn prediction 2025", "subscriber churn 2025", "viewer churn 2025", "retention modeling 2025"] },
+  { number: 897, focus: "Content ROI 2025", cluster: "Data/BI 2.0", targetKeywords: ["content ROI 2025", "video ROI 2025", "production cost 2025", "investment return 2025"] },
+  { number: 898, focus: "Competitive Intel 2025", cluster: "Data/BI 2.0", targetKeywords: ["competitive intelligence 2025", "market share 2025", "niche analysis 2025", "category benchmarks 2025"] },
+  { number: 899, focus: "Forecasting 2025", cluster: "Data/BI 2.0", targetKeywords: ["YouTube forecasting 2025", "predict views 2025", "growth projection 2025", "revenue forecast 2025"] },
+  { number: 900, focus: "Executive Dashboards 2025", cluster: "Data/BI 2.0", targetKeywords: ["creator dashboard 2025", "KPI dashboard 2025", "board report 2025", "investor metrics 2025"] },
+
+  // Cluster 53: Community & Engagement Mastery 2.0 (901-910)
+  { number: 901, focus: "Community Tab 2025", cluster: "Community 2.0", targetKeywords: ["community tab 2025", "community post 2025", "poll community 2025", "engagement community 2025"] },
+  { number: 902, focus: "Comment Strategy 2025", cluster: "Community 2.0", targetKeywords: ["comment strategy 2025", "pin comments 2025", "reply comments 2025", "comment engagement 2025"] },
+  { number: 903, focus: "Superfans 2025", cluster: "Community 2.0", targetKeywords: ["identify superfans 2025", "superfan engagement 2025", "VIP viewers 2025", "top fans 2025"] },
+  { number: 904, focus: "Live Chat 2025", cluster: "Community 2.0", targetKeywords: ["live chat 2025", "moderate chat 2025", "chat engagement 2025", "super chat 2025"] },
+  { number: 905, focus: "Membership 2025", cluster: "Community 2.0", targetKeywords: ["membership perks 2025", "membership content 2025", "tier benefits 2025", "membership retention 2025"] },
+  { number: 906, focus: "Discord 2025", cluster: "Community 2.0", targetKeywords: ["creator Discord 2025", "Discord community 2025", "server setup 2025", "Discord engagement 2025"] },
+  { number: 907, focus: "Events 2025", cluster: "Community 2.0", targetKeywords: ["creator events 2025", "meetup YouTuber 2025", "virtual event 2025", "fan event 2025"] },
+  { number: 908, focus: "UGC 2025", cluster: "Community 2.0", targetKeywords: ["user generated content 2025", "fan submissions 2025", "community challenges 2025", "UGC campaign 2025"] },
+  { number: 909, focus: "Feedback Loops 2025", cluster: "Community 2.0", targetKeywords: ["YouTube feedback 2025", "audience research 2025", "survey viewers 2025", "content requests 2025"] },
+  { number: 910, focus: "Crisis Management 2025", cluster: "Community 2.0", targetKeywords: ["YouTube crisis 2025", "PR crisis 2025", "backlash 2025", "reputation management 2025"] },
+
+  // Cluster 54: Production Quality & Technical Mastery 2.0 (911-920)
+  { number: 911, focus: "Camera Mastery 2025", cluster: "Production 2.0", targetKeywords: ["camera settings 2025", "best camera 2025", "camera YouTube 2025", "cinematic settings 2025"] },
+  { number: 912, focus: "Lighting Mastery 2025", cluster: "Production 2.0", targetKeywords: ["lighting setup 2025", "three point lighting 2025", "key light 2025", "ring light vs softbox 2025"] },
+  { number: 913, focus: "Audio Mastery 2025", cluster: "Production 2.0", targetKeywords: ["audio quality 2025", "mic technique 2025", "audio processing 2025", "voice recording 2025"] },
+  { number: 914, focus: "Color Grading 2025", cluster: "Production 2.0", targetKeywords: ["color grade 2025", "DaVinci Resolve 2025", "LUTs 2025", "color correction 2025"] },
+  { number: 915, focus: "Editing Mastery 2025", cluster: "Production 2.0", targetKeywords: ["advanced editing 2025", "Premiere Pro 2025", "Final Cut 2025", "editing workflow 2025"] },
+  { number: 916, focus: "Motion Graphics 2025", cluster: "Production 2.0", targetKeywords: ["motion graphics 2025", "After Effects 2025", "lower thirds 2025", "animated graphics 2025"] },
+  { number: 917, focus: "VFX Basics 2025", cluster: "Production 2.0", targetKeywords: ["VFX YouTube 2025", "green screen 2025", "compositing 2025", "visual effects 2025"] },
+  { number: 918, focus: "Delivery Specs 2025", cluster: "Production 2.0", targetKeywords: ["upload settings 2025", "bitrate 2025", "codec 2025", "HDR upload 2025"] },
+  { number: 919, focus: "Archive & Backup 2025", cluster: "Production 2.0", targetKeywords: ["YouTube backup 2025", "video archive 2025", "project management 2025", "asset organization 2025"] },
+  { number: 920, focus: "Gear Guides 2025", cluster: "Production 2.0", targetKeywords: ["gear guide 2025", "budget gear 2025", "pro gear 2025", "gear upgrade 2025"] },
+
+  // Cluster 55: Platform Features & Updates 2.0 (921-930)
+  { number: 921, focus: "New Features 2025", cluster: "Platform 2.0", targetKeywords: ["new features 2025", "beta features 2025", "feature rollout 2025", "latest update 2025"] },
+  { number: 922, focus: "Shorts Features 2025", cluster: "Platform 2.0", targetKeywords: ["Shorts features 2025", "Shorts tools 2025", "Shorts remix 2025", "Shorts effects 2025"] },
+  { number: 923, focus: "Analytics Features 2025", cluster: "Platform 2.0", targetKeywords: ["analytics new 2025", "advanced analytics 2025", "realtime analytics 2025", "analytics features 2025"] },
+  { number: 924, focus: "Monetization Features 2025", cluster: "Platform 2.0", targetKeywords: ["monetization updates 2025", "new monetization 2025", "revenue features 2025", "monetization tools 2025"] },
+  { number: 925, focus: "Mobile App 2025", cluster: "Platform 2.0", targetKeywords: ["YouTube Studio app 2025", "mobile management 2025", "create mobile 2025", "Shorts camera 2025"] },
+  { number: 926, focus: "API & Developers 2025", cluster: "Platform 2.0", targetKeywords: ["YouTube API 2025", "Data API v3 2025", "developer YouTube 2025", "automation API 2025"] },
+  { number: 927, focus: "BrandConnect 2025", cluster: "Platform 2.0", targetKeywords: ["BrandConnect 2025", "creator marketplace 2025", "brand deals platform 2025", "sponsorship 2025"] },
+  { number: 928, focus: "Shopping 2025", cluster: "Platform 2.0", targetKeywords: ["YouTube Shopping 2025", "product shelf 2025", "merch shelf 2025", "affiliate shopping 2025"] },
+  { number: 929, focus: "Courses 2025", cluster: "Platform 2.0", targetKeywords: ["YouTube Courses 2025", "course feature 2025", "structured learning 2025", "course creator 2025"] },
+  { number: 930, focus: "Experiments 2025", cluster: "Platform 2.0", targetKeywords: ["YouTube experiments 2025", "A/B test 2025", "feature experiment 2025", "test group 2025"] },
+
+  // Cluster 56: Creator Economy & Industry Analysis 2.0 (931-940)
+  { number: 931, focus: "Creator Economy Trends 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator economy 2025", "creator trends 2025", "creator report 2025", "influencer marketing 2025"] },
+  { number: 932, focus: "Platform Economics 2025", cluster: "Creator Economy 2.0", targetKeywords: ["YouTube economics 2025", "revenue share 2025", "platform take rate 2025", "creator payout 2025"] },
+  { number: 933, focus: "Industry Reports 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator report 2025", "YouTube statistics 2025", "creator survey 2025", "industry benchmarks 2025"] },
+  { number: 934, focus: "Policy Impact 2025", cluster: "Creator Economy 2.0", targetKeywords: ["policy impact 2025", "regulation creator 2025", "legislation 2025", "policy change 2025"] },
+  { number: 935, focus: "Unionization 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator union 2025", "YouTuber union 2025", "collective bargaining 2025", "creator rights 2025"] },
+  { number: 936, focus: "Investment 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator investment 2025", "VC creator 2025", "creator funding 2025", "creator unicorn 2025"] },
+  { number: 937, focus: "Tools Market 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator tools 2025", "tool landscape 2025", "creator SaaS 2025", "tooling creators 2025"] },
+  { number: 938, focus: "Education Market 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator education 2025", "creator courses 2025", "creator coaching 2025", "learn YouTube 2025"] },
+  { number: 939, focus: "Global Markets 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator global 2025", "international creator 2025", "Asia creator 2025", "Europe creator 2025"] },
+  { number: 940, focus: "Future of Work 2025", cluster: "Creator Economy 2.0", targetKeywords: ["creator career 2025", "future creator work 2025", "creator profession 2025", "sustainable creator 2025"] },
+
+  // Cluster 57: Personal Brand & Authority 2.0 (941-950)
+  { number: 941, focus: "Personal Brand 2025", cluster: "Personal Brand 2.0", targetKeywords: ["personal brand 2025", "creator brand 2025", "authority YouTube 2025", "thought leadership 2025"] },
+  { number: 942, focus: "Expert Positioning 2025", cluster: "Personal Brand 2.0", targetKeywords: ["expert positioning 2025", "niche authority 2025", "go-to creator 2025", "expert content 2025"] },
+  { number: 943, focus: "Speaking & Media 2025", cluster: "Personal Brand 2.0", targetKeywords: ["speaking gigs 2025", "media appearances 2025", "PR YouTuber 2025", "press kit 2025"] },
+  { number: 944, focus: "Book Deal 2025", cluster: "Personal Brand 2.0", targetKeywords: ["book deal 2025", "creator publishing 2025", "channel to author 2025", "literary agent 2025"] },
+  { number: 945, focus: "Course Creation 2025", cluster: "Personal Brand 2.0", targetKeywords: ["create course 2025", "course funnel 2025", "educational products 2025", "course launch 2025"] },
+  { number: 946, focus: "Coaching Business 2025", cluster: "Personal Brand 2.0", targetKeywords: ["coaching business 2025", "creator consultant 2025", "monetize expertise 2025", "high-ticket coaching 2025"] },
+  { number: 947, focus: "Community Platform 2025", cluster: "Personal Brand 2.0", targetKeywords: ["community platform 2025", "Discord creators 2025", "membership community 2025", "superfan strategy 2025"] },
+  { number: 948, focus: "Email List 2025", cluster: "Personal Brand 2.0", targetKeywords: ["email list 2025", "convert subscribers 2025", "lead magnet 2025", "newsletter channel 2025"] },
+  { number: 949, focus: "Personal Website 2025", cluster: "Personal Brand 2.0", targetKeywords: ["creator website 2025", "YouTuber portfolio 2025", "brand website 2025", "link in bio 2025"] },
+  { number: 950, focus: "Media Kit 2025", cluster: "Personal Brand 2.0", targetKeywords: ["media kit 2025", "creator media kit 2025", "brand kit 2025", "sponsorship deck 2025"] },
+
+  // Cluster 58: Automation & Systems 2.0 (951-960)
+  { number: 951, focus: "Automation Workflow 2025", cluster: "Automation 2.0", targetKeywords: ["automation workflow 2025", "automate channel 2025", "content automation 2025", "hands-off YouTube 2025"] },
+  { number: 952, focus: "Batch Production 2025", cluster: "Automation 2.0", targetKeywords: ["batch filming 2025", "batch record 2025", "content batching 2025", "film multiple 2025"] },
+  { number: 953, focus: "Repurposing System 2025", cluster: "Automation 2.0", targetKeywords: ["repurpose system 2025", "repurposing workflow 2025", "one video multiple 2025", "content multiplication 2025"] },
+  { number: 954, focus: "Multi-Platform 2025", cluster: "Automation 2.0", targetKeywords: ["YouTube to TikTok 2025", "cross-platform 2025", "long to short 2025", "omnichannel 2025"] },
+  { number: 955, focus: "AI Content Pipeline 2025", cluster: "Automation 2.0", targetKeywords: ["AI pipeline 2025", "automated creation 2025", "AI workflow 2025", "creator AI stack 2025"] },
+  { number: 956, focus: "Template Systems 2025", cluster: "Automation 2.0", targetKeywords: ["template system 2025", "video template 2025", "script templates 2025", "content templates 2025"] },
+  { number: 957, focus: "SOP Creation 2025", cluster: "Automation 2.0", targetKeywords: ["SOP template 2025", "standard operating 2025", "content SOP 2025", "delegate production 2025"] },
+  { number: 958, focus: "Team Management 2025", cluster: "Automation 2.0", targetKeywords: ["manage team 2025", "team structure 2025", "production team 2025", "hire content 2025"] },
+  { number: 959, focus: "Quality Control 2025", cluster: "Automation 2.0", targetKeywords: ["quality checklist 2025", "video QA 2025", "pre-publish 2025", "review system 2025"] },
+  { number: 960, focus: "Automation Tools 2025", cluster: "Automation 2.0", targetKeywords: ["automation tools 2025", "Zapier 2025", "Make.com 2025", "no-code automation 2025"] },
+
+  // Cluster 59: Advanced Retention & Psychology 2.0 (961-970)
+  { number: 961, focus: "Retention Curve 2025", cluster: "Retention 2.0", targetKeywords: ["retention curve 2025", "retention graph 2025", "retention drop 2025", "flat retention 2025"] },
+  { number: 962, focus: "Hook Optimization 2025", cluster: "Retention 2.0", targetKeywords: ["hook testing 2025", "opening retention 2025", "first 30 seconds 2025", "hook A/B test 2025"] },
+  { number: 963, focus: "Pattern Interrupts 2025", cluster: "Retention 2.0", targetKeywords: ["pattern interrupt 2025", "retention spikes 2025", "visual interrupt 2025", "re-engage viewers 2025"] },
+  { number: 964, focus: "Storytelling Psychology 2025", cluster: "Retention 2.0", targetKeywords: ["storytelling psychology 2025", "narrative transportation 2025", "viewer empathy 2025", "emotional arc 2025"] },
+  { number: 965, focus: "Curiosity Gaps 2025", cluster: "Retention 2.0", targetKeywords: ["curiosity gap 2025", "open loops 2025", "information gap 2025", "cliffhanger 2025"] },
+  { number: 966, focus: "Viewer Identity 2025", cluster: "Retention 2.0", targetKeywords: ["viewer identity 2025", "tribal content 2025", "in-group signaling 2025", "audience psychographics 2025"] },
+  { number: 967, focus: "Dopamine & Pacing 2025", cluster: "Retention 2.0", targetKeywords: ["dopamine editing 2025", "video pacing 2025", "micro-rewards 2025", "attention span 2025"] },
+  { number: 968, focus: "Social Proof 2025", cluster: "Retention 2.0", targetKeywords: ["social proof 2025", "testimonial integration 2025", "authority signals 2025", "credibility markers 2025"] },
+  { number: 969, focus: "End Screen 2025", cluster: "Retention 2.0", targetKeywords: ["end screen 2025", "end screen strategy 2025", "subscribe button 2025", "next video 2025"] },
+  { number: 970, focus: "Retention Benchmarks 2025", cluster: "Retention 2.0", targetKeywords: ["retention benchmarks 2025", "good retention 2025", "AVD by niche 2025", "retention by length 2025"] },
+
+  // Cluster 60: YouTube Shorts Advanced 2.0 (971-980)
+  { number: 971, focus: "Shorts Series 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts series 2025", "episodic Shorts 2025", "Shorts playlist 2025", "binge-worthy 2025"] },
+  { number: 972, focus: "Shorts Remix 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts remix 2025", "reply Shorts 2025", "Shorts reaction 2025", "stitch strategy 2025"] },
+  { number: 973, focus: "Shorts Live 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts live 2025", "live Shorts 2025", "streaming Shorts 2025", "vertical live 2025"] },
+  { number: 974, focus: "Shorts Ads 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts ads 2025", "Shorts advertising 2025", "promote Shorts 2025", "Shorts ad format 2025"] },
+  { number: 975, focus: "Shorts SEO 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts SEO 2025", "Shorts discoverability 2025", "Shorts hashtags 2025", "Shorts search 2025"] },
+  { number: 976, focus: "Shorts Community 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts community 2025", "Shorts engagement 2025", "Shorts comments 2025", "Shorts to community 2025"] },
+  { number: 977, focus: "Shorts Analytics 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts analytics 2025", "Shorts retention 2025", "Shorts conversion 2025", "Shorts revenue 2025"] },
+  { number: 978, focus: "Shorts Trends 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["predict Shorts 2025", "viral Shorts 2025", "trend spotting 2025", "Shorts calendar 2025"] },
+  { number: 979, focus: "Shorts Monetization 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["Shorts affiliate 2025", "Shorts product 2025", "Shorts brand deals 2025", "Shorts digital 2025"] },
+  { number: 980, focus: "Shorts Repurposing 2025", cluster: "Shorts Advanced 2.0", targetKeywords: ["long to Shorts 2025", "clip selection 2025", "auto Shorts 2025", "highlights extraction 2025"] },
+
+  // Cluster 61: Livestreaming Mastery 3.0 (981-990)
+  { number: 981, focus: "Livestream Setup 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["live setup 2026", "streaming equipment 2026", "OBS 2026", "stream overlay 2026"] },
+  { number: 982, focus: "Livestream Content 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["stream ideas 2026", "content plan 2026", "show format 2026", "recurring series 2026"] },
+  { number: 983, focus: "Livestream Retention 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["stream retention 2026", "keep viewers 2026", "chat engagement 2026", "watch time 2026"] },
+  { number: 984, focus: "Livestream Monetization 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["Super Chat 2026", "memberships live 2026", "sponsorship 2026", "monetize live 2026"] },
+  { number: 985, focus: "Livestream to Video 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["repurpose stream 2026", "stream to video 2026", "highlights 2026", "VOD strategy 2026"] },
+  { number: 986, focus: "Livestream Scheduling 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["stream schedule 2026", "best time live 2026", "frequency 2026", "consistency 2026"] },
+  { number: 987, focus: "Livestream Collabs 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["co-stream 2026", "guest stream 2026", "interview live 2026", "collab stream 2026"] },
+  { number: 988, focus: "Livestream Tech 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["Stream Deck 2026", "Elgato 2026", "Restream 2026", "multistream 2026"] },
+  { number: 989, focus: "Livestream Analytics 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["live analytics 2026", "concurrent 2026", "peak viewers 2026", "stream metrics 2026"] },
+  { number: 990, focus: "Livestream Growth 3.0", cluster: "Livestreaming 3.0", targetKeywords: ["grow with live 2026", "stream subscribers 2026", "live discovery 2026", "stream funnel 2026"] },
+
+  // Cluster 62: YouTube Ads & Paid Growth 3.0 (991-1000)
+  { number: 991, focus: "YouTube Ads 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["YouTube ads 2026", "Google Ads 2026", "advertising 2026", "video campaign 2026"] },
+  { number: 992, focus: "Ad Targeting 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["ad targeting 2026", "custom intent 2026", "placement 2026", "remarketing 2026"] },
+  { number: 993, focus: "Ad Creative 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["ad creative 2026", "ad script 2026", "converting ad 2026", "ad hook 2026"] },
+  { number: 994, focus: "Ad Budget 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["ads budget 2026", "ad spend 2026", "CPV 2026", "ROAS 2026"] },
+  { number: 995, focus: "Channel Growth Ads 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["promote channel 2026", "subscriber ads 2026", "trailer ad 2026", "growth ads 2026"] },
+  { number: 996, focus: "Video Action 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["video action 2026", "conversion campaigns 2026", "lead gen 2026", "sales ads 2026"] },
+  { number: 997, focus: "Shorts Ads 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["Shorts ads 2026", "vertical ads 2026", "Shorts format 2026", "Shorts creative 2026"] },
+  { number: 998, focus: "Ad Analytics 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["ads report 2026", "ad metrics 2026", "ad retention 2026", "conversion tracking 2026"] },
+  { number: 999, focus: "Ad Compliance 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["ad policy 2026", "disapproved 2026", "compliance 2026", "branded content 2026"] },
+  { number: 1000, focus: "Organic + Paid 3.0", cluster: "YouTube Ads 3.0", targetKeywords: ["organic paid 2026", "boost videos 2026", "amplify 2026", "hybrid growth 2026"] },
+
+  // Cluster 63: International & Multilingual 3.0 (1001-1010)
+  { number: 1001, focus: "Global Strategy 3.0", cluster: "International 3.0", targetKeywords: ["international 2026", "global audience 2026", "multilingual 2026", "worldwide 2026"] },
+  { number: 1002, focus: "Translation 3.0", cluster: "International 3.0", targetKeywords: ["translate 2026", "translation service 2026", "subtitle 2026", "dubbing 2026"] },
+  { number: 1003, focus: "Multi-Language 3.0", cluster: "International 3.0", targetKeywords: ["multiple language 2026", "separate channel 2026", "single channel 2026", "language strategy 2026"] },
+  { number: 1004, focus: "Localization 3.0", cluster: "International 3.0", targetKeywords: ["localization 2026", "cultural adaptation 2026", "local trends 2026", "regional content 2026"] },
+  { number: 1005, focus: "International SEO 3.0", cluster: "International 3.0", targetKeywords: ["SEO international 2026", "global keyword 2026", "hreflang 2026", "discoverability 2026"] },
+  { number: 1006, focus: "Currency & Payments 3.0", cluster: "International 3.0", targetKeywords: ["payments 2026", "AdSense currencies 2026", "sponsorship 2026", "monetization 2026"] },
+  { number: 1007, focus: "Time Zones 3.0", cluster: "International 3.0", targetKeywords: ["global schedule 2026", "posting time 2026", "time zone 2026", "timing 2026"] },
+  { number: 1008, focus: "Cultural Nuances 3.0", cluster: "International 3.0", targetKeywords: ["cultural content 2026", "avoid mistakes 2026", "inclusive 2026", "global appeal 2026"] },
+  { number: 1009, focus: "Regional Platforms 3.0", cluster: "International 3.0", targetKeywords: ["Bilibili 2026", "VK 2026", "regional platforms 2026", "China strategy 2026"] },
+  { number: 1010, focus: "Global Case Studies 3.0", cluster: "International 3.0", targetKeywords: ["international success 2026", "global case study 2026", "cross-border 2026", "viral worldwide 2026"] },
+
+  // Cluster 64: Creator Mental Health & Sustainability 3.0 (1011-1020)
+  { number: 1011, focus: "Burnout Prevention 3.0", cluster: "Mental Health 3.0", targetKeywords: ["burnout 2026", "burnout signs 2026", "recover burnout 2026", "sustainable 2026"] },
+  { number: 1012, focus: "Work-Life Balance 3.0", cluster: "Mental Health 3.0", targetKeywords: ["work life 2026", "schedule 2026", "boundaries 2026", "time management 2026"] },
+  { number: 1013, focus: "Creative Block 3.0", cluster: "Mental Health 3.0", targetKeywords: ["creative block 2026", "idea drought 2026", "creative rut 2026", "inspiration 2026"] },
+  { number: 1014, focus: "Imposter Syndrome 3.0", cluster: "Mental Health 3.0", targetKeywords: ["imposter 2026", "confidence 2026", "self-doubt 2026", "camera confidence 2026"] },
+  { number: 1015, focus: "Hate & Criticism 3.0", cluster: "Mental Health 3.0", targetKeywords: ["handle hate 2026", "negative comments 2026", "criticism 2026", "trolls 2026"] },
+  { number: 1016, focus: "Algorithm Anxiety 3.0", cluster: "Mental Health 3.0", targetKeywords: ["algorithm anxiety 2026", "algorithm stress 2026", "metrics obsession 2026", "healthy analytics 2026"] },
+  { number: 1017, focus: "Physical Health 3.0", cluster: "Mental Health 3.0", targetKeywords: ["physical health 2026", "desk setup 2026", "eye strain 2026", "voice care 2026"] },
+  { number: 1018, focus: "Financial Stability 3.0", cluster: "Mental Health 3.0", targetKeywords: ["financial planning 2026", "income diversification 2026", "emergency fund 2026", "tax planning 2026"] },
+  { number: 1019, focus: "Long-Term Career 3.0", cluster: "Mental Health 3.0", targetKeywords: ["career longevity 2026", "career path 2026", "pivot 2026", "exit strategy 2026"] },
+  { number: 1020, focus: "Support Systems 3.0", cluster: "Mental Health 3.0", targetKeywords: ["support network 2026", "therapy 2026", "communities 2026", "mentor 2026"] },
+
+  // Cluster 65: Legal, Compliance & Safety 3.0 (1021-1030)
+  { number: 1021, focus: "Copyright 3.0", cluster: "Legal 3.0", targetKeywords: ["copyright 2026", "fair use 2026", "copyright strike 2026", "Content ID 2026"] },
+  { number: 1022, focus: "Music Licensing 3.0", cluster: "Legal 3.0", targetKeywords: ["music license 2026", "royalty free 2026", "Epidemic Sound 2026", "Artlist 2026"] },
+  { number: 1023, focus: "Fair Use 3.0", cluster: "Legal 3.0", targetKeywords: ["fair use 2026", "transformative 2026", "commentary 2026", "reaction 2026"] },
+  { number: 1024, focus: "Contracts 3.0", cluster: "Legal 3.0", targetKeywords: ["brand contract 2026", "sponsorship 2026", "creator contract 2026", "legal review 2026"] },
+  { number: 1025, focus: "FTC Disclosure 3.0", cluster: "Legal 3.0", targetKeywords: ["FTC 2026", "sponsored 2026", "affiliate 2026", "ad disclosure 2026"] },
+  { number: 1026, focus: "Privacy & Data 3.0", cluster: "Legal 3.0", targetKeywords: ["privacy 2026", "GDPR 2026", "data collection 2026", "viewer data 2026"] },
+  { number: 1027, focus: "Child Safety 3.0", cluster: "Legal 3.0", targetKeywords: ["kids content 2026", "COPPA 2026", "made for kids 2026", "family friendly 2026"] },
+  { number: 1028, focus: "Defamation 3.0", cluster: "Legal 3.0", targetKeywords: ["defamation 2026", "legal risk 2026", "liability 2026", "legal protection 2026"] },
+  { number: 1029, focus: "Platform Policy 3.0", cluster: "Legal 3.0", targetKeywords: ["guidelines 2026", "policy changes 2026", "demonetization 2026", "appeal 2026"] },
+  { number: 1030, focus: "Business Entity 3.0", cluster: "Legal 3.0", targetKeywords: ["LLC 2026", "S-corp 2026", "structure 2026", "incorporate 2026"] },
+
+  // Cluster 66: Emerging Tech & Future-Proofing 3.0 (1031-1040)
+  { number: 1031, focus: "AI Video Generation 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["Sora 2026", "Veo 3 2026", "Runway Gen-5 2026", "AI video 2026"] },
+  { number: 1032, focus: "AI Avatars 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["AI avatar 2026", "HeyGen 2026", "Synthesia 2026", "digital twin 2026"] },
+  { number: 1033, focus: "AI Voice Cloning 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["voice cloning 2026", "ElevenLabs 2026", "AI narrator 2026", "voice AI ethics 2026"] },
+  { number: 1034, focus: "Virtual Production 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["virtual production 2026", "Unreal Engine 2026", "LED wall 2026", "virtual set 2026"] },
+  { number: 1035, focus: "AR/VR Content 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["VR 2026", "AR 2026", "spatial video 2026", "immersive 2026"] },
+  { number: 1036, focus: "Web3 & Creators 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["Web3 2026", "crypto creator 2026", "NFT 2026", "token-gated 2026"] },
+  { number: 1037, focus: "AI Analytics 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["predictive analytics 2026", "viral prediction 2026", "AI audit 2026", "forecast 2026"] },
+  { number: 1038, focus: "Automated Channels 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["fully automated 2026", "AI channel 2026", "no-human 2026", "agent creator 2026"] },
+  { number: 1039, focus: "Platform Diversification 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["alternatives 2026", "Rumble 2026", "Odysee 2026", "decentralized 2026"] },
+  { number: 1040, focus: "Future Trends 3.0", cluster: "Emerging Tech 3.0", targetKeywords: ["YouTube 2027", "creator economy 2027", "video future 2027", "next feature 2027"] },
+
+  // Cluster 67: Niche Deep-Dives: Education & EdTech 3.0 (1041-1050)
+  { number: 1041, focus: "Course Channel 3.0", cluster: "Education 3.0", targetKeywords: ["course channel 2026", "teach 2026", "educational 2026", "EdTech 2026"] },
+  { number: 1042, focus: "Tutorial Structure 3.0", cluster: "Education 3.0", targetKeywords: ["tutorial structure 2026", "teach 2026", "lesson plan 2026", "pedagogy 2026"] },
+  { number: 1043, focus: "Certification 3.0", cluster: "Education 3.0", targetKeywords: ["certification 2026", "completion 2026", "credential 2026", "learning path 2026"] },
+  { number: 1044, focus: "Student Engagement 3.0", cluster: "Education 3.0", targetKeywords: ["engage students 2026", "homework 2026", "practice 2026", "active learning 2026"] },
+  { number: 1045, focus: "Visual Learning 3.0", cluster: "Education 3.0", targetKeywords: ["visual explanation 2026", "animation 2026", "diagram 2026", "visualization 2026"] },
+  { number: 1046, focus: "Assessment Video 3.0", cluster: "Education 3.0", targetKeywords: ["quiz 2026", "test 2026", "interactive 2026", "assessment 2026"] },
+  { number: 1047, focus: "Series Curriculum 3.0", cluster: "Education 3.0", targetKeywords: ["curriculum 2026", "playlist course 2026", "structured 2026", "progression 2026"] },
+  { number: 1048, focus: "Monetize Education 3.0", cluster: "Education 3.0", targetKeywords: ["monetize 2026", "course sales 2026", "teacher income 2026", "EdTech revenue 2026"] },
+  { number: 1049, focus: "Niche Education 3.0", cluster: "Education 3.0", targetKeywords: ["coding 2026", "language 2026", "math 2026", "science 2026"] },
+  { number: 1050, focus: "Education Case Studies 3.0", cluster: "Education 3.0", targetKeywords: ["educational success 2026", "Khan Academy 2026", "Crash Course 2026", "TED-Ed 2026"] },
+
+  // Cluster 68: Niche Deep-Dives: Tech & Reviews 3.0 (1051-1060)
+  { number: 1051, focus: "Review Channel 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["tech review 2026", "gadget review 2026", "product review 2026", "review channel 2026"] },
+  { number: 1052, focus: "Review Structure 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["review template 2026", "review format 2026", "review video 2026", "comparison 2026"] },
+  { number: 1053, focus: "Affiliate Tech 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["tech affiliate 2026", "Amazon Associates 2026", "best affiliate 2026", "commission 2026"] },
+  { number: 1054, focus: "Early Access 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["early access 2026", "PR sample 2026", "embargo 2026", "review unit 2026"] },
+  { number: 1055, focus: "Benchmarking 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["benchmark 2026", "performance 2026", "methodology 2026", "scientific 2026"] },
+  { number: 1056, focus: "Long-term Review 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["long term 2026", "6 month 2026", "durability 2026", "update 2026"] },
+  { number: 1057, focus: "Budget vs Premium 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["budget premium 2026", "value tech 2026", "bang for buck 2026", "budget alternative 2026"] },
+  { number: 1058, focus: "Software Review 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["software review 2026", "app review 2026", "SaaS 2026", "productivity 2026"] },
+  { number: 1059, focus: "Gaming Hardware 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["gaming hardware 2026", "PC build 2026", "GPU 2026", "peripheral 2026"] },
+  { number: 1060, focus: "Tech News 3.0", cluster: "Tech Reviews 3.0", targetKeywords: ["tech news 2026", "daily tech 2026", "weekly tech 2026", "breaking tech 2026"] },
+
+  // Cluster 69: Niche Deep-Dives: Finance & Business 3.0 (1061-1070)
+  { number: 1061, focus: "Finance Channel 3.0", cluster: "Finance 3.0", targetKeywords: ["finance 2026", "personal finance 2026", "investing 2026", "money 2026"] },
+  { number: 1062, focus: "Explainer Finance 3.0", cluster: "Finance 3.0", targetKeywords: ["finance explainer 2026", "compound interest 2026", "ETF 2026", "tax 2026"] },
+  { number: 1063, focus: "Investment Analysis 3.0", cluster: "Finance 3.0", targetKeywords: ["stock analysis 2026", "portfolio 2026", "earnings 2026", "thesis 2026"] },
+  { number: 1064, focus: "Trading Content 3.0", cluster: "Finance 3.0", targetKeywords: ["trading 2026", "day trading 2026", "technical analysis 2026", "crypto 2026"] },
+  { number: 1065, focus: "Finance Compliance 3.0", cluster: "Finance 3.0", targetKeywords: ["compliance 2026", "financial advice 2026", "SEC 2026", "disclaimer 2026"] },
+  { number: 1066, focus: "Business Case Study 3.0", cluster: "Finance 3.0", targetKeywords: ["business case 2026", "startup story 2026", "company breakdown 2026", "model 2026"] },
+  { number: 1067, focus: "Entrepreneurship 3.0", cluster: "Finance 3.0", targetKeywords: ["entrepreneur 2026", "startup 2026", "build public 2026", "journey 2026"] },
+  { number: 1068, focus: "Side Hustle 3.0", cluster: "Finance 3.0", targetKeywords: ["side hustle 2026", "passive income 2026", "make money 2026", "side business 2026"] },
+  { number: 1069, focus: "Career Finance 3.0", cluster: "Finance 3.0", targetKeywords: ["career finance 2026", "salary 2026", "job search 2026", "growth 2026"] },
+  { number: 1070, focus: "Wealth Building 3.0", cluster: "Finance 3.0", targetKeywords: ["wealth 2026", "FIRE 2026", "independence 2026", "retirement 2026"] },
+
+  // Cluster 70: Niche Deep-Dives: Health, Fitness & Wellness 3.0 (1071-1080)
+  { number: 1071, focus: "Fitness Channel 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["fitness 2026", "workout 2026", "trainer 2026", "gym 2026"] },
+  { number: 1072, focus: "Workout Structure 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["workout video 2026", "follow along 2026", "tutorial 2026", "form guide 2026"] },
+  { number: 1073, focus: "Nutrition Content 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["nutrition 2026", "meal prep 2026", "diet 2026", "recipes 2026"] },
+  { number: 1074, focus: "Mental Health 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["mental health 2026", "therapy 2026", "anxiety 2026", "wellness 2026"] },
+  { number: 1075, focus: "Medical Education 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["medical 2026", "doctor 2026", "health education 2026", "patient 2026"] },
+  { number: 1076, focus: "Fitness Compliance 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["disclaimer 2026", "medical advice 2026", "supplement 2026", "health claim 2026"] },
+  { number: 1077, focus: "Transformation 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["transformation 2026", "before after 2026", "progress 2026", "journey 2026"] },
+  { number: 1078, focus: "Equipment Review 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["equipment 2026", "home gym 2026", "gear 2026", "budget 2026"] },
+  { number: 1079, focus: "Coaching Business 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["coaching 2026", "YouTube coaching 2026", "program 2026", "trainer 2026"] },
+  { number: 1080, focus: "Wellness Trends 3.0", cluster: "Health/Fitness 3.0", targetKeywords: ["wellness trends 2026", "biohacking 2026", "longevity 2026", "optimization 2026"] },
 ];
 
 // ============================================================================
 // ARTICLE TEMPLATES
 // ============================================================================
 
-const ARTICLE_TEMPLATES = [
+const NEW_TEMPLATES = [
   {
     type: "guide",
     slugSuffix: "complete-guide",
     titleTemplate: "Complete Guide to {focus}: Everything You Need to Know",
-    excerptTemplate: "Master {focus} with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
+    excerptTemplate: "Learn how to master {focus} with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
     sections: [
-      { heading: "Why {focus} Matters in 2024", type: "paragraphs" },
+      { heading: "Why {focus} Matters for Your Channel", type: "paragraphs" },
       { heading: "The Core Principles", type: "bullets" },
       { heading: "Step-by-Step Implementation", type: "paragraphs" },
-      { heading: "Common Mistakes to Avoid", type: "bullets" },
-      { heading: "Advanced Strategies", type: "paragraphs" },
       { heading: "Tools and Resources", type: "bullets" },
       { heading: "Case Study: Real Results", type: "paragraphs" },
       { heading: "Your {focus} Action Plan", type: "bullets" },
@@ -1505,13 +1987,13 @@ const ARTICLE_TEMPLATES = [
     type: "howto",
     slugSuffix: "how-to",
     titleTemplate: "How to {focus}: Step-by-Step Process That Works",
-    excerptTemplate: "Learn the exact process for {focus} with this actionable tutorial. No fluff, just the steps that produce results.",
+    excerptTemplate: "Learn the exact process for {focus} with this actionable tutorial. No fluff, just steps that produce real results.",
     sections: [
       { heading: "Before You Start: What You Need", type: "bullets" },
-      { heading: "Step 1: Foundation", type: "paragraphs" },
-      { heading: "Step 2: Execution", type: "paragraphs" },
+      { heading: "Step 1: Foundation Setup", type: "paragraphs" },
+      { heading: "Step 2: Execution Process", type: "paragraphs" },
       { heading: "Step 3: Optimization", type: "paragraphs" },
-      { heading: "Step 4: Scale", type: "paragraphs" },
+      { heading: "Step 4: Scaling Up", type: "paragraphs" },
       { heading: "Troubleshooting Common Issues", type: "bullets" },
       { heading: "Pro Tips from Top Creators", type: "bullets" },
     ],
@@ -1520,7 +2002,7 @@ const ARTICLE_TEMPLATES = [
     type: "comparison",
     slugSuffix: "vs-comparison",
     titleTemplate: "{focus}: Top Options Compared (2024 Edition)",
-    excerptTemplate: "We tested and compared the leading {focus} options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
+    excerptTemplate: "We tested and compared the leading {focus} options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
     sections: [
       { heading: "Quick Comparison Table", type: "paragraphs" },
       { heading: "Option 1: Deep Dive", type: "paragraphs" },
@@ -1535,10 +2017,10 @@ const ARTICLE_TEMPLATES = [
     type: "listicle",
     slugSuffix: "best-strategies",
     titleTemplate: "10 Best {focus} Strategies That Actually Work",
-    excerptTemplate: "Not all {focus} advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
+    excerptTemplate: "Not all {focus} advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
     sections: [
       { heading: "How We Evaluated These Strategies", type: "paragraphs" },
-      { heading: "Strategy 1: {focus} Foundation", type: "paragraphs" },
+      { heading: "Strategy 1: Foundation Strategy", type: "paragraphs" },
       { heading: "Strategy 2: Advanced Approach", type: "paragraphs" },
       { heading: "Strategy 3: Niche-Specific", type: "paragraphs" },
       { heading: "Strategy 4: Budget-Friendly", type: "paragraphs" },
@@ -1551,10 +2033,10 @@ const ARTICLE_TEMPLATES = [
     type: "case-study",
     slugSuffix: "case-study",
     titleTemplate: "{focus} Case Study: How [Creator] Achieved [Result]",
-    excerptTemplate: "Real breakdown of how a creator mastered {focus} to achieve exceptional results. Numbers, timeline, and exact steps included.",
+    excerptTemplate: "Real breakdown of how a creator mastered {focus} to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
     sections: [
       { heading: "The Creator & Channel Background", type: "paragraphs" },
-      { heading: "The Challenge", type: "paragraphs" },
+      { heading: "The Challenge They Faced", type: "paragraphs" },
       { heading: "The {focus} Strategy They Used", type: "paragraphs" },
       { heading: "Step-by-Step Breakdown", type: "bullets" },
       { heading: "The Results (With Data)", type: "paragraphs" },
@@ -1566,7 +2048,7 @@ const ARTICLE_TEMPLATES = [
     type: "mistakes",
     slugSuffix: "mistakes-to-avoid",
     titleTemplate: "7 {focus} Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerptTemplate: "Most creators make these {focus} mistakes without realizing it. Here's how to identify and fix each one.",
+    excerptTemplate: "Most creators make these {focus} mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
     sections: [
       { heading: "Why These Mistakes Are So Common", type: "paragraphs" },
       { heading: "Mistake 1: The Foundation Error", type: "paragraphs" },
@@ -1583,7 +2065,7 @@ const ARTICLE_TEMPLATES = [
     type: "framework",
     slugSuffix: "framework-template",
     titleTemplate: "The {focus} Framework: A Repeatable System for Consistent Results",
-    excerptTemplate: "Stop winging it. This {focus} framework gives you a repeatable system used by top creators. Includes templates and examples.",
+    excerptTemplate: "Stop winging it. This {focus} framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
     sections: [
       { heading: "Why Frameworks Beat Tactics", type: "paragraphs" },
       { heading: "The {focus} Framework Overview", type: "paragraphs" },
@@ -1599,7 +2081,7 @@ const ARTICLE_TEMPLATES = [
     type: "trends",
     slugSuffix: "trends-2024",
     titleTemplate: "{focus} Trends 2024-2025: What's Working Now and What's Next",
-    excerptTemplate: "Stay ahead of the curve with the latest {focus} trends. Data-backed predictions and actionable strategies for the coming year.",
+    excerptTemplate: "Stay ahead of the curve with the latest {focus} trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
     sections: [
       { heading: "Methodology: How We Identified These Trends", type: "paragraphs" },
       { heading: "Trend 1: The Major Shift", type: "paragraphs" },
@@ -1689,7 +2171,7 @@ function generateQuote(focus: string): string {
 // MAIN GENERATION LOGIC
 // ============================================================================
 
-function generateArticle(batch: BatchDefinition, template: typeof ARTICLE_TEMPLATES[0], articleIndex: number, iconName: string): string {
+function generateArticle(batch: BatchDefinition, template: typeof NEW_TEMPLATES[0], articleIndex: number, iconName: string): string {
   const focus = batch.focus;
   const keywords = batch.targetKeywords;
   const slug = `${focus.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${template.slugSuffix}`;
@@ -1747,7 +2229,7 @@ function generateBatchFile(batch: BatchDefinition): string {
   let imports = `import {\n  ${uniqueIcons.join(",\n  ")},\n} from "lucide-react";\nimport type { BlogPost } from "../types";\n\nexport const batch${batch.number}: BlogPost[] = [\n`;
   
   for (let i = 0; i < articlesPerBatch; i++) {
-    const template = ARTICLE_TEMPLATES[i % ARTICLE_TEMPLATES.length];
+    const template = NEW_TEMPLATES[i % NEW_TEMPLATES.length];
     const iconName = articleIcons[i];
     imports += generateArticle(batch, template, i, iconName);
     if (i < articlesPerBatch - 1) imports += ",\n";
@@ -1758,25 +2240,39 @@ function generateBatchFile(batch: BatchDefinition): string {
 }
 
 function updateIndexFile(newBatches: number[]): void {
-  let indexContent = readFileSync(INDEX_FILE, "utf-8");
+  const articlesDir = ARTICLES_DIR;
+  const batchFiles = readdirSync(articlesDir)
+    .filter(f => f.startsWith("batch-") && f.endsWith(".ts") && f !== "index.ts")
+    .sort((a, b) => {
+      const numA = parseInt(a.match(/batch-(\d+)-/)?.[1] || "0");
+      const numB = parseInt(b.match(/batch-(\d+)-/)?.[1] || "0");
+      return numA - numB;
+    });
   
-  // Add imports
-  const importMarker = "import { batch381 } from \"./batch-381-shorts-hooks\";";
-  const newImports = newBatches
-    .map(n => {
-      const batch = BATCHES.find(b => b.number === n);
-      if (!batch) return "";
-      const fileName = batch.focus.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-      return `import { batch${n} } from "./batch-${n}-${fileName}";`;
-    })
-    .join("\n");
+  const imports = batchFiles.map(f => {
+    const match = f.match(/batch-(\d+)-/);
+    const batchNum = match ? match[1] : "0";
+    const batchName = f.replace(".ts", "");
+    // Use padded number for import name (e.g., batch01, batch02, batch481)
+    const importName = batchNum.length <= 2 ? batchNum.padStart(2, "0") : batchNum;
+    return `import { batch${importName} } from "./${batchName}";`;
+  }).join("\n");
   
-  indexContent = indexContent.replace(importMarker, importMarker + "\n" + newImports);
+  const spreads = batchFiles.map(f => {
+    const match = f.match(/batch-(\d+)-/);
+    const batchNum = match ? match[1] : "0";
+    const importName = batchNum.length <= 2 ? batchNum.padStart(2, "0") : batchNum;
+    return `  ...batch${importName},`;
+  }).join("\n");
   
-  // Add to posts array
-  const spreadMarker = "...batch381,";
-  const newSpreads = newBatches.map(n => `  ...batch${n},`).join("\n");
-  indexContent = indexContent.replace(spreadMarker, spreadMarker + "\n" + newSpreads);
+  const indexContent = `// Auto-generated batch imports
+
+${imports}
+
+export const allPosts = [
+${spreads}
+];
+`;
   
   writeFileSync(INDEX_FILE, indexContent);
 }

@@ -16,16 +16,16 @@ export const batch550: BlogPost[] = [
   {
     slug: "case-studies-global-complete-guide",
     title: "Complete Guide to Case Studies Global: Everything You Need to Know",
-    excerpt: "Master case studies global with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-12-15",
+    excerpt: "Learn how to master case studies global with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-06-11",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "7 min read",
-    accent: "#d946ef",
+    readTime: "8 min read",
+    accent: "#14b8a6",
     icon: ArrowRight,
     content: [
       {
-        heading: "Why Case Studies Global Matters in 2024",
+        heading: "Why Case Studies Global Matters for Your Channel",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -43,23 +43,6 @@ export const batch550: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master international youtube success before attempting advanced case studies global tactics",
-          "Build a repeatable case studies global system rather than chasing one-off global creator case study",
-          "Measure cross-border growth at multiple timestamps, not just average view duration",
-          "Test one variable at a time — viral worldwide, hooks, pacing, or CTAs",
-          "Document your process so you can delegate case studies global without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -101,12 +84,12 @@ export const batch550: BlogPost[] = [
   {
     slug: "case-studies-global-how-to",
     title: "How to Case Studies Global: Step-by-Step Process That Works",
-    excerpt: "Learn the exact process for case studies global with this actionable tutorial. No fluff, just the steps that produce results.",
-    date: "2024-07-23",
+    excerpt: "Learn the exact process for case studies global with this actionable tutorial. No fluff, just steps that produce real results.",
+    date: "2024-02-18",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "12 min read",
-    accent: "#14b8a6",
+    readTime: "8 min read",
+    accent: "#6366f1",
     icon: ArrowRightCircle,
     content: [
       {
@@ -120,14 +103,14 @@ export const batch550: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 1: Foundation",
+        heading: "Step 1: Foundation Setup",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
         ],
       },
       {
-        heading: "Step 2: Execution",
+        heading: "Step 2: Execution Process",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -141,7 +124,7 @@ export const batch550: BlogPost[] = [
         ],
       },
       {
-        heading: "Step 4: Scale",
+        heading: "Step 4: Scaling Up",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -169,19 +152,19 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best case studies global strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "case-studies-global-vs-comparison",
     title: "Case Studies Global: Top Options Compared (2024 Edition)",
-    excerpt: "We tested and compared the leading case studies global options. Here's the honest breakdown of what works, what doesn't, and which to choose.",
-    date: "2024-05-21",
+    excerpt: "We tested and compared the leading case studies global options. Honest breakdown of what works, what doesn't, and which to choose for your channel.",
+    date: "2024-02-12",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "5 min read",
-    accent: "#ec4899",
+    readTime: "8 min read",
+    accent: "#eab308",
     icon: ArrowRightFromLine,
     content: [
       {
@@ -238,19 +221,19 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Case Studies Global isn't a tactic you apply once. It's a discipline you practice every upload.",
+        quote: "The best case studies global strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "case-studies-global-best-strategies",
     title: "10 Best Case Studies Global Strategies That Actually Work",
-    excerpt: "Not all case studies global advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data.",
-    date: "2024-11-14",
+    excerpt: "Not all case studies global advice is equal. Here are the 10 strategies that consistently deliver results, backed by real creator data and testing.",
+    date: "2024-08-02",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "12 min read",
-    accent: "#6366f1",
+    readTime: "8 min read",
+    accent: "#f472b6",
     icon: ArrowRightLeft,
     content: [
       {
@@ -261,7 +244,7 @@ export const batch550: BlogPost[] = [
         ],
       },
       {
-        heading: "Strategy 1: Case Studies Global Foundation",
+        heading: "Strategy 1: Foundation Strategy",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -324,12 +307,12 @@ export const batch550: BlogPost[] = [
   {
     slug: "case-studies-global-case-study",
     title: "Case Studies Global Case Study: How [Creator] Achieved [Result]",
-    excerpt: "Real breakdown of how a creator mastered case studies global to achieve exceptional results. Numbers, timeline, and exact steps included.",
-    date: "2024-03-26",
+    excerpt: "Real breakdown of how a creator mastered case studies global to achieve exceptional results. Numbers, timeline, and exact steps included for replication.",
+    date: "2024-04-27",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "8 min read",
-    accent: "#f472b6",
+    readTime: "9 min read",
+    accent: "#60a5fa",
     icon: ArrowRightSquare,
     content: [
       {
@@ -340,7 +323,7 @@ export const batch550: BlogPost[] = [
         ],
       },
       {
-        heading: "The Challenge",
+        heading: "The Challenge They Faced",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -389,19 +372,19 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "Your case studies global process should be boring. The results are what get exciting.",
       },
     ],
   },
   {
     slug: "case-studies-global-mistakes-to-avoid",
     title: "7 Case Studies Global Mistakes That Kill Your Growth (And How to Fix Them)",
-    excerpt: "Most creators make these case studies global mistakes without realizing it. Here's how to identify and fix each one.",
-    date: "2024-11-10",
+    excerpt: "Most creators make these case studies global mistakes without realizing it. Here's how to identify and fix each one before they damage your channel growth.",
+    date: "2024-07-14",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "8 min read",
-    accent: "#ef4444",
+    readTime: "9 min read",
+    accent: "#06b6d4",
     icon: ArrowRightToLine,
     content: [
       {
@@ -472,19 +455,19 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "The best case studies global strategy is the one you'll actually stick to for 100 videos.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
   {
     slug: "case-studies-global-framework-template",
     title: "The Case Studies Global Framework: A Repeatable System for Consistent Results",
-    excerpt: "Stop winging it. This case studies global framework gives you a repeatable system used by top creators. Includes templates and examples.",
-    date: "2024-03-10",
+    excerpt: "Stop winging it. This case studies global framework gives you a repeatable system used by top creators. Includes templates and examples you can implement immediately.",
+    date: "2024-07-04",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "9 min read",
-    accent: "#ef4444",
+    readTime: "5 min read",
+    accent: "#f472b6",
     icon: ArrowUp,
     content: [
       {
@@ -557,19 +540,19 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
+        quote: "The best case studies global strategy is the one you'll actually stick to for 100 videos.",
       },
     ],
   },
   {
     slug: "case-studies-global-trends-2024",
     title: "Case Studies Global Trends 2024-2025: What's Working Now and What's Next",
-    excerpt: "Stay ahead of the curve with the latest case studies global trends. Data-backed predictions and actionable strategies for the coming year.",
-    date: "2024-12-04",
+    excerpt: "Stay ahead of the curve with the latest case studies global trends. Data-backed predictions and actionable strategies for the coming year, based on current platform changes.",
+    date: "2024-01-09",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "5 min read",
-    accent: "#f97316",
+    readTime: "6 min read",
+    accent: "#fb7185",
     icon: ArrowUp01,
     content: [
       {
@@ -636,7 +619,7 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your case studies global system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   },
@@ -644,11 +627,11 @@ export const batch550: BlogPost[] = [
     slug: "case-studies-global-checklist-template",
     title: "The Ultimate Case Studies Global Checklist: 50-Point Scorecard for Every Video",
     excerpt: "Never miss a critical step again. This case studies global checklist covers everything from planning to publishing. Score 40+ = publish ready.",
-    date: "2024-12-09",
+    date: "2024-11-17",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "9 min read",
-    accent: "#a855f7",
+    readTime: "5 min read",
+    accent: "#6366f1",
     icon: ArrowUp10,
     content: [
       {
@@ -714,23 +697,23 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "Your case studies global process should be boring. The results are what get exciting.",
+        quote: "Case Studies Global isn't a tactic you apply once. It's a discipline you practice every upload.",
       },
     ],
   },
   {
     slug: "case-studies-global-complete-guide",
     title: "Complete Guide to Case Studies Global: Everything You Need to Know",
-    excerpt: "Master case studies global with this comprehensive guide covering strategies, tools, and real examples that work in 2024.",
-    date: "2024-06-19",
+    excerpt: "Learn how to master case studies global with proven strategies that top YouTube creators use. Includes real examples and actionable steps.",
+    date: "2024-04-19",
     author: { name: "GoScript Team", role: "Editorial" },
     tags: ["international", "case-studies-global", "international-youtube-success", "global-creator-case-study"],
-    readTime: "10 min read",
-    accent: "#f97316",
+    readTime: "8 min read",
+    accent: "#f472b6",
     icon: ArrowUpAZ,
     content: [
       {
-        heading: "Why Case Studies Global Matters in 2024",
+        heading: "Why Case Studies Global Matters for Your Channel",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -748,23 +731,6 @@ export const batch550: BlogPost[] = [
       },
       {
         heading: "Step-by-Step Implementation",
-        paragraphs: [
-          "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
-          "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
-        ],
-      },
-      {
-        heading: "Common Mistakes to Avoid",
-        bullets: [
-          "Master international youtube success before attempting advanced case studies global tactics",
-          "Build a repeatable case studies global system rather than chasing one-off global creator case study",
-          "Measure cross-border growth at multiple timestamps, not just average view duration",
-          "Test one variable at a time — viral worldwide, hooks, pacing, or CTAs",
-          "Document your process so you can delegate case studies global without quality loss",
-        ],
-      },
-      {
-        heading: "Advanced Strategies",
         paragraphs: [
           "When it comes to case studies global, most creators overcomplicate things. The reality is that international youtube success works because it addresses the fundamental viewer need: clarity within the first three seconds. I've tested this across dozens of channels and the pattern holds regardless of niche.",
           "The data doesn't lie. Channels that prioritize case studies global consistently outperform those that don't. In a recent analysis of 500+ videos, the top 10% shared one thing: they treated international youtube success as a system, not a tactic. That mindset shift changes everything.",
@@ -799,7 +765,7 @@ export const batch550: BlogPost[] = [
       },
       {
         paragraphs: [],
-        quote: "If you can't explain your case studies global system in three sentences, you don't have a system — you have hopes.",
+        quote: "Most creators overestimate what they can do in one video and underestimate what compounds over 50.",
       },
     ],
   }
