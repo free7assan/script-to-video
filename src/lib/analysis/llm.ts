@@ -69,7 +69,7 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 let genAI: GoogleGenerativeAI | null = null;
 function getGemini() {
   if (!genAI) {
-    const key = process.env.GEMINI_API_KEY || process.env.YOUTUBE_API_KEY;
+    const key = process.env.GEMINI_API_KEY;
     if (key) genAI = new GoogleGenerativeAI(key);
   }
   return genAI;
@@ -100,6 +100,41 @@ async function callGemini(systemPrompt: string, userPrompt: string, model?: stri
     }
   } catch (error: any) {
     console.warn(`[Gemini] ${model || "gemini-2.0-flash"} failed: ${error.message || error}`);
+    return null;
+  }
+}
+
+// ─── APInex AI ─────────────────────────────────────────────────────────────
+
+const apinex = new OpenAI({
+  baseURL: "https://api.apinex.ai/v1",
+  apiKey: process.env.APINEX_API_KEY,
+  maxRetries: 2,
+});
+
+async function callApinex(systemPrompt: string, userPrompt: string, model?: string, maxTokens?: number) {
+  try {
+    const response = await apinex.chat.completions.create({
+      model: model || "apinex-1",
+      messages: [
+        { role: "system", content: systemPrompt },
+        { role: "user", content: userPrompt },
+      ],
+      temperature: 0.3,
+      max_tokens: maxTokens || 4096,
+      response_format: { type: "json_object" },
+    });
+
+    const content = response.choices[0]?.message?.content;
+    if (!content) return null;
+
+    try {
+      return JSON.parse(content);
+    } catch {
+      return extractJSON(content);
+    }
+  } catch (error: any) {
+    console.warn(`[Apinex] ${model || "apinex-1"} failed: ${error.message || error}`);
     return null;
   }
 }
@@ -237,6 +272,27 @@ async function sleep(ms: number) {
 
 // ─── Public API ──────────────────────────────────────────────────────────
 
+// Fallback chain - shared between auto mode and explicit model fallback
+async function runFallbackChain(
+  systemPrompt: string,
+  userPrompt: string,
+  maxTokens?: number
+): Promise<unknown> {
+  const zenResult = await callZen(systemPrompt, userPrompt, undefined, maxTokens);
+  if (zenResult !== null) return zenResult;
+
+  const geminiResult = await callGemini(systemPrompt, userPrompt);
+  if (geminiResult !== null) return geminiResult;
+
+  const openRouterResult = await callOpenRouter(systemPrompt, userPrompt);
+  if (openRouterResult !== null) return openRouterResult;
+
+  const apinexResult = await callApinex(systemPrompt, userPrompt, undefined, maxTokens);
+  if (apinexResult !== null) return apinexResult;
+
+  throw new Error("All LLM providers failed");
+}
+
 export async function callLLM(
   systemPrompt: string,
   userPrompt: string,
@@ -249,37 +305,47 @@ export async function callLLM(
   if (activeModel) {
     const [provider, ...rest] = activeModel.split(":");
     const modelName = rest.join(":");
+    const isAuto = provider === "auto";
 
+    if (isAuto) {
+      // Auto mode: try all providers in sequence
+      return runFallbackChain(systemPrompt, userPrompt, maxTokens);
+    }
+
+    // Explicit provider: try the selected model first, then fall back to auto chain
     switch (provider) {
       case "zen": {
         const result = await callZen(systemPrompt, userPrompt, modelName || undefined, maxTokens);
         if (result !== null) return result;
-        throw new Error(`Zen model "${modelName}" failed`);
+        console.warn(`[LLM] Zen model "${modelName}" failed, falling back to auto chain...`);
+        break;
       }
       case "gemini": {
         const result = await callGemini(systemPrompt, userPrompt, modelName || undefined);
         if (result !== null) return result;
-        throw new Error(`Gemini model "${modelName}" failed`);
+        console.warn(`[LLM] Gemini model "${modelName}" failed, falling back to auto chain...`);
+        break;
       }
       case "openrouter": {
         const result = await callOpenRouter(systemPrompt, userPrompt, modelName || undefined);
         if (result !== null) return result;
-        throw new Error(`OpenRouter model "${modelName}" failed`);
+        console.warn(`[LLM] OpenRouter model "${modelName}" failed, falling back to auto chain...`);
+        break;
+      }
+      case "apinex": {
+        const result = await callApinex(systemPrompt, userPrompt, modelName || undefined, maxTokens);
+        if (result !== null) return result;
+        console.warn(`[LLM] Apinex model "${modelName}" failed, falling back to auto chain...`);
+        break;
       }
       default:
-        throw new Error(`Unknown provider "${provider}". Use zen:, gemini:, or openrouter:`);
+        throw new Error(`Unknown provider "${provider}". Use zen:, gemini:, openrouter:, apinex:, or auto:`);
     }
+
+    // Fallback chain (auto mode)
+    return runFallbackChain(systemPrompt, userPrompt, maxTokens);
   }
 
-  // Default fallback chain
-  const zenResult = await callZen(systemPrompt, userPrompt, undefined, maxTokens);
-  if (zenResult !== null) return zenResult;
-
-  const geminiResult = await callGemini(systemPrompt, userPrompt);
-  if (geminiResult !== null) return geminiResult;
-
-  const openRouterResult = await callOpenRouter(systemPrompt, userPrompt);
-  if (openRouterResult !== null) return openRouterResult;
-
-  throw new Error("All LLM providers failed");
+  // No model configured - use default fallback chain
+  return runFallbackChain(systemPrompt, userPrompt, maxTokens);
 }

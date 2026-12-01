@@ -8,6 +8,7 @@ import {
 } from "./prompts";
 import type { Channel, AnalysisJob, VideoAnalysis } from "@/types";
 import { delay } from "../utils";
+import { logEvent } from "../events";
 import type { Blueprint } from "@/types";
 
 export async function analyzeSingleVideo(
@@ -361,6 +362,13 @@ export async function runAnalysisPipeline(
       completed_at: new Date().toISOString(),
       model_used: "big-pickle",
     });
+
+    await logEvent(channel.user_id, "analysis_completed", {
+      channel_id: channelId,
+      job_id: jobId,
+      videos_analyzed: analyzedVideos.length,
+      videos_total: totalVideos,
+    });
   } catch (error: any) {
     const isCancelled = error.message === "Analysis cancelled";
 
@@ -372,5 +380,18 @@ export async function runAnalysisPipeline(
       status: isCancelled ? "cancelled" : "error",
       error_message: isCancelled ? "__CANCEL__" : error.message,
     });
+
+    if (!isCancelled) {
+      const { data: owner } = await getSupabaseAdmin()
+        .from("channels")
+        .select("user_id")
+        .eq("id", channelId)
+        .single();
+      await logEvent(owner?.user_id, "analysis_failed", {
+        channel_id: channelId,
+        job_id: jobId,
+        error: String(error.message ?? error).slice(0, 300),
+      });
+    }
   }
 }

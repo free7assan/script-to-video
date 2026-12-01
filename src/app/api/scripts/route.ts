@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createSupabaseServerClient, createSupabaseAdminClient } from "@/lib/supabase/server";
 import type { SaveScriptInput } from "@/types";
 import { checkScriptLimit, limitError } from "@/lib/subscription";
+import { logEvent } from "@/lib/events";
 
 export async function GET() {
   const supabase = await createSupabaseServerClient();
@@ -44,6 +45,7 @@ export async function POST(request: NextRequest) {
 
   const { allowed } = await checkScriptLimit(user.id);
   if (!allowed) {
+    await logEvent(user.id, "limit_hit", { limit: "scripts" });
     return NextResponse.json(limitError("scripts"), { status: 403 });
   }
 
@@ -67,5 +69,6 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 
+  await logEvent(user.id, "script_saved", { script_id: data.id, mode: body.mode || "full", duration_minutes: body.duration_minutes ?? 10 });
   return NextResponse.json(data, { status: 201 });
 }

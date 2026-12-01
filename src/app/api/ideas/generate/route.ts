@@ -3,6 +3,7 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { callLLM } from "@/lib/analysis/llm";
 import { google } from "googleapis";
 import { getVideoTranscript } from "@/lib/youtube/transcript";
+import { logEvent } from "@/lib/events";
 
 const MAX_IDEAS_PER_TOPIC = 6;
 
@@ -343,5 +344,6 @@ export async function POST(request: NextRequest) {
   }
 
   const capped = capByTopic(allIdeas, MAX_IDEAS_PER_TOPIC);
+  await logEvent(user.id, "ideas_generated", { count: capped.length, channels: validChannels.length, manual_topic: !!body.manual_topic });
   return NextResponse.json({ ideas: capped });
 }

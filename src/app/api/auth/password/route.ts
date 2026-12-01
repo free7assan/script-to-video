@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { logEvent } from "@/lib/events";
 
 const MIN_PASSWORD_LENGTH = 8;
 
@@ -45,5 +46,6 @@ export async function PUT(request: NextRequest) {
     return NextResponse.json({ error: "Failed to update password" }, { status: 400 });
   }
 
+  await logEvent(user.id, "password_changed");
   return NextResponse.json({ ok: true });
 }

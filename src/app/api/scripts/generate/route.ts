@@ -4,6 +4,7 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { callLLM } from "@/lib/analysis/llm";
 import { getVideoTranscript } from "@/lib/youtube/transcript";
 import { google } from "googleapis";
+import { logEvent } from "@/lib/events";
 import { checkScriptLimit, limitError } from "@/lib/subscription";
 import {
   SCRIPT_GENERATION_SYSTEM_PROMPT,
@@ -47,8 +48,18 @@ export async function POST(request: NextRequest) {
   if (headings && headings.length > 0 && user) {
     const { allowed } = await checkScriptLimit(user.id);
     if (!allowed) {
+      await logEvent(user.id, "limit_hit", { limit: "scripts" });
       return NextResponse.json(limitError("scripts"), { status: 403 });
     }
+  }
+
+  // Logged when a generation request is accepted (not on LLM success).
+  if (user) {
+    await logEvent(
+      user.id,
+      headings && headings.length > 0 ? "script_generated" : "script_headings_generated",
+      { mode: mode ?? "standard", duration_minutes: targetDuration, channel_id: channel_id ?? null }
+    );
   }
 
   const visualsBlock = include_visuals ? `\n\n${VISUAL_INSTRUCTION}` : "";

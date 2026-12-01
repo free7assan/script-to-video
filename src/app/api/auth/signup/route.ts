@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { logEvent } from "@/lib/events";
 
 const MIN_PASSWORD_LENGTH = 8;
 
@@ -23,7 +24,7 @@ export async function POST(request: NextRequest) {
   }
 
   const supabase = await createSupabaseServerClient();
-  const { error } = await supabase.auth.signUp({ email, password });
+  const { data: signUp, error } = await supabase.auth.signUp({ email, password });
 
   if (error) {
     console.error("[auth/signup] signUp failed:", error.message);
@@ -33,5 +34,6 @@ export async function POST(request: NextRequest) {
     );
   }
 
+  await logEvent(signUp?.user?.id, "signup", { email });
   return NextResponse.json({ ok: true });
 }

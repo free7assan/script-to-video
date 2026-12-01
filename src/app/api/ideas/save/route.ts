@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase/client";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { logEvent } from "@/lib/events";
 
 export async function POST(request: NextRequest) {
   const supabase = await createSupabaseServerClient();
@@ -50,5 +51,6 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: insertError.message }, { status: 500 });
   }
 
+  await logEvent(user.id, "idea_saved", { channel_id: body.channel_id || null });
   return NextResponse.json({ ok: true });
 }

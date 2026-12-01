@@ -4,6 +4,7 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { extractYouTubeChannelIdentifier } from "@/lib/utils";
 import { resolveChannelId, getChannelInfo } from "@/lib/youtube/channel";
 import { runAnalysisPipeline } from "@/lib/analysis/pipeline";
+import { logEvent } from "@/lib/events";
 
 export async function GET() {
   const supabase = await createSupabaseServerClient();
@@ -83,6 +84,8 @@ export async function POST(request: NextRequest) {
 
     if (error) throw error;
 
+    await logEvent(user.id, "channel_added", { channel_id: channel.id, name: info.name });
+    await logEvent(user.id, "analysis_started", { channel_id: channel.id, mode: "full", video_limit: videoLimit });
     runAnalysisPipeline(channel.id, videoLimit).catch(console.error);
 
     return NextResponse.json(channel, { status: 201 });

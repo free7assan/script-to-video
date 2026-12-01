@@ -3,6 +3,7 @@ import { getSupabaseAdmin } from "@/lib/supabase/client";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { runAnalysisPipeline } from "@/lib/analysis/pipeline";
 import { checkChannelLimit, limitError } from "@/lib/subscription";
+import { logEvent } from "@/lib/events";
 
 export async function POST(
   request: NextRequest,
@@ -33,6 +34,7 @@ export async function POST(
   {
     const { allowed } = await checkChannelLimit(user.id);
     if (!allowed) {
+      await logEvent(user.id, "limit_hit", { limit: "channels" });
       return NextResponse.json(limitError("analyses"), { status: 403 });
     }
   }
@@ -50,6 +52,7 @@ export async function POST(
     .update({ status: "fetching", error_message: null })
     .eq("id", id);
 
+  await logEvent(user.id, "analysis_started", { channel_id: id, mode, video_limit: videoLimit });
   runAnalysisPipeline(id, videoLimit, { mode }).catch(console.error);
 
   return NextResponse.json({ message: "Analysis started", video_limit: videoLimit, mode });

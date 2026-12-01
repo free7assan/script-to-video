@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase/client";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { logEvent } from "@/lib/events";
 
 async function safeUpdate(
   table: string,
@@ -79,6 +80,7 @@ export async function PATCH(
 
     await safeUpdate("channels", { status: channelStatus }, { id });
 
+    await logEvent(user?.id, action === "cancel" ? "analysis_cancelled" : "analysis_paused", { channel_id: id });
     return NextResponse.json({ message: `Analysis ${action}ed` });
   }
 
@@ -99,6 +101,7 @@ export async function PATCH(
     const { runAnalysisPipeline } = await import("@/lib/analysis/pipeline");
     runAnalysisPipeline(id, 1, { mode: "continue" }).catch(console.error);
 
+    await logEvent(user?.id, "analysis_started", { channel_id: id, mode: "continue", resumed: true });
     return NextResponse.json({ message: "Analysis resumed" });
   }
 

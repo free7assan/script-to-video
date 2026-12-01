@@ -4,6 +4,7 @@ import { analyzeSingleVideo } from "@/lib/analysis/pipeline";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getSupabaseAdmin } from "@/lib/supabase/client";
 import { checkVideoLimit, limitError } from "@/lib/subscription";
+import { logEvent } from "@/lib/events";
 
 async function getYouTubeTitle(url: string): Promise<string> {
   try {
@@ -44,6 +45,7 @@ export async function POST(request: NextRequest) {
     if (user) {
       const { allowed } = await checkVideoLimit(user.id);
       if (!allowed) {
+        await logEvent(user.id, "limit_hit", { limit: "video_analyses" });
         return NextResponse.json(limitError("analyses"), { status: 403 });
       }
     }
@@ -72,6 +74,7 @@ export async function POST(request: NextRequest) {
       savedId = data?.id || null;
     }
 
+    await logEvent(user?.id, "video_analyzed", { video_id: videoId, saved: !!savedId });
     return NextResponse.json({ analysis: result.analysis, transcript: result.transcript.slice(0, 500), saved_id: savedId });
   } catch (error: any) {
     return NextResponse.json(

@@ -58,6 +58,7 @@ export default function AdminPage() {
   const [saved, setSaved] = useState(false);
   const [customModel, setCustomModel] = useState("");
   const [showCustom, setShowCustom] = useState(false);
+  const [modelError, setModelError] = useState<string | null>(null);
   const [status, setStatus] = useState<SystemStatus | null>(null);
   const [statusLoading, setStatusLoading] = useState(true);
   const { user, loading: authLoading } = useAuth();
@@ -77,8 +78,9 @@ export default function AdminPage() {
         fetch("/api/admin/status").then((r) => r.json()),
       ]);
       setCurrent(modelData.current);
-      setPresets(modelData.presets);
-      const isPreset = modelData.presets.some((p: Preset) => p.value === modelData.current);
+      setPresets(modelData.presets ?? []);
+      setModelError(modelData.setupError ?? null);
+      const isPreset = (modelData.presets ?? []).some((p: Preset) => p.value === modelData.current);
       if (!isPreset && modelData.current) {
         setShowCustom(true);
         setCustomModel(modelData.current);
@@ -93,18 +95,24 @@ export default function AdminPage() {
   const selectModel = async (value: string) => {
     setSaving(true);
     setSaved(false);
+    setModelError(null);
     try {
       const res = await fetch("/api/admin/model", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ model: value }),
       });
+      const json = await res.json().catch(() => ({}));
       if (res.ok) {
         setCurrent(value);
         setSaved(true);
         setTimeout(() => setSaved(false), 2000);
+      } else {
+        setModelError(json.error || `Could not save the model (HTTP ${res.status})`);
       }
-    } catch {}
+    } catch (err: any) {
+      setModelError(err?.message || "Could not reach the server");
+    }
     setSaving(false);
   };
 
@@ -294,6 +302,11 @@ export default function AdminPage() {
             </div>
           ) : (
             <>
+              {modelError && (
+                <div className="rounded-lg border border-red-500/20 bg-red-500/10 px-3 py-2 text-xs text-red-500">
+                  {modelError}
+                </div>
+              )}
               <div className="space-y-1.5">
                 {presets.map((preset) => (
                   <button
