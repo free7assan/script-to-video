@@ -1,8 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 
-const publicRoutes = new Set(["/", "/login", "/signup"]);
-const authApiPrefix = "/api/auth";
+const publicRoutes = new Set(["/", "/login", "/signup"]);const authApiPrefix = "/api/auth";
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -18,7 +17,11 @@ export async function middleware(request: NextRequest) {
     pathname === "/blog" ||
     pathname.startsWith("/blog/") ||
     pathname.startsWith(authApiPrefix) ||
+    pathname.startsWith("/auth/callback") ||
     pathname.startsWith("/api/blog") ||
+    pathname.startsWith("/api/payments/webhook") ||
+    pathname.startsWith("/api/demo/") ||
+    pathname.startsWith("/api/cron/") ||
     pathname.startsWith("/admin")
   ) {
     return NextResponse.next();

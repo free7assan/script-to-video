@@ -2,6 +2,7 @@ import { getSupabaseAdmin } from "@/lib/supabase/client";
 
 export type EventName =
   | "signup"
+  | "plan_selected"
   | "login"
   | "login_failed"
   | "logout"
@@ -20,6 +21,11 @@ export type EventName =
   | "idea_saved"
   | "video_analyzed"
   | "limit_hit"
+  | "payment_succeeded"
+  | "subscription_expired"
+  | "subscription_cancelled"
+  | "subscription_resumed"
+  | "account_deleted"
   | "page_view";
 
 /**

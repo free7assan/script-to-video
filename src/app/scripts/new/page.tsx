@@ -358,7 +358,7 @@ function NewScriptForm() {
             {usage && usage.scripts >= usage.scriptsLimit && (
               <div className="mb-4 p-3 rounded-xl border border-orange/20 bg-orange/5 text-sm text-muted-foreground flex items-center gap-2">
                 <Shield className="w-4 h-4 text-orange shrink-0" />
-                <span>Free plan limit reached. <Link href="/pricing" className="text-orange hover:underline">Upgrade</Link> to create more scripts.</span>
+                <span>Starter plan limit reached. <Link href="/pricing" className="text-orange hover:underline">Upgrade</Link> to create more scripts.</span>
               </div>
             )}
 
@@ -454,7 +454,7 @@ function NewScriptForm() {
               <div className="space-y-1.5">
                 <label className="text-xs font-medium text-muted-foreground">Target Duration</label>
                 <div className="flex gap-1.5 p-1 rounded-xl bg-black/5 ">
-                  {[5, 10, 15, 20].map((m) => (
+                  {[5, 10, 15, 20, 30, 45, 60].map((m) => (
                     <button
                       key={m}
                       type="button"

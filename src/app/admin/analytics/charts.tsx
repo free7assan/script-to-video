@@ -15,6 +15,18 @@ export interface BarSeries {
   values: number[];
 }
 
+/**
+ * Y-axis tick values for a chart whose maximum is `max`. Small maxima would
+ * otherwise collapse to duplicates (max=1 -> 0, 1, 1), which breaks React keys.
+ */
+export function axisTicks(max: number): number[] {
+  const top = Math.max(1, Math.ceil(max));
+  const steps = top <= 2 ? top : 2;
+  const values = new Set<number>();
+  for (let i = 0; i <= steps; i++) values.add(Math.round((top * i) / steps));
+  return [...values];
+}
+
 export function Legend({ items }: { items: Array<{ label: string; color: string }> }) {
   return (
     <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
@@ -46,7 +58,7 @@ export function LineChart({
   const x = (i: number) =>
     pad.left + (labels.length > 1 ? (i / (labels.length - 1)) * plotW : plotW / 2);
   const y = (v: number) => pad.top + plotH - (v / max) * plotH;
-  const ticks = [0, 0.5, 1].map((t) => Math.round(max * t));
+  const ticks = axisTicks(max);
   const labelEvery = Math.max(1, Math.ceil(labels.length / 8));
 
   return (
@@ -140,7 +152,7 @@ export function StackedBars({
   const slot = plotW / Math.max(labels.length, 1);
   const barW = Math.max(2, Math.min(18, slot * 0.62));
   const labelEvery = Math.max(1, Math.ceil(labels.length / 8));
-  const ticks = [0, 0.5, 1].map((t) => Math.round(max * t));
+  const ticks = axisTicks(max);
 
   return (
     <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-auto" role="img">

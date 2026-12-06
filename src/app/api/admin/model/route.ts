@@ -7,11 +7,8 @@ export const PRESET_MODELS = [
   { value: "zen:big-pickle", label: "OpenCode Zen — Big Pickle" },
   { value: "gemini:gemini-2.0-flash", label: "Google Gemini 2.0 Flash" },
   { value: "openrouter:openrouter/auto", label: "OpenRouter Auto" },
-  { value: "openrouter:google/gemma-4-31b-it:free", label: "OpenRouter — Gemma 4 31B (free)" },
-  { value: "openrouter:meta-llama/llama-3.3-70b-instruct:free", label: "OpenRouter — Llama 3.3 70B (free)" },
-  { value: "openrouter:qwen/qwen3-coder:free", label: "OpenRouter — Qwen 3 Coder (free)" },
   { value: "apinex:apinex-1", label: "APInex AI — Apinex 1" },
-  { value: "local:qwen3.5:4b", label: "Local — Qwen 3.5 4B (Ollama)" },
+  { value: "deepseek:deepseek-chat", label: "DeepSeek — Pay as you go (deepseek-chat)" },
 ] as const;
 
 export async function GET() {

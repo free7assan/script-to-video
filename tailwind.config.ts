@@ -9,8 +9,8 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        display: ["var(--font-display)", "system-ui", "sans-serif"],
-        body: ["var(--font-body)", "system-ui", "sans-serif"],
+        display: ["var(--font-slab)", "Oswald", "system-ui", "sans-serif"],
+        body: ["var(--font-ui)", "Inter", "system-ui", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -47,7 +47,7 @@ const config: Config = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        "orange": "hsl(var(--accent))",
+        "orange": "hsl(var(--foreground))",
         "teal": "hsl(var(--accent))",
         "alabaster-grey": "#fff0e0",
         "ash-grey": "#fff0e0",

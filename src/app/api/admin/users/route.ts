@@ -2,6 +2,14 @@ import { NextRequest, NextResponse } from "next/server";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { requireAdmin } from "@/lib/auth";
 import { createSupabaseAdminClient } from "@/lib/supabase/server";
+import { isPlanId } from "@/lib/plans";
+import {
+  DAY_MS,
+  buildSessions,
+  columnExists,
+  tallyByUser,
+  type EventRow,
+} from "@/lib/admin-users";
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -25,13 +33,17 @@ async function parseBody(request: NextRequest): Promise<Record<string, unknown> 
   }
 }
 
-export async function GET() {
+export async function GET(request: NextRequest) {
   const { error } = await requireAdmin();
   if (error) return error;
 
   const supabase = await createSupabaseAdminClient();
+  const params = request.nextUrl.searchParams;
+  const days = Math.min(Math.max(parseInt(params.get("days") || "30", 10) || 30, 1), 90);
+  const now = Date.now();
+  const since = new Date(now - days * DAY_MS).toISOString();
 
-  const allUsers: { id: string; email?: string; created_at: string; last_sign_in_at?: string | null; email_confirmed_at?: string | null; banned_until?: string | null }[] = [];
+  const allUsers: { id: string; email?: string; created_at: string; last_sign_in_at?: string | null; email_confirmed_at?: string | null; banned_until?: string | null; app_metadata?: Record<string, unknown> }[] = [];
   const perPage = 1000;
   for (let page = 1; page <= 50; page++) {
     const { data, error: listErr } = await supabase.auth.admin.listUsers({ page, perPage });
@@ -43,44 +55,129 @@ export async function GET() {
     if (data.users.length < perPage) break;
   }
 
-  const { data: admins } = await supabase
-    .from("admins")
-    .select("id");
+  const [hasPlan, hasArchived] = await Promise.all([
+    columnExists(supabase, "users", "plan"),
+    columnExists(supabase, "users", "archived_at"),
+  ]);
+  const profileColumns = ["id", "name", hasPlan && "plan", hasArchived && "archived_at"]
+    .filter(Boolean)
+    .join(", ");
 
-  const { data: userProfiles } = await supabase
-    .from("users")
-    .select("id, name, archived_at");
+  const [
+    adminsRes,
+    profilesRes,
+    scriptsRes,
+    channelsRes,
+    analysesRes,
+    ideasRes,
+    eventsRes,
+  ] = await Promise.all([
+    supabase.from("admins").select("id"),
+    supabase.from("users").select(profileColumns),
+    supabase.from("scripts").select("id, user_id, title, created_at").gte("created_at", since),
+    supabase.from("channels").select("id, user_id, name, status, created_at"),
+    supabase.from("saved_analyses").select("id, user_id, created_at"),
+    supabase.from("saved_ideas").select("id, user_id, title, created_at"),
+    supabase
+      .from("user_events")
+      .select("id, user_id, event_name, properties, path, created_at")
+      .gte("created_at", since)
+      .order("created_at", { ascending: true })
+      .limit(20000),
+  ]);
 
-  const { data: scriptCounts } = await supabase
-    .rpc("admin_user_script_counts");
+  const eventsMissing = !!eventsRes.error;
+  const events = (eventsRes.data ?? []) as EventRow[];
 
-  const scriptCountMap: Record<string, number> = {};
-  if (scriptCounts) {
-    for (const s of scriptCounts as { user_id: string; script_count: number }[]) {
-      if (s.user_id) scriptCountMap[s.user_id] = Number(s.script_count) || 0;
-    }
+  const scriptCounts = tallyByUser(scriptsRes.data as { user_id: string }[] | null);
+  const channelCounts = tallyByUser(channelsRes.data as { user_id: string }[] | null);
+  const analysisCounts = tallyByUser(analysesRes.data as { user_id: string }[] | null);
+  const ideaCounts = tallyByUser(ideasRes.data as { user_id: string }[] | null);
+
+  // Per-user activity, grouped from the ascending event stream.
+  const eventsByUser = new Map<string, EventRow[]>();
+  const eventTotals = new Map<string, number>();
+  const lastEvents = new Map<string, EventRow>();
+  for (const event of events) {
+    if (!event.user_id) continue;
+    const list = eventsByUser.get(event.user_id);
+    if (list) list.push(event);
+    else eventsByUser.set(event.user_id, [event]);
+    eventTotals.set(event.user_id, (eventTotals.get(event.user_id) || 0) + 1);
+    lastEvents.set(event.user_id, event);
   }
 
-  const adminIds = new Set(admins?.map((a) => a.id) || []);
-  const profileMap = new Map(userProfiles?.map((p) => [p.id, p]) || []);
+  const adminIds = new Set(adminsRes.data?.map((a) => a.id) || []);
+  const profileMap = new Map(
+    ((profilesRes.data ?? []) as unknown as Record<string, unknown>[]).map((p) => [p.id as string, p])
+  );
+
+  const dayKey = (iso: string) => iso.slice(0, 10);
+  const todayKey = dayKey(new Date(now).toISOString());
 
   const mapped = allUsers.map((u) => {
     const profile = profileMap.get(u.id);
+    const userEvents = eventsByUser.get(u.id) ?? [];
+    const sessions = buildSessions(userEvents);
+    const activeDays = new Set(userEvents.map((e) => dayKey(e.created_at)));
+    const lastEvent = lastEvents.get(u.id);
+    const eventNames: Record<string, number> = {};
+    for (const e of userEvents) eventNames[e.event_name] = (eventNames[e.event_name] || 0) + 1;
+
     return {
       id: u.id,
       email: u.email,
-      name: profile?.name || null,
+      name: (profile?.name as string) || null,
+      plan: hasPlan ? ((profile?.plan as string) || "free") : "free",
       isAdmin: adminIds.has(u.id),
+      provider: ((u.app_metadata?.provider as string) || "email"),
       created_at: u.created_at,
       last_sign_in_at: u.last_sign_in_at || null,
       email_confirmed_at: u.email_confirmed_at || null,
       banned_until: u.banned_until || null,
-      archived_at: profile?.archived_at || null,
-      scripts_count: scriptCountMap[u.id] || 0,
+      archived_at: hasArchived ? ((profile?.archived_at as string) || null) : null,
+      counts: {
+        scripts: scriptCounts.get(u.id) || 0,
+        channels: channelCounts.get(u.id) || 0,
+        analyses: analysisCounts.get(u.id) || 0,
+        ideas: ideaCounts.get(u.id) || 0,
+      },
+      activity: {
+        events: eventTotals.get(u.id) || 0,
+        sessions: sessions.length,
+        active_days: activeDays.size,
+        active_today: activeDays.has(todayKey),
+        last_event_at: lastEvent?.created_at ?? null,
+        last_event_name: lastEvent?.event_name ?? null,
+        event_names: eventNames,
+        sessions_ms: sessions.reduce((sum, s) => sum + s.duration_ms, 0),
+      },
     };
   });
 
-  return NextResponse.json({ users: mapped });
+  const sorted = mapped.sort(
+    (a, b) =>
+      Date.parse(b.activity.last_event_at ?? b.last_sign_in_at ?? b.created_at) -
+      Date.parse(a.activity.last_event_at ?? a.last_sign_in_at ?? a.created_at)
+  );
+
+  return NextResponse.json({
+    users: sorted,
+    range_days: days,
+    events_missing: eventsMissing,
+    events_error: eventsRes.error?.message ?? null,
+    schema: { plan_column: hasPlan, archived_column: hasArchived },
+    summary: {
+      total: mapped.length,
+      admins: mapped.filter((u) => u.isAdmin).length,
+      active_today: mapped.filter((u) => u.activity.active_today).length,
+      active_in_range: mapped.filter((u) => u.activity.events > 0).length,
+      suspended: mapped.filter((u) => u.banned_until && new Date(u.banned_until) > new Date()).length,
+      unconfirmed: mapped.filter((u) => !u.email_confirmed_at).length,
+      events: events.length,
+      sessions: mapped.reduce((sum, u) => sum + u.activity.sessions, 0),
+    },
+  });
 }
 
 export async function PATCH(request: NextRequest) {
@@ -106,7 +203,6 @@ export async function PATCH(request: NextRequest) {
       { status: 400 }
     );
   }
-
   const supabase = await createSupabaseAdminClient();
 
   if (ADMIN_REMOVING_ACTIONS.has(action)) {
@@ -172,6 +268,12 @@ export async function PATCH(request: NextRequest) {
       break;
     }
     case "archive": {
+      if (!(await columnExists(supabase, "users", "archived_at"))) {
+        return NextResponse.json(
+          { error: "Column users.archived_at is missing. Run supabase/migrations/00006_admin_accounts.sql." },
+          { status: 500 }
+        );
+      }
       const { error: archiveErr } = await supabase
         .from("users")
         .update({ archived_at: new Date().toISOString() })
@@ -183,6 +285,12 @@ export async function PATCH(request: NextRequest) {
       break;
     }
     case "restore": {
+      if (!(await columnExists(supabase, "users", "archived_at"))) {
+        return NextResponse.json(
+          { error: "Column users.archived_at is missing. Run supabase/migrations/00006_admin_accounts.sql." },
+          { status: 500 }
+        );
+      }
       const { error: restoreErr } = await supabase
         .from("users")
         .update({ archived_at: null })
@@ -190,6 +298,41 @@ export async function PATCH(request: NextRequest) {
       if (restoreErr) {
         console.error("[admin/users] restore failed:", restoreErr.message);
         return NextResponse.json({ error: "Failed to restore user" }, { status: 500 });
+      }
+      break;
+    }
+    case "set_plan": {
+      const plan = typeof body.plan === "string" ? body.plan : "";
+      if (!isPlanId(plan)) {
+        return NextResponse.json({ error: "plan must be 'free', 'starter' or 'pro'" }, { status: 400 });
+      }
+      if (!(await columnExists(supabase, "users", "plan"))) {
+        return NextResponse.json(
+          { error: "Column users.plan is missing. Run supabase/migrations/00010_subscription_plan.sql." },
+          { status: 500 }
+        );
+      }
+      const patch: Record<string, unknown> = { plan };
+      if (plan !== "free") {
+        const start = new Date();
+        patch.plan_started_at = start.toISOString();
+        patch.plan_expires_at = new Date(start.getTime() + 30 * DAY_MS).toISOString();
+        if (await columnExists(supabase, "users", "cancel_at_period_end")) {
+          patch.cancel_at_period_end = false;
+        }
+      } else {
+        patch.plan_expires_at = null;
+        if (await columnExists(supabase, "users", "cancel_at_period_end")) {
+          patch.cancel_at_period_end = false;
+        }
+      }
+      const { error: planErr } = await supabase
+        .from("users")
+        .update(patch)
+        .eq("id", userId);
+      if (planErr) {
+        console.error("[admin/users] set_plan failed:", planErr.message);
+        return NextResponse.json({ error: "Failed to update plan" }, { status: 500 });
       }
       break;
     }

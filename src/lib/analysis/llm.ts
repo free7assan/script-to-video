@@ -104,6 +104,50 @@ async function callGemini(systemPrompt: string, userPrompt: string, model?: stri
   }
 }
 
+// ─── DeepSeek (pay as you go) ──────────────────────────────────────────────
+
+const DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1";
+
+function getDeepSeekClient(): OpenAI | null {
+  const apiKey = process.env.DEEPSEEK_API_KEY;
+  if (!apiKey) return null;
+  return new OpenAI({
+    baseURL: DEEPSEEK_BASE_URL,
+    apiKey,
+    maxRetries: 2,
+  });
+}
+
+async function callDeepSeek(systemPrompt: string, userPrompt: string, model?: string, maxTokens?: number) {
+  const client = getDeepSeekClient();
+  if (!client) return null;
+
+  try {
+    const response = await client.chat.completions.create({
+      model: model || "deepseek-chat",
+      messages: [
+        { role: "system", content: systemPrompt },
+        { role: "user", content: userPrompt },
+      ],
+      temperature: 0.3,
+      max_tokens: maxTokens || 4096,
+      response_format: { type: "json_object" },
+    });
+
+    const content = response.choices[0]?.message?.content;
+    if (!content) return null;
+
+    try {
+      return JSON.parse(content);
+    } catch {
+      return extractJSON(content);
+    }
+  } catch (error: any) {
+    console.warn(`[DeepSeek] ${model || "deepseek-chat"} failed: ${error.message || error}`);
+    return null;
+  }
+}
+
 // ─── APInex AI ─────────────────────────────────────────────────────────────
 
 const apinex = new OpenAI({
@@ -290,6 +334,9 @@ async function runFallbackChain(
   const apinexResult = await callApinex(systemPrompt, userPrompt, undefined, maxTokens);
   if (apinexResult !== null) return apinexResult;
 
+  const deepSeekResult = await callDeepSeek(systemPrompt, userPrompt, undefined, maxTokens);
+  if (deepSeekResult !== null) return deepSeekResult;
+
   throw new Error("All LLM providers failed");
 }
 
@@ -338,8 +385,14 @@ export async function callLLM(
         console.warn(`[LLM] Apinex model "${modelName}" failed, falling back to auto chain...`);
         break;
       }
+      case "deepseek": {
+        const result = await callDeepSeek(systemPrompt, userPrompt, modelName || undefined, maxTokens);
+        if (result !== null) return result;
+        console.warn(`[LLM] DeepSeek model "${modelName}" failed, falling back to auto chain...`);
+        break;
+      }
       default:
-        throw new Error(`Unknown provider "${provider}". Use zen:, gemini:, openrouter:, apinex:, or auto:`);
+        throw new Error(`Unknown provider "${provider}". Use zen:, gemini:, openrouter:, apinex:, deepseek:, or auto:`);
     }
 
     // Fallback chain (auto mode)

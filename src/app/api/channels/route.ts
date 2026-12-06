@@ -5,6 +5,8 @@ import { extractYouTubeChannelIdentifier } from "@/lib/utils";
 import { resolveChannelId, getChannelInfo } from "@/lib/youtube/channel";
 import { runAnalysisPipeline } from "@/lib/analysis/pipeline";
 import { logEvent } from "@/lib/events";
+import { getUserPlan } from "@/lib/subscription";
+import { PLANS, nextPlan } from "@/lib/plans";
 
 export async function GET() {
   const supabase = await createSupabaseServerClient();
@@ -50,6 +52,31 @@ export async function POST(request: NextRequest) {
       { error: "Could not parse YouTube channel URL. Try a format like:\n• https://youtube.com/@channelname\n• https://youtube.com/channel/UC...\n• https://youtube.com/c/channelname" },
       { status: 400 }
     );
+  }
+
+  // Plan gate: each analysed channel produces one saved blueprint, so the
+  // blueprint allowance is enforced when the channel is added.
+  {
+    const plan = await getUserPlan(user.id);
+    const cap = PLANS[plan].limits.blueprints;
+    if (Number.isFinite(cap)) {
+      const { count } = await getSupabaseAdmin()
+        .from("channels")
+        .select("id", { count: "exact", head: true })
+        .eq("user_id", user.id);
+      if ((count ?? 0) >= cap) {
+        await logEvent(user.id, "limit_hit", { limit: "blueprints" });
+        const up = nextPlan(plan);
+        return NextResponse.json(
+          {
+            error: `The ${PLANS[plan].name} plan keeps ${cap} saved blueprint${cap === 1 ? "" : "s"}. Delete one or upgrade to add more channels.`,
+            code: "LIMIT_REACHED",
+            upgrade_url: up ? `/pricing/pro?plan=${up}` : "/pricing",
+          },
+          { status: 403 }
+        );
+      }
+    }
   }
 
   try {

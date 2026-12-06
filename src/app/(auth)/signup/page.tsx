@@ -1,12 +1,17 @@
 "use client";
 
-import { useState, FormEvent } from "react";
+import { Suspense, useState, FormEvent } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { Loader2, UserPlus, Eye, EyeOff, Mail } from "lucide-react";
+import { GoogleAuthButton } from "@/components/GoogleAuthButton";
+import { PLANS, isPaidPlan, isPlanId, planPrice, type PlanId } from "@/lib/plans";
 
-export default function SignupPage() {
+function SignupForm() {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const requestedPlan = searchParams.get("plan");
+  const plan: PlanId = isPlanId(requestedPlan) ? requestedPlan : "free";
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -26,7 +31,7 @@ export default function SignupPage() {
       const res = await fetch("/api/auth/signup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, password }),
+        body: JSON.stringify({ email, password, plan }),
       });
 
       if (!res.ok) {
@@ -75,6 +80,15 @@ export default function SignupPage() {
           We&apos;ve sent a confirmation link to <strong className="text-foreground">{email}</strong>.
           Click the link to activate your account.
         </p>
+        {isPaidPlan(plan) && (
+          <div className="rounded-lg border border-orange/25 bg-orange/10 px-3 py-2.5 text-left text-xs text-foreground">
+            <p className="font-medium">{PLANS[plan].name} plan · payment required</p>
+            <p className="text-muted-foreground mt-1">
+              Your {PLANS[plan].name} plan is not active yet. Right after you confirm your email you&apos;ll be taken
+              to the secure checkout to pay ${planPrice(plan).toFixed(2)} USD/month and activate it.
+            </p>
+          </div>
+        )}
         {resent && (
           <p className="text-sm text-green-500 bg-green-500/10 border border-green-500/20 rounded-lg px-3 py-2">
             Confirmation email resent!
@@ -94,10 +108,10 @@ export default function SignupPage() {
           {resending ? "Sending..." : "Resend confirmation email"}
         </button>
         <Link
-          href="/login"
+          href={isPaidPlan(plan) ? "/login?redirect=/pricing/pro" : "/login"}
           className="text-sm text-muted-foreground hover:text-foreground transition-colors"
         >
-          Back to sign in
+          {isPaidPlan(plan) ? "Already confirmed? Sign in to pay" : "Back to sign in"}
         </Link>
       </div>
     );
@@ -110,10 +124,25 @@ export default function SignupPage() {
           <UserPlus className="w-5 h-5 text-orange" />
         </div>
         <h1 className="text-xl font-display font-semibold">Create an account</h1>
-        <p className="text-sm text-muted-foreground mt-1">Start analyzing channels</p>
+        <p className="text-sm text-muted-foreground mt-1">
+          {isPaidPlan(plan)
+            ? `${PLANS[plan].name} plan · $${planPrice(plan).toFixed(2)} USD/month, paid right after signup`
+            : `${PLANS[plan].name} plan · start analyzing channels`}
+        </p>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-4">
+        <GoogleAuthButton
+          plan={plan}
+          label={isPaidPlan(plan) ? "Continue with Google · then pay" : "Continue with Google"}
+        />
+        <div className="flex items-center gap-3">
+          <span className="h-px flex-1 bg-border/60" />
+          <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground/60">
+            or
+          </span>
+          <span className="h-px flex-1 bg-border/60" />
+        </div>
         {error && (
           <div className="text-sm text-red-500 bg-red-500/10 border border-red-500/20 rounded-lg px-3 py-2">
             {error}
@@ -161,7 +190,11 @@ export default function SignupPage() {
           className="btn-secondary w-full h-11 glow-primary"
         >
           {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : null}
-          {loading ? "Creating account..." : "Create account"}
+          {loading
+            ? "Creating account..."
+            : isPaidPlan(plan)
+              ? "Create account & continue to payment"
+              : "Create account"}
         </button>
       </form>
 
@@ -172,5 +205,13 @@ export default function SignupPage() {
         </Link>
       </p>
     </div>
+  );
+}
+
+export default function SignupPage() {
+  return (
+    <Suspense fallback={<div className="h-40" />}>
+      <SignupForm />
+    </Suspense>
   );
 }

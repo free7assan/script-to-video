@@ -21,7 +21,6 @@ import {
   TrendingUp,
   Lightbulb,
   Bookmark,
-  ChevronDown,
   Menu,
   X,
 } from "lucide-react";
@@ -44,14 +43,14 @@ const navSections = [
   },
   {
     label: "Create",
-    items: [
-      { href: "/scripts/new", label: "Generator", icon: Wand2 },
-      { href: "/scripts", label: "Scripts", icon: FileText },
-    ],
+    items: [{ href: "/scripts/new", label: "Generator", icon: Wand2 }],
   },
   {
     label: "Library",
-    items: [{ href: "/blueprints", label: "Blueprints", icon: Library }],
+    items: [
+      { href: "/scripts", label: "Scripts", icon: FileText },
+      { href: "/blueprints", label: "Blueprints", icon: Library },
+    ],
   },
 ];
 
@@ -71,12 +70,7 @@ const adminLinks = [
 export function Sidebar() {
   const pathname = usePathname();
   const { user, loading } = useAuth();
-  const [ideasOpen, setIdeasOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-
-  useEffect(() => {
-    if (pathname.startsWith("/ideas")) setIdeasOpen(true);
-  }, [pathname]);
 
   // Close the mobile drawer on navigation
   useEffect(() => {
@@ -99,10 +93,10 @@ export function Sidebar() {
   return (
     <>
       {/* ──── Mobile top bar ──── */}
-      <div className="lg:hidden fixed top-0 inset-x-0 z-30 h-14 flex items-center gap-2 px-3 border-b border-border/40 bg-background/80 backdrop-blur-xl supports-[backdrop-filter]:bg-background/70">
+      <div className="md:hidden fixed top-0 inset-x-0 z-30 h-14 flex items-center gap-2 px-3 border-b border-border bg-card/90 backdrop-blur-xl supports-[backdrop-filter]:bg-card/80">
         <button
           onClick={() => setMobileOpen(true)}
-          className="w-9 h-9 -ml-1 flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-black/[0.04] transition-colors"
+          className="w-9 h-9 -ml-1 flex items-center justify-center rounded-full text-muted-foreground hover:text-foreground hover:bg-black/[0.05] transition-colors"
           aria-label="Open menu"
         >
           <Menu className="w-5 h-5" />
@@ -113,22 +107,22 @@ export function Sidebar() {
       {/* ──── Backdrop ──── */}
       {mobileOpen && (
         <div
-          className="lg:hidden fixed inset-0 z-40 bg-black/50 backdrop-blur-sm"
+          className="md:hidden fixed inset-0 z-40 bg-black/50 backdrop-blur-sm"
           onClick={() => setMobileOpen(false)}
           aria-hidden="true"
         />
       )}
 
       <aside
-        className={`fixed left-0 top-0 bottom-0 z-50 w-56 border-r border-border/40 bg-background lg:bg-transparent flex flex-col transition-transform duration-200 ease-out lg:translate-x-0 ${
+        className={`fixed left-0 top-0 bottom-0 z-50 w-56 border-r border-border bg-card md:bg-transparent flex flex-col transition-transform duration-200 ease-out md:translate-x-0 ${
           mobileOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
-        <div className="flex items-center h-14 px-4 border-b border-border/30">
+        <div className="flex items-center h-14 px-4 border-b border-border">
           <Logo />
           <button
             onClick={() => setMobileOpen(false)}
-            className="lg:hidden ml-auto -mr-1 w-9 h-9 flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-black/[0.04] transition-colors"
+            className="md:hidden ml-auto -mr-1 w-9 h-9 flex items-center justify-center rounded-full text-muted-foreground hover:text-foreground hover:bg-black/[0.05] transition-colors"
             aria-label="Close menu"
           >
             <X className="w-5 h-5" />
@@ -151,25 +145,12 @@ export function Sidebar() {
 
             {/* Ideas group */}
             <div className="mt-1.5">
-              <button
-                onClick={() => setIdeasOpen(!ideasOpen)}
-                className="w-full flex items-center gap-1 px-3 pt-3.5 pb-1.5 group/ideas"
-                aria-expanded={ideasOpen}
-              >
-                <span className="text-[10px] font-mono tracking-[0.18em] uppercase text-muted-foreground/40 group-hover/ideas:text-muted-foreground/70 transition-colors">
-                  Ideas
-                </span>
-                <ChevronDown
-                  className={`ml-auto w-3 h-3 text-muted-foreground/40 transition-transform duration-200 ${ideasOpen ? "" : "-rotate-90"}`}
-                />
-              </button>
-              {ideasOpen && (
-                <div className="space-y-0.5">
-                  {ideasLinks.map(({ href, label, icon }) => (
-                    <NavLink key={href} href={href} label={label} icon={icon} isActive={pathname === href} />
-                  ))}
-                </div>
-              )}
+              <SectionLabel>Ideas</SectionLabel>
+              <div className="space-y-0.5">
+                {ideasLinks.map(({ href, label, icon }) => (
+                  <NavLink key={href} href={href} label={label} icon={icon} isActive={pathname === href} />
+                ))}
+              </div>
             </div>
           </>
         )}
@@ -194,7 +175,7 @@ export function Sidebar() {
         )}
       </nav>
 
-      <div className="border-t border-border/30">
+      <div className="border-t border-border">
         {!user?.isAdmin && (
           <div className="p-3 pt-2 space-y-0.5">
             <NavLink
@@ -306,10 +287,10 @@ function SignOutButton() {
 }
 
 function navItemClass(isActive: boolean) {
-  return `flex items-center gap-3 h-9 px-3 rounded-lg text-sm font-medium transition-all duration-200 ${
+  return `flex items-center gap-3 h-9 px-3 rounded-xl text-sm font-medium transition-all duration-150 ${
     isActive
-      ? "bg-gradient-to-r from-orange/[0.12] to-orange/[0.02] text-orange"
-      : "text-muted-foreground hover:text-foreground hover:bg-black/[0.03] "
+      ? "bg-foreground text-primary-foreground"
+      : "text-muted-foreground hover:text-foreground hover:bg-black/[0.05]"
   }`;
 }
 

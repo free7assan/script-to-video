@@ -5,27 +5,28 @@
 @layer base {
   :root {
     color-scheme: light;
-    --background: 0 0% 100%;
-    --foreground: 224 24% 8%;
+    /* Liinks design system — cream ground, ink text, black actions */
+    --background: 24 78% 98%;
+    --foreground: 240 15% 14%;
     --card: 0 0% 100%;
-    --card-foreground: 224 24% 8%;
+    --card-foreground: 240 15% 14%;
     --popover: 0 0% 100%;
-    --popover-foreground: 224 24% 8%;
-    --primary: 260 72% 55%;
-    --primary-600: 260 76% 46%;
+    --popover-foreground: 240 15% 14%;
+    --primary: 240 15% 14%;
+    --primary-600: 240 15% 10%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 220 14% 96%;
-    --secondary-foreground: 240 5% 12%;
-    --muted: 220 14% 96%;
-    --muted-foreground: 215 16% 42%;
-    --accent: 260 72% 55%;
+    --secondary: 240 10% 96%;
+    --secondary-foreground: 240 15% 14%;
+    --muted: 240 10% 96%;
+    --muted-foreground: 240 8% 42%;
+    --accent: 240 15% 14%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 70% 50%;
     --destructive-foreground: 0 0% 100%;
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 260 72% 55%;
-    --radius: 0.75rem;
+    --border: 240 10% 88%;
+    --input: 240 10% 88%;
+    --ring: 240 15% 14%;
+    --radius: 1rem;
     --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
     --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
     --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
@@ -43,10 +44,14 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    background-image:
-      radial-gradient(ellipse 80% 60% at 50% -15%, hsl(var(--primary) / 0.06), transparent),
-      radial-gradient(ellipse 50% 40% at 80% 80%, hsl(224 24% 8% / 0.03), transparent);
-    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-slab), Oswald, "Arial Narrow", sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.016em;
   }
 
   ::selection {
@@ -75,11 +80,11 @@
 
 @layer components {
   .card-base {
-    @apply rounded-xl border bg-card/60 backdrop-blur-sm transition-all duration-200;
+    @apply rounded-2xl border border-border bg-card transition-all duration-200;
   }
 
   .card-hover {
-    @apply card-base hover:bg-card/80 hover:shadow-sm hover:shadow-black/[0.02] hover:border-border/80;
+    @apply card-base hover:shadow-[0_18px_40px_-24px_rgba(29,29,40,0.35)] hover:border-foreground/20;
   }
 
   .card-accent {
@@ -93,44 +98,44 @@
     left: 0;
     right: 0;
     height: 2.5px;
-    background: linear-gradient(90deg, hsl(var(--primary)), hsl(var(--primary-600)));
+    background: hsl(var(--foreground));
     border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
   }
 
     .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-medium
-            bg-primary text-accent-foreground
-            hover:bg-primary/90 active:bg-primary/80 active:scale-[0.97]
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium
+            bg-primary text-primary-foreground
+            hover:bg-primary-600 active:scale-[0.985]
             transition-all duration-150
             disabled:opacity-40 disabled:cursor-not-allowed
-            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40;
+            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30 focus-visible:ring-offset-2;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-medium
-           bg-primary text-accent-foreground
-           hover:bg-primary/80 active:bg-primary/70 active:scale-[0.97]
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium
+           bg-card text-foreground border border-border
+           hover:bg-secondary active:scale-[0.985]
            transition-all duration-150
            disabled:opacity-40 disabled:cursor-not-allowed
-           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40;
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30 focus-visible:ring-offset-2;
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium
+    @apply inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-full text-sm font-medium
            text-muted-foreground
-           hover:text-foreground hover:bg-black/[0.03] 
-           active:bg-black/[0.05] 
+           hover:text-foreground hover:bg-black/[0.05]
+           active:bg-black/[0.08]
            transition-all duration-150
            disabled:opacity-40 disabled:cursor-not-allowed
            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30;
   }
 
   .btn-icon {
-    @apply h-8 w-8 rounded-lg flex items-center justify-center
+    @apply h-8 w-8 rounded-full flex items-center justify-center
            text-muted-foreground
-           hover:text-foreground hover:bg-black/[0.03] 
-           active:bg-black/[0.05] 
-           border border-transparent hover:border-border/50
+           hover:text-foreground hover:bg-black/[0.05]
+           active:bg-black/[0.08]
+           border border-transparent hover:border-border
            transition-all duration-150
            disabled:opacity-40 disabled:cursor-not-allowed
            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30;
@@ -141,61 +146,55 @@
   }
 
   .badge {
-    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium border;
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium border;
   }
 
   .badge-primary {
-    @apply badge text-orange border-orange/25 bg-orange/10;
+    @apply badge text-foreground border-foreground/20 bg-foreground/[0.06];
   }
 
   .badge-secondary {
-    @apply badge text-muted-foreground border-border/50 bg-foreground/[0.04];
+    @apply badge text-muted-foreground border-border bg-foreground/[0.03];
   }
 
   .badge-muted {
-    @apply badge text-muted-foreground border-border/50 bg-black/[0.02] 
+    @apply badge text-muted-foreground border-border bg-black/[0.02]
   }
 
   .tag {
     @apply inline-flex text-[11px] px-2.5 py-1 rounded-full
-           bg-black/[0.03] 
-           border border-black/[0.06] 
+           bg-black/[0.04]
+           border border-black/[0.08]
            text-muted-foreground
            transition-colors duration-150;
   }
 
   .tag-interactive {
-    @apply tag hover:text-foreground hover:bg-black/[0.05] 
-           hover:border-black/[0.1] 
+    @apply tag hover:text-foreground hover:bg-black/[0.07]
+           hover:border-black/[0.14]
   }
 
   .input-base {
-    @apply w-full rounded-lg border bg-background/50 px-3 py-2 text-sm
-           placeholder:text-muted-foreground/30
-           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange/30
+    @apply w-full rounded-xl border border-border bg-card px-3.5 py-2.5 text-sm
+           placeholder:text-muted-foreground/60
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/20 focus-visible:border-foreground/30
            transition-all duration-150;
   }
 
   .glow-primary {
-    box-shadow: 0 0 24px hsl(var(--primary) / 0.15), 0 0 64px hsl(var(--primary) / 0.04);
+    box-shadow: 0 18px 40px -24px rgba(29, 29, 40, 0.45);
   }
 
   .glow-secondary {
-    box-shadow: 0 0 24px hsl(0 0% 5% / 0.12), 0 0 64px hsl(0 0% 5% / 0.03);
+    box-shadow: 0 18px 40px -24px rgba(29, 29, 40, 0.3);
   }
 
   .text-gradient-primary {
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-600)));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: hsl(var(--foreground));
   }
 
   .text-gradient-mono {
-    background: linear-gradient(135deg, hsl(0 0% 5%), hsl(0 0% 5%));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: hsl(var(--foreground));
   }
 
   .card-glow {

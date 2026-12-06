@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Finance explainers blueprint illustration">
+  <rect width="1024" height="1024" fill="#b4e6fb"/>
+  <g fill="none" stroke="#1d1d28" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="196" y="560" width="112" height="200" rx="14"/>
+    <rect x="356" y="452" width="112" height="308" rx="14"/>
+    <rect x="516" y="336" width="112" height="424" rx="14"/>
+    <rect x="676" y="248" width="112" height="512" rx="14"/>
+    <path d="M196 792h592"/>
+    <path d="M232 452 L392 356 L552 268 L716 176"/>
+    <path d="M716 176l-84 6M716 176l-10 82"/>
+    <ellipse cx="300" cy="392" rx="86" ry="30"/>
+    <path d="M214 392v96c0 17 38 30 86 30s86-13 86-30v-96"/>
+    <path d="M214 488v96c0 17 38 30 86 30s86-13 86-30v-96"/>
+  </g>
+</svg>

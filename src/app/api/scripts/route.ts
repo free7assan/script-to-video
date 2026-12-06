@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createSupabaseServerClient, createSupabaseAdminClient } from "@/lib/supabase/server";
 import type { SaveScriptInput } from "@/types";
-import { checkScriptLimit, limitError } from "@/lib/subscription";
+import { checkSavedScriptLimit, checkScriptLimit, getUserPlan, limitError } from "@/lib/subscription";
+import { PLANS, nextPlan } from "@/lib/plans";
 import { logEvent } from "@/lib/events";
 
 export async function GET() {
@@ -46,7 +47,21 @@ export async function POST(request: NextRequest) {
   const { allowed } = await checkScriptLimit(user.id);
   if (!allowed) {
     await logEvent(user.id, "limit_hit", { limit: "scripts" });
-    return NextResponse.json(limitError("scripts"), { status: 403 });
+    return NextResponse.json(limitError("scripts", await getUserPlan(user.id)), { status: 403 });
+  }
+
+  // Library cap: how many scripts the account may keep saved.
+  const saved = await checkSavedScriptLimit(user.id);
+  if (!saved.allowed) {
+    await logEvent(user.id, "limit_hit", { limit: "saved_scripts" });
+    return NextResponse.json(
+      {
+        error: `You can keep ${saved.cap} saved script${saved.cap === 1 ? "" : "s"} on the ${PLANS[await getUserPlan(user.id)].name} plan. Delete one or upgrade to save more.`,
+        code: "LIMIT_REACHED",
+        upgrade_url: nextPlan(await getUserPlan(user.id)) ? `/pricing/pro?plan=${nextPlan(await getUserPlan(user.id))}` : "/pricing",
+      },
+      { status: 403 }
+    );
   }
 
   const admin = await createSupabaseAdminClient();

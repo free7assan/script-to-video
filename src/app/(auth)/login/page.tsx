@@ -4,15 +4,19 @@ import { Suspense, useState, FormEvent } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Loader2, LogIn, Eye, EyeOff, Mail } from "lucide-react";
+import { GoogleAuthButton } from "@/components/GoogleAuthButton";
+import { useAuth } from "@/components/AuthProvider";
 
 function LoginForm() {
   const router = useRouter();
+  const { refresh: refreshAuth } = useAuth();
   const searchParams = useSearchParams();
   const rawRedirect = searchParams.get("redirect") || "/dashboard";
   const redirect =
     rawRedirect.startsWith("/") && !rawRedirect.startsWith("//")
       ? rawRedirect
       : "/dashboard";
+  const oauthError = searchParams.get("error");
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -42,7 +46,26 @@ function LoginForm() {
         throw new Error(msg || "Invalid credentials");
       }
 
-      router.push(redirect);
+      // Someone who signed up for Pro but has not paid goes straight to checkout.
+      let destination = redirect;
+      if (!searchParams.get("redirect")) {
+        try {
+          const next = await fetch("/api/auth/post-login");
+          if (next.ok) {
+            const { redirect: serverRedirect } = await next.json();
+            if (typeof serverRedirect === "string" && serverRedirect.startsWith("/")) {
+              destination = serverRedirect;
+            }
+          }
+        } catch {
+          // Keep the default destination.
+        }
+      }
+
+      // Refresh the auth context BEFORE navigating, so the shell renders the
+      // sidebar on the first paint instead of only after a hard reload.
+      await refreshAuth();
+      router.push(destination);
       router.refresh();
     } catch (err: any) {
       setError(err.message);
@@ -84,6 +107,19 @@ function LoginForm() {
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-4">
+        <GoogleAuthButton label="Continue with Google" />
+        <div className="flex items-center gap-3">
+          <span className="h-px flex-1 bg-border/60" />
+          <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground/60">
+            or
+          </span>
+          <span className="h-px flex-1 bg-border/60" />
+        </div>
+        {oauthError && (
+          <div className="text-sm text-red-500 bg-red-500/10 border border-red-500/20 rounded-lg px-3 py-2">
+            {oauthError}
+          </div>
+        )}
         {error && (
           <div className="text-sm text-red-500 bg-red-500/10 border border-red-500/20 rounded-lg px-3 py-2">
             {error}

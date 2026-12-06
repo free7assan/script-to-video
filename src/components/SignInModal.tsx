@@ -87,10 +87,10 @@ export function SignInModal({ open, onClose, defaultMode = "login" }: SignInModa
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <div className="absolute inset-0 bg-black/40 backdrop-blur-sm" onClick={onClose} />
-      <div className="relative w-full max-w-sm rounded-2xl border border-border/40 bg-background/90 backdrop-blur-xl shadow-2xl p-6 animate-scale-reveal">
+      <div className="relative w-full max-w-sm rounded-2xl border border-border bg-card shadow-[0_24px_60px_-24px_rgba(29,29,40,0.45)] p-6 animate-scale-reveal">
         {success ? (
           <div className="text-center py-6 space-y-4">
-            <div className="w-12 h-12 rounded-xl bg-orange/10 flex items-center justify-center mx-auto">
+            <div className="w-12 h-12 rounded-full bg-foreground/[0.06] flex items-center justify-center mx-auto">
               <UserPlus className="w-5 h-5 text-orange" />
             </div>
             <h2 className="font-display font-semibold text-lg">Check your email</h2>
@@ -98,19 +98,19 @@ export function SignInModal({ open, onClose, defaultMode = "login" }: SignInModa
               We&apos;ve sent a confirmation link to <strong className="text-foreground">{email}</strong>.
             </p>
             {resent && (
-              <p className="text-sm text-green-500 bg-green-500/10 border border-green-500/20 rounded-lg px-3 py-2">
+              <p className="text-sm text-green-500 bg-green-500/10 border border-green-500/20 rounded-xl px-3 py-2">
                 Confirmation email resent!
               </p>
             )}
             {resendError && (
-              <p className="text-sm text-red-500 bg-red-500/10 border border-red-500/20 rounded-lg px-3 py-2">
+              <p className="text-sm text-red-500 bg-red-500/10 border border-red-500/20 rounded-xl px-3 py-2">
                 {resendError}
               </p>
             )}
             <button
               onClick={handleResend}
               disabled={resending}
-              className="btn-secondary w-full h-11 inline-flex justify-center glow-primary"
+              className="btn-primary w-full h-11 inline-flex justify-center"
             >
               {resending ? <Loader2 className="w-4 h-4 animate-spin" /> : <Mail className="w-4 h-4" />}
               {resending ? "Sending..." : "Resend confirmation email"}
@@ -128,14 +128,14 @@ export function SignInModal({ open, onClose, defaultMode = "login" }: SignInModa
               <h2 className="font-display font-semibold text-base">
                 {mode === "login" ? "Sign in" : "Create account"}
               </h2>
-              <button onClick={onClose} className="w-7 h-7 rounded-lg flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-foreground/5 transition-colors">
+              <button onClick={onClose} className="w-7 h-7 rounded-full flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-foreground/5 transition-colors">
                 <X className="w-4 h-4" />
               </button>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-4">
               {error && (
-                <div className="text-sm text-red-500 bg-red-500/10 border border-red-500/20 rounded-lg px-3 py-2">
+                <div className="text-sm text-red-500 bg-red-500/10 border border-red-500/20 rounded-xl px-3 py-2">
                   {error}
                 </div>
               )}
@@ -178,7 +178,7 @@ export function SignInModal({ open, onClose, defaultMode = "login" }: SignInModa
               <button
                 type="submit"
                 disabled={loading}
-                className="btn-secondary w-full h-11 glow-primary"
+                className="btn-primary w-full h-11"
               >
                 {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : null}
                 {loading

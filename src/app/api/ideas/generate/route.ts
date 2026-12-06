@@ -4,6 +4,9 @@ import { callLLM } from "@/lib/analysis/llm";
 import { google } from "googleapis";
 import { getVideoTranscript } from "@/lib/youtube/transcript";
 import { logEvent } from "@/lib/events";
+import { getUserPlan, getUsagePeriodStart, limitError } from "@/lib/subscription";
+import { PLANS } from "@/lib/plans";
+import { createSupabaseAdminClient as getSupabaseAdmin } from "@/lib/supabase/server";
 
 const MAX_IDEAS_PER_TOPIC = 6;
 
@@ -227,6 +230,25 @@ export async function POST(request: NextRequest) {
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  // Plan gate: ideas per month.
+  {
+    const plan = await getUserPlan(user.id);
+    const cap = PLANS[plan].limits.ideas;
+    if (Number.isFinite(cap)) {
+      const periodStart = await getUsagePeriodStart(user.id);
+      const admin = await getSupabaseAdmin();
+      const { count } = await admin
+        .from("saved_ideas")
+        .select("id", { count: "exact", head: true })
+        .eq("user_id", user.id)
+        .gte("created_at", periodStart);
+      if ((count ?? 0) >= cap) {
+        await logEvent(user.id, "limit_hit", { limit: "ideas" });
+        return NextResponse.json(limitError("ideas", plan), { status: 403 });
+      }
+    }
   }
 
   let body: { channel_ids?: string[]; exclude_titles?: string[]; manual_topic?: string };

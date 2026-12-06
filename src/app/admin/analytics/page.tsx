@@ -83,12 +83,12 @@ interface AnalyticsData {
 }
 
 const COLORS = {
-  purple: "#8b5cf6",
-  orange: "#f97316",
-  emerald: "#10b981",
-  sky: "#0ea5e9",
-  amber: "#f59e0b",
-  rose: "#f43f5e",
+  purple: "#1e1e29",
+  orange: "#5b5b6b",
+  emerald: "#3f7d5c",
+  sky: "#3f6d8f",
+  amber: "#8a6a2f",
+  rose: "#a8443a",
   slate: "#94a3b8",
 };
 

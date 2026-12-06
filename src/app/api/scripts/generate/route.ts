@@ -5,7 +5,8 @@ import { callLLM } from "@/lib/analysis/llm";
 import { getVideoTranscript } from "@/lib/youtube/transcript";
 import { google } from "googleapis";
 import { logEvent } from "@/lib/events";
-import { checkScriptLimit, limitError } from "@/lib/subscription";
+import { checkScriptLimit, getUserPlan, limitError } from "@/lib/subscription";
+import { PLANS, nextPlan } from "@/lib/plans";
 import {
   SCRIPT_GENERATION_SYSTEM_PROMPT,
   STANDARD_SCRIPT_SYSTEM_PROMPT,
@@ -44,12 +45,51 @@ export async function POST(request: NextRequest) {
   const supabase = await createSupabaseServerClient();
   const { data: { user } } = await supabase.auth.getUser();
 
+  // Plan gates: script length, research sources and visual cues.
+  if (user) {
+    const plan = await getUserPlan(user.id);
+    const def = PLANS[plan];
+    if (targetDuration > def.maxScriptMinutes) {
+      await logEvent(user.id, "limit_hit", { limit: "script_length", requested: targetDuration });
+      return NextResponse.json(
+        {
+          error: `${def.name} plan scripts are capped at ${def.maxScriptMinutes} minutes. Shorten the duration or upgrade.`,
+          code: "PLAN_GATE",
+          upgrade_url: nextPlan(plan) ? `/pricing/pro?plan=${nextPlan(plan)}` : "/pricing",
+        },
+        { status: 403 }
+      );
+    }
+    if (sources && sources.length > 0 && !def.researchSources) {
+      await logEvent(user.id, "limit_hit", { limit: "research_sources" });
+      return NextResponse.json(
+        {
+          error: `Research sources are not available on the ${def.name} plan. Upgrade to attach web and YouTube sources.`,
+          code: "PLAN_GATE",
+          upgrade_url: nextPlan(plan) ? `/pricing/pro?plan=${nextPlan(plan)}` : "/pricing",
+        },
+        { status: 403 }
+      );
+    }
+    if (include_visuals && !def.visualCues) {
+      await logEvent(user.id, "limit_hit", { limit: "visual_cues" });
+      return NextResponse.json(
+        {
+          error: `Visual cues are not available on the ${def.name} plan. Upgrade to mark shots in your scripts.`,
+          code: "PLAN_GATE",
+          upgrade_url: nextPlan(plan) ? `/pricing/pro?plan=${nextPlan(plan)}` : "/pricing",
+        },
+        { status: 403 }
+      );
+    }
+  }
+
   // Check script limit when generating full script (not headings-only)
   if (headings && headings.length > 0 && user) {
     const { allowed } = await checkScriptLimit(user.id);
     if (!allowed) {
       await logEvent(user.id, "limit_hit", { limit: "scripts" });
-      return NextResponse.json(limitError("scripts"), { status: 403 });
+      return NextResponse.json(limitError("scripts", await getUserPlan(user.id)), { status: 403 });
     }
   }
 

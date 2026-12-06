@@ -1,3 +1,9 @@
+## Always-on skills (global, `~/.agents/skills/`)
+
+- **ponytail** (`~/.agents/skills/ponytail/SKILL.md`) — smallest change that fully solves the task; reuse what exists; no unrequested features or dependencies; risky logic ships with a test; close with what you skipped and the risk.
+- **caveman-compression** (`~/.agents/skills/caveman-compression/SKILL.md`) — compress what goes into context (file summaries, log digests, subagent notes); keep every fact, number, path, flag and negation. Never compress the deliverable the user reads.
+- **graphify** (`~/.agents/skills/graphify/SKILL.md`) — when `graphify-out/graph.json` exists, run `graphify query "<question>"` before the first grep for a codebase question; `graphify update .` after code changes. CLI at `~/.local/bin/graphify`.
+
 ## Analysis Retry & Continue
 - `runAnalysisPipeline` accepts `options: { mode?: "full" | "continue"; existingJobId?: string }`
 - **Full retry** (`mode: "full"`): clears existing video analysis/transcript data, starts from scratch

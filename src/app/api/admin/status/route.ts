@@ -45,6 +45,7 @@ export async function GET() {
       services.gemini = !!process.env.GEMINI_API_KEY;
       services.openrouter = !!process.env.OPENROUTER_API_KEY;
       services.opencode = !!process.env.OPENCODE_API_KEY;
+      services.deepseek = !!process.env.DEEPSEEK_API_KEY;
       services.app_url = !!process.env.APP_URL;
 
       return NextResponse.json({ services, stats });

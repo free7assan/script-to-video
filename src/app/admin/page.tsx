@@ -365,7 +365,7 @@ export default function AdminPage() {
                   <p className="text-xs text-muted-foreground">
                     Format: <code className="text-orange">provider:model_name</code> &mdash; e.g.{" "}
                     <code className="text-orange">openrouter:anthropic/claude-sonnet</code> or{" "}
-                    <code className="text-orange">local:llama-3.2-3b-instruct</code>
+                    <code className="text-orange">gemini:gemini-2.0-flash</code>
                   </p>
                 </div>
               </details>

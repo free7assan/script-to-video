@@ -27,6 +27,7 @@ export default function AdminHealthPage() {
           { label: "Google Gemini", status: status.services?.gemini ? "ok" : "fail" },
           { label: "OpenRouter", status: status.services?.openrouter ? "ok" : "fail" },
           { label: "OpenCode Zen", status: status.services?.opencode ? "ok" : "fail" },
+          { label: "DeepSeek", status: status.services?.deepseek ? "ok" : "fail" },
           { label: "Auth Session", status: session.user ? "ok" : "fail", detail: session.user?.email },
         ];
         setChecks(items);

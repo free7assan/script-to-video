@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Fitness coaching blueprint illustration">
+  <rect width="1024" height="1024" fill="#fcc2dc"/>
+  <g fill="none" stroke="#1d1d28" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="168" y="300" width="688" height="424" rx="64"/>
+    <path d="M232 512h96l48-104 64 208 56-136 40 64h96"/>
+    <rect x="300" y="196" width="56" height="120" rx="18"/>
+    <rect x="668" y="196" width="56" height="120" rx="18"/>
+    <path d="M356 256h312"/>
+    <rect x="300" y="708" width="56" height="120" rx="18"/>
+    <rect x="668" y="708" width="56" height="120" rx="18"/>
+    <path d="M356 768h312"/>
+  </g>
+</svg>

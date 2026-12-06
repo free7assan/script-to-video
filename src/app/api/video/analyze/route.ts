@@ -3,7 +3,7 @@ import { extractYouTubeVideoId } from "@/lib/utils";
 import { analyzeSingleVideo } from "@/lib/analysis/pipeline";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getSupabaseAdmin } from "@/lib/supabase/client";
-import { checkVideoLimit, limitError } from "@/lib/subscription";
+import { checkVideoLimit, getUserPlan, limitError } from "@/lib/subscription";
 import { logEvent } from "@/lib/events";
 
 async function getYouTubeTitle(url: string): Promise<string> {
@@ -46,7 +46,7 @@ export async function POST(request: NextRequest) {
       const { allowed } = await checkVideoLimit(user.id);
       if (!allowed) {
         await logEvent(user.id, "limit_hit", { limit: "video_analyses" });
-        return NextResponse.json(limitError("analyses"), { status: 403 });
+        return NextResponse.json(limitError("analyses", await getUserPlan(user.id)), { status: 403 });
       }
     }
 

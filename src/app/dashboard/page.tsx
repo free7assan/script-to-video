@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import { getDashboardStats, getRecentScripts, getRecentChannels } from "@/lib/db";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
-import { getUsage } from "@/lib/subscription";
+import { getUsage, getSubscription } from "@/lib/subscription";
 
 export const dynamic = "force-dynamic";
 
@@ -15,18 +15,20 @@ export default async function DashboardPage() {
   const { data: { user } } = await supabase.auth.getUser();
   const userId = user?.id;
 
-  const [stats, recentScripts, channels, usage] = await Promise.all([
+  const [stats, recentScripts, channels, usage, subscription] = await Promise.all([
     getDashboardStats(userId).catch(() => ({ channels: 0, videos: 0, scripts: 0, blueprints: 0 })),
     getRecentScripts(5, userId).catch(() => []),
     getRecentChannels(10, userId).catch(() => []),
     getUsage(userId!).catch(() => null),
+    getSubscription(userId!).catch(() => null),
   ]);
+  const isPro = subscription?.isPaid ?? false;
 
   const statCards = [
     { label: "Channels", value: stats.channels, icon: BarChart3, href: "/channels/new", color: "from-orange/10 to-amber/10 text-orange" },
     { label: "Videos Analyzed", value: stats.videos, icon: Video, href: "/video/analyze", color: "from-sky-500/10 to-cyan-500/10 text-sky-600" },
     { label: "Scripts Generated", value: stats.scripts, icon: FileText, href: "/scripts", color: "from-emerald-500/10 to-teal-500/10 text-emerald-600" },
-    { label: "Blueprints", value: stats.blueprints, icon: Library, href: "/blueprints", color: "from-violet-500/10 to-pink-500/10 text-violet-600" },
+    { label: "Blueprints", value: stats.blueprints, icon: Library, href: "/blueprints", color: "from-foreground/[0.06] to-foreground/[0.02] text-foreground" },
   ];
 
   return (
@@ -86,13 +88,19 @@ export default async function DashboardPage() {
               <Shield className="w-4 h-4 text-orange" />
             </div>
             <div className="flex-1">
-              <h3 className="font-display font-semibold text-sm">Free Plan</h3>
+              <h3 className="font-display font-semibold text-sm flex items-center gap-2">
+                {isPro ? "Pro Plan" : "Free Plan"}
+                {isPro && <span className="badge-primary">active</span>}
+              </h3>
               <p className="text-xs text-muted-foreground">
                 {usage.channels}/{usage.channelsLimit} channels &middot; {usage.videos}/{usage.videosLimit} videos &middot; {usage.scripts}/{usage.scriptsLimit} scripts
+                {isPro && subscription?.expiresAt
+                  ? ` · renews ${new Date(subscription.expiresAt).toLocaleDateString()}`
+                  : ""}
               </p>
             </div>
             <Link href="/pricing" className="text-[11px] text-orange hover:text-orange/80 transition-colors shrink-0">
-              Upgrade
+              {isPro ? "Manage" : "Upgrade"}
             </Link>
           </div>
           <div className="space-y-2">

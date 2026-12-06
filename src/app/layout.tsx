@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
+import { Plus_Jakarta_Sans, DM_Sans, Oswald, Inter } from "next/font/google";
 import "./globals.css";
+import "./landing.css";
 import { AppShell } from "@/components/AppShell";
 import { GoogleAnalyticsPageviews } from "@/components/GoogleAnalyticsPageviews";
 import { GoogleAnalyticsEvents } from "@/components/GoogleAnalyticsEvents";
@@ -17,6 +18,19 @@ const display = Plus_Jakarta_Sans({
 const body = DM_Sans({
   subsets: ["latin"],
   variable: "--font-body",
+  display: "swap",
+});
+
+const slab = Oswald({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-slab",
+  display: "swap",
+});
+
+const ui = Inter({
+  subsets: ["latin"],
+  variable: "--font-ui",
   display: "swap",
 });
 
@@ -93,7 +107,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body
-        className={`${display.variable} ${body.variable} min-h-screen bg-background antialiased font-body`}
+        className={`${display.variable} ${body.variable} ${slab.variable} ${ui.variable} min-h-screen bg-background antialiased font-body`}
       >
         <div className="bg-noise fixed inset-0 pointer-events-none z-0" />
         <AuthProvider>

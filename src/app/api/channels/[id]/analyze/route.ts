@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase/client";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { runAnalysisPipeline } from "@/lib/analysis/pipeline";
-import { checkChannelLimit, limitError } from "@/lib/subscription";
+import { checkChannelLimit, getUserPlan, limitError } from "@/lib/subscription";
 import { logEvent } from "@/lib/events";
 
 export async function POST(
@@ -35,7 +35,7 @@ export async function POST(
     const { allowed } = await checkChannelLimit(user.id);
     if (!allowed) {
       await logEvent(user.id, "limit_hit", { limit: "channels" });
-      return NextResponse.json(limitError("analyses"), { status: 403 });
+      return NextResponse.json(limitError("analyses", await getUserPlan(user.id)), { status: 403 });
     }
   }
 
