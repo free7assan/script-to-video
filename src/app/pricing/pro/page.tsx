@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ArrowLeft, CheckCircle2, CreditCard, Loader2, Lock, ShieldCheck, XCircle } from "lucide-react";
@@ -52,7 +52,7 @@ function loadYpJs(): Promise<void> {
   });
 }
 
-export default function ProCheckoutPage() {
+function ProCheckoutPageInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const requested = searchParams.get("plan");
@@ -240,5 +240,17 @@ export default function ProCheckoutPage() {
         )}
       </div>
     </div>
+  );
+}
+
+export default function ProCheckoutPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="text-center text-sm text-muted-foreground py-12">Loading checkout…</div>
+      }
+    >
+      <ProCheckoutPageInner />
+    </Suspense>
   );
 }

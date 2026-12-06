@@ -150,13 +150,19 @@ async function callDeepSeek(systemPrompt: string, userPrompt: string, model?: st
 
 // ─── APInex AI ─────────────────────────────────────────────────────────────
 
-const apinex = new OpenAI({
-  baseURL: "https://api.apinex.ai/v1",
-  apiKey: process.env.APINEX_API_KEY,
-  maxRetries: 2,
-});
+function getApinexClient(): OpenAI | null {
+  const apiKey = process.env.APINEX_API_KEY;
+  if (!apiKey) return null;
+  return new OpenAI({
+    baseURL: "https://api.apinex.ai/v1",
+    apiKey,
+    maxRetries: 2,
+  });
+}
 
 async function callApinex(systemPrompt: string, userPrompt: string, model?: string, maxTokens?: number) {
+  const apinex = getApinexClient();
+  if (!apinex) return null;
   try {
     const response = await apinex.chat.completions.create({
       model: model || "apinex-1",
@@ -194,17 +200,23 @@ const FALLBACK_MODELS = [
   "nvidia/nemotron-3-ultra-550b-a55b:free",
 ];
 
-const openrouter = new OpenAI({
-  baseURL: "https://openrouter.ai/api/v1",
-  apiKey: process.env.OPENROUTER_API_KEY,
-  defaultHeaders: {
-    "HTTP-Referer": process.env.APP_URL || "http://localhost:3000",
-    "X-Title": "GoScript",
-  },
-  maxRetries: 0,
-});
+function getOpenRouterClient(): OpenAI | null {
+  const apiKey = process.env.OPENROUTER_API_KEY;
+  if (!apiKey) return null;
+  return new OpenAI({
+    baseURL: "https://openrouter.ai/api/v1",
+    apiKey,
+    defaultHeaders: {
+      "HTTP-Referer": process.env.APP_URL || "http://localhost:3000",
+      "X-Title": "GoScript",
+    },
+    maxRetries: 0,
+  });
+}
 
 async function callOpenRouter(systemPrompt: string, userPrompt: string, singleModel?: string) {
+  const openrouter = getOpenRouterClient();
+  if (!openrouter) return null;
   const models = singleModel ? [singleModel] : FALLBACK_MODELS;
 
   for (const currentModel of models) {
