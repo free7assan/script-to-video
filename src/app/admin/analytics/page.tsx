@@ -40,6 +40,7 @@ interface AnalyticsData {
     scriptsGenerated: number;
     failureRate: number;
   };
+  pages: Array<{ path: string; views: number; users: number }>;
   daily: Array<{
     date: string;
     label: string;
@@ -157,7 +158,7 @@ function Empty({ label = "No data in this range" }: { label?: string }) {
 }
 
 export default function AnalyticsPage() {
-  const [range, setRange] = useState("30");
+  const [range, setRange] = useState("today");
   const [userId, setUserId] = useState("");
   const [eventName, setEventName] = useState("");
   const [data, setData] = useState<AnalyticsData | null>(null);
@@ -376,6 +377,23 @@ export default function AnalyticsPage() {
                 />
               ) : (
                 <Empty />
+              )}
+            </Panel>
+
+            <Panel title="Visited pages" subtitle="Page views in range" icon={Activity}>
+              {data.pages.length ? (
+                <div className="space-y-2">
+                  {data.pages.map((p) => (
+                    <div key={p.path} className="flex items-center justify-between gap-3 text-xs">
+                      <span className="truncate font-mono text-[11px] text-foreground/80">{p.path}</span>
+                      <span className="shrink-0 text-muted-foreground tabular-nums">
+                        {p.views} view{p.views === 1 ? "" : "s"} · {p.users} user{p.users === 1 ? "" : "s"}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <Empty label="No page views in this range" />
               )}
             </Panel>
             <Panel title="Events per day" subtitle="All tracked actions" icon={Activity}>

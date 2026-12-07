@@ -16,6 +16,7 @@ interface EventRow {
   user_id: string | null;
   event_name: string;
   properties: Record<string, unknown> | null;
+  path: string | null;
   created_at: string;
 }
 
@@ -43,7 +44,7 @@ export async function GET(request: NextRequest) {
   // ── Events in range ──
   let eventQuery = supabase
     .from("user_events")
-    .select("id, user_id, event_name, properties, created_at")
+    .select("id, user_id, event_name, properties, path, created_at")
     .gte("created_at", since)
     .lte("created_at", until)
     .order("created_at", { ascending: false })
@@ -99,6 +100,7 @@ export async function GET(request: NextRequest) {
   }
 
   const usage: Record<string, number> = {};
+  const pageViews = new Map<string, { views: number; users: Set<string> }>();
   const userTotals = new Map<string, { events: number; last: string }>();
   const limitCounts = new Map<string, number>();
   const errorCounts: Record<string, number> = {};
@@ -111,6 +113,13 @@ export async function GET(request: NextRequest) {
 
   for (const row of rows) {
     usage[row.event_name] = (usage[row.event_name] || 0) + 1;
+
+    if (row.event_name === "page_view" && row.path) {
+      const entry = pageViews.get(row.path) ?? { views: 0, users: new Set<string>() };
+      entry.views += 1;
+      if (row.user_id) entry.users.add(row.user_id);
+      pageViews.set(row.path, entry);
+    }
 
     if (row.user_id) {
       activeIds.add(row.user_id);
@@ -244,6 +253,10 @@ export async function GET(request: NextRequest) {
       failureRate: started > 0 ? failed / started : 0,
     },
     daily,
+    pages: [...pageViews.entries()]
+      .map(([path, v]) => ({ path, views: v.views, users: v.users.size }))
+      .sort((a, b) => b.views - a.views)
+      .slice(0, 20),
     usage: Object.entries(usage)
       .map(([event, count]) => ({ event, count }))
       .sort((a, b) => b.count - a.count),
@@ -291,7 +304,8 @@ function startOfUtcDay(ms: number): number {
 function resolveRange(raw: string | null, now: number): { range: string; fromMs: number; toMs: number } {
   const todayStart = startOfUtcDay(now);
 
-  if (raw === "today") {
+  // Default window is Today.
+  if (!raw || raw === "today") {
     return { range: "today", fromMs: todayStart, toMs: now };
   }
   if (raw === "yesterday") {

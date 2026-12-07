@@ -75,7 +75,7 @@ export function LandingNav() {
       <Link href="/login" className="lk-btn lk-btn-ghost lk-btn-sm">
         Sign in
       </Link>
-      <Link href="/signup?plan=free" className="lk-btn lk-btn-sm">
+      <Link href="/#pricing" className="lk-btn lk-btn-sm">
         Get started
       </Link>
     </>
@@ -159,7 +159,7 @@ export function LandingNav() {
                   Sign in
                 </Link>
                 <Link
-                  href="/signup?plan=free"
+                  href="/#pricing"
                   className="lk-btn lk-btn-sm"
                   onClick={() => setOpen(false)}
                 >

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 
 /**
- * Primary landing CTA. Signed-out visitors are sent to signup; signed-in users
+ * Primary landing CTA. Signed-out visitors are sent to pricing; signed-in users
  * get a direct route into the app instead of a second signup page.
  */
 export function GetStartedCta() {
@@ -27,7 +27,7 @@ export function GetStartedCta() {
   }
 
   return (
-    <Link href="/signup?plan=free" className="lk-btn">
+    <Link href="/#pricing" className="lk-btn">
       Get started
     </Link>
   );

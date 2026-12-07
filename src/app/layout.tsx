@@ -7,6 +7,7 @@ import { AppShell } from "@/components/AppShell";
 import { GoogleAnalyticsPageviews } from "@/components/GoogleAnalyticsPageviews";
 import { GoogleAnalyticsEvents } from "@/components/GoogleAnalyticsEvents";
 import { AuthProvider } from "@/components/AuthProvider";
+import { PageViewTracker } from "@/components/PageViewTracker";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const display = Plus_Jakarta_Sans({
@@ -111,6 +112,7 @@ export default function RootLayout({
       >
         <div className="bg-noise fixed inset-0 pointer-events-none z-0" />
         <AuthProvider>
+          <PageViewTracker />
           <AppShell>{children}</AppShell>
         </AuthProvider>
         <GoogleAnalyticsPageviews />
