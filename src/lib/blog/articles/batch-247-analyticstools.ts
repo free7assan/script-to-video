@@ -108,7 +108,7 @@ export const batch247: BlogPost[] = [
         paragraphs: [
           "Write the three numbers into one row per upload the day after publishing, while you still remember what you were trying with the video. Numbers without a memory attached are just weather.",
           "Then set a threshold from your own history rather than from anyone else's advice. If your last ten uploads sit between four and seven percent click-through, anything under four is a packaging miss regardless of what a generic benchmark says.",
-          "Review the row once more a month later. The numbers will not have changed, but you will have, and a decision that looked obvious a month ago often looks differently once the video has settled into your catalogue. That second read is where most of the learning lands.",
+          "Review the row once more a month later. The numbers will not have changed, but you will have, and a decision that looked obvious a month ago often looks differently once the video has settled into your catalog. That second read is where most of the learning lands.",
         ],
       },
       {
@@ -388,7 +388,7 @@ export const batch247: BlogPost[] = [
         bullets: [
           "Open the traffic sources tab before the retention tab on every upload.",
           "Pair each source with its own curve; blended retention hides the mechanism.",
-          "A growing search share usually means your back catalogue is compounding.",
+          "A growing search share usually means your back catalog is compounding.",
           "Let your biggest source decide your format, length, and posting rhythm.",
         ],
       },

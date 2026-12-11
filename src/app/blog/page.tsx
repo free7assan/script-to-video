@@ -3,14 +3,18 @@ import Link from "next/link";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import { BlogList } from "@/components/blog/BlogList";
 import { getAllTags, getPostsByTag, posts, toPostSummary } from "@/lib/blog/posts";
-import { BLOG_DESCRIPTION } from "@/lib/site";
+import { BLOG_DESCRIPTION, SITE_LOCALE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Blog — GoScript",
   description: BLOG_DESCRIPTION,
-  alternates: { canonical: "/blog" },
+  alternates: {
+    canonical: "/blog",
+    languages: { "en-US": "/blog", "x-default": "/blog" },
+  },
   openGraph: {
     type: "website",
+    locale: SITE_LOCALE,
     title: "GoScript Journal",
     description: BLOG_DESCRIPTION,
     url: "/blog",
@@ -103,6 +107,16 @@ export default function BlogPage() {
 
         {/* ════════════════ FEATURED + GRID (load more) ════════════════ */}
         <BlogList initialPosts={initialPosts} total={sorted.length} showFeatured />
+
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
+          <Link
+            href="/blog/page/2"
+            className="inline-flex items-center gap-2 h-10 px-4 rounded-lg border border-border text-sm hover:bg-black/[0.03] transition-colors"
+          >
+            Browse the full archive
+            <ArrowUpRight className="w-4 h-4" />
+          </Link>
+        </div>
 
         {/* ════════════════ CTA ════════════════ */}
         <section className="relative py-16 sm:py-20">

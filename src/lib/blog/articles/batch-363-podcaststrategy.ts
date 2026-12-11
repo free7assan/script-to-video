@@ -56,7 +56,7 @@ export const batch363: BlogPost[] = [
       },
       {
         quote:
-          "A show people can see becomes a show people recognise. Recognition is what turns a curious click into a weekly habit.",
+          "A show people can see becomes a show people recognize. Recognition is what turns a curious click into a weekly habit.",
       },
       {
         heading: "Give viewers a reason to watch the whole thing",
@@ -71,7 +71,7 @@ export const batch363: BlogPost[] = [
         paragraphs: [
           "A wide two shot and a close up on whoever is speaking cover most of a conversation. A screen share angle handles the rest. Three angles shot every week will look more professional than ten angles shot twice. Repetition beats variety in a weekly show.",
           "Write the setup down and photograph it. Future you will be grateful on the day the chairs move. Nobody ever remembers which side the window was on. Guessing costs a whole reshoot.",
-          "Repeat the framing until it becomes boring. Boring framing is reliable framing. A viewer should recognise your show from a single paused frame. That recognition is free advertising you control.",
+          "Repeat the framing until it becomes boring. Boring framing is reliable framing. A viewer should recognize your show from a single paused frame. That recognition is free advertising you control.",
         ],
       },
       {
@@ -538,7 +538,7 @@ export const batch363: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Building a podcast audience in the first ten episodes is about setting a pattern people recognise. It is not about hitting a subscriber target by Friday. Viewers come back for a shape they can predict. Predictability is the foundation every large show sits on.",
+          "Building a podcast audience in the first ten episodes is about setting a pattern people recognize. It is not about hitting a subscriber target by Friday. Viewers come back for a shape they can predict. Predictability is the foundation every large show sits on.",
           "The early numbers are supposed to look small. Treat them as research instead of a scoreboard. Ten episodes will tell you which topics earn a second watch. That knowledge is worth more than a vanity spike.",
           "Audience growth is slower than most creators expect. It is also more durable than most creators fear. The first hundred regulars do the heavy lifting later. Their word of mouth beats any paid push.",
         ],
@@ -574,7 +574,7 @@ export const batch363: BlogPost[] = [
         paragraphs: [
           "Guest audiences are the cheapest reach a small show has. Book people who will actually share the link. A guest who stays quiet is a missed opportunity. Ask for the share before the recording starts.",
           "Trade shout outs with shows in a neighbouring topic. Avoid direct competitors with the same pitch. You want overlap in audience and none in positioning. Adjacent shows grow best together.",
-          "Search traffic compounds slowly and then all at once. Title and description work from episode one pays off by episode thirty. The back catalogue does the selling for you. Old episodes keep recruiting new listeners.",
+          "Search traffic compounds slowly and then all at once. Title and description work from episode one pays off by episode thirty. The back catalog does the selling for you. Old episodes keep recruiting new listeners.",
         ],
       },
       {
@@ -611,7 +611,7 @@ export const batch363: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Podcast SEO basics come down to the title, the chapters, the description, and the thumbnail. Each one should contain a phrase a person would actually type. Get those right and your back catalogue keeps working. Search is the only promotion that never sleeps.",
+          "Podcast SEO basics come down to the title, the chapters, the description, and the thumbnail. Each one should contain a phrase a person would actually type. Get those right and your back catalog keeps working. Search is the only promotion that never sleeps.",
           "Search on YouTube behaves differently from search on Google. The platform wants a query to match a moment inside the video. Chapters hand it those moments for free. A well marked episode can be found a dozen ways.",
           "Most podcasters ignore this part of the job. That is exactly why a little effort goes a long way. The competition is thin in most niches. Small work stands out in a crowded medium.",
         ],
@@ -655,7 +655,7 @@ export const batch363: BlogPost[] = [
         paragraphs: [
           "Check the traffic source report after each episode. Note which phrases brought viewers in. That list becomes the topic plan for next month. Your audience is naming its own interests.",
           "Some episodes keep pulling views months later. Those deserve follow ups and links. The audience for that question clearly wants more. Serve the demand you can already see.",
-          "Update old descriptions when you learn better phrasing. A back catalogue edit costs minutes and can lift years of views. SEO is maintenance, not a one time setup. Small upkeep keeps paying quietly.",
+          "Update old descriptions when you learn better phrasing. A back catalog edit costs minutes and can lift years of views. SEO is maintenance, not a one time setup. Small upkeep keeps paying quietly.",
         ],
       },
       {

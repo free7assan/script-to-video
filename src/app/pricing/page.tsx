@@ -1,10 +1,30 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { ArrowLeft } from "lucide-react";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getUsage, getSubscription } from "@/lib/subscription";
 import { PLANS, planPriceAmount } from "@/lib/plans";
+import { SITE_LANG, SITE_LOCALE, SITE_REGION, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Pricing — GoScript Plans from Free to Pro",
+  description:
+    "Compare GoScript plans: Free, Starter at $4.99/month and Pro at $19.99/month. Channel analysis, script blueprints and generated scripts by plan.",
+  alternates: {
+    canonical: "/pricing",
+    languages: { "en-US": "/pricing", "x-default": "/pricing" },
+  },
+  openGraph: {
+    type: "website",
+    locale: SITE_LOCALE,
+    title: "Pricing — GoScript Plans from Free to Pro",
+    description:
+      "Compare GoScript plans: Free, Starter at $4.99/month and Pro at $19.99/month.",
+    url: "/pricing",
+  },
+};
 
 export default async function PricingPage() {
   const supabase = await createSupabaseServerClient();
@@ -16,11 +36,41 @@ export default async function PricingPage() {
   const starter = PLANS.starter;
   const pro = PLANS.pro;
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: "GoScript",
+    description:
+      "YouTube channel analysis and pattern-based script generation for creators.",
+    url: `${SITE_URL}/pricing`,
+    inLanguage: SITE_LANG,
+    areaServed: {
+      "@type": "Country",
+      name: SITE_REGION,
+    },
+    offers: [free, starter, pro].map((plan) => ({
+      "@type": "Offer",
+      name: plan.name,
+      price: (plan.amount / 100).toFixed(2),
+      priceCurrency: "USD",
+      availability: "https://schema.org/InStock",
+      eligibleRegion: {
+        "@type": "Country",
+        name: SITE_REGION,
+      },
+      url: `${SITE_URL}/pricing`,
+    })),
+  };
+
   return (
     <div className="max-w-2xl mx-auto space-y-6 animate-in py-8">
-      <Link href="/dashboard" className="inline-flex items-center gap-1.5 text-xs text-muted-foreground/60 hover:text-foreground transition-colors w-fit">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <Link href={user ? "/dashboard" : "/"} className="inline-flex items-center gap-1.5 text-xs text-muted-foreground/60 hover:text-foreground transition-colors w-fit">
         <ArrowLeft className="w-3.5 h-3.5" />
-        Back to Dashboard
+        {user ? "Back to Dashboard" : "Back to home"}
       </Link>
 
       <div className="text-center">

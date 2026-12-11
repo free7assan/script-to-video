@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Check } from "lucide-react";
 import { PLANS, planPriceAmount } from "@/lib/plans";
+import { SITE_LANG, SITE_REGION, SITE_URL } from "@/lib/site";
 import { LandingNav } from "@/components/landing/LandingNav";
 import { GetStartedCta } from "@/components/landing/GetStartedCta";
 import { PlanCta } from "@/components/landing/PlanCta";
@@ -100,8 +101,39 @@ export default function HomePage() {
   const starter = PLANS.starter;
   const pro = PLANS.pro;
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "GoScript",
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Web",
+    url: SITE_URL,
+    description:
+      "Analyze YouTube channels, extract their script methodology, and write videos built on patterns that actually work.",
+    inLanguage: SITE_LANG,
+    areaServed: {
+      "@type": "Country",
+      name: SITE_REGION,
+    },
+    offers: [free, starter, pro].map((plan) => ({
+      "@type": "Offer",
+      name: plan.name,
+      price: (plan.amount / 100).toFixed(2),
+      priceCurrency: "USD",
+      category: plan.amount === 0 ? "free" : "subscription",
+      eligibleRegion: {
+        "@type": "Country",
+        name: SITE_REGION,
+      },
+    })),
+  };
+
   return (
     <div className="lk">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       {/* ── Nav ── */}
       <LandingNav />
 

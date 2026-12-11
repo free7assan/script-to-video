@@ -3,6 +3,9 @@
 - **ponytail** (`~/.agents/skills/ponytail/SKILL.md`) — smallest change that fully solves the task; reuse what exists; no unrequested features or dependencies; risky logic ships with a test; close with what you skipped and the risk.
 - **caveman-compression** (`~/.agents/skills/caveman-compression/SKILL.md`) — compress what goes into context (file summaries, log digests, subagent notes); keep every fact, number, path, flag and negation. Never compress the deliverable the user reads.
 - **graphify** (`~/.agents/skills/graphify/SKILL.md`) — when `graphify-out/graph.json` exists, run `graphify query "<question>"` before the first grep for a codebase question; `graphify update .` after code changes. CLI at `~/.local/bin/graphify`.
+- **seo** (`~/.agents/skills/seo/SKILL.md`) — SEO hub from `AgriciDaniel/claude-seo` v2.7.1; 29 sub-skills (`seo-audit`, `seo-technical`, `seo-schema`, `seo-content`, `seo-geo`, `seo-sitemap`, ...). Run bundled tools only through `~/.agents/skills/seo/scripts/claude-seo run <script.py>` with `CLAUDE_SEO_PYTHON=/opt/homebrew/bin/python3.12` (needs Python 3.11–3.14).
+- **last30days** (`~/.agents/skills/last30days/SKILL.md`) — last-30-days research across Reddit, X, YouTube, TikTok, HN, Polymarket, GitHub, scored by engagement. Needs Python 3.12+: run `scripts/last30days.py` with `/opt/homebrew/bin/python3.12`.
+- **marketing skills** (`~/.agents/skills/<name>/SKILL.md`) — 51 skills from `coreyhaines31/marketingskills` (`marketing-plan`, `pricing`, `copywriting`, `cro`, `ads`, `analytics`, `churn-prevention`, ...). `ai-seo` and `seo-audit` were kept from the existing installs instead of overwritten.
 
 ## Analysis Retry & Continue
 - `runAnalysisPipeline` accepts `options: { mode?: "full" | "continue"; existingJobId?: string }`

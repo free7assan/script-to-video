@@ -1,7 +1,29 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 
-const publicRoutes = new Set(["/", "/login", "/signup"]);const authApiPrefix = "/api/auth";
+const publicRoutes = new Set(["/", "/login", "/signup", "/pricing"]);
+const authApiPrefix = "/api/auth";
+
+/**
+ * Routes that require a session. Anything not listed here and not public is left
+ * to Next so it can return a real 404 instead of a login redirect.
+ */
+const protectedPrefixes = [
+  "/dashboard",
+  "/channels",
+  "/scripts",
+  "/ideas",
+  "/blueprints",
+  "/video",
+  "/settings",
+  "/pricing/pro",
+];
+
+function isProtected(pathname: string): boolean {
+  return protectedPrefixes.some(
+    (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`)
+  );
+}
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -12,6 +34,7 @@ export async function middleware(request: NextRequest) {
     pathname === "/robots.txt" ||
     pathname === "/sitemap.xml" ||
     pathname === "/llms.txt" ||
+    pathname === "/ai.txt" ||
     pathname === "/ai-catalog.json" ||
     pathname.startsWith("/.well-known/") ||
     pathname === "/blog" ||
@@ -24,6 +47,11 @@ export async function middleware(request: NextRequest) {
     pathname.startsWith("/api/cron/") ||
     pathname.startsWith("/admin")
   ) {
+    return NextResponse.next();
+  }
+
+  // Unknown pages fall through to Next's 404 instead of redirecting to /login.
+  if (!pathname.startsWith("/api/") && !isProtected(pathname)) {
     return NextResponse.next();
   }
 

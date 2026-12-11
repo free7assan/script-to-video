@@ -8,7 +8,7 @@ import { GoogleAnalyticsPageviews } from "@/components/GoogleAnalyticsPageviews"
 import { GoogleAnalyticsEvents } from "@/components/GoogleAnalyticsEvents";
 import { AuthProvider } from "@/components/AuthProvider";
 import { PageViewTracker } from "@/components/PageViewTracker";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_LANG, SITE_LOCALE, SITE_NAME, SITE_REGION, SITE_URL } from "@/lib/site";
 
 const display = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -38,25 +38,39 @@ const ui = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: SITE_NAME,
+    default: "GoScript — YouTube Script Generator Built on Proven Video Patterns",
     template: `%s`,
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   alternates: {
     canonical: "/",
+    languages: {
+      "en-US": "/",
+      "x-default": "/",
+    },
   },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: SITE_NAME,
+    locale: SITE_LOCALE,
+    title: "GoScript — YouTube Script Generator Built on Proven Video Patterns",
     description: SITE_DESCRIPTION,
     url: SITE_URL,
+    images: [
+      {
+        url: "/hero-script-generator.png",
+        width: 1400,
+        height: 913,
+        alt: "GoScript script generator: a channel blueprint beside a generated script outline",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE_NAME,
+    title: "GoScript — YouTube Script Generator Built on Proven Video Patterns",
     description: SITE_DESCRIPTION,
+    images: ["/hero-script-generator.png"],
   },
   robots: {
     index: true,
@@ -79,12 +93,30 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang={SITE_LANG}>
       <head>
         <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
         <link rel="dns-prefetch" href="https://www.clarity.ms" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: SITE_NAME,
+              url: SITE_URL,
+              logo: `${SITE_URL}/icon.png`,
+              description: SITE_DESCRIPTION,
+              areaServed: {
+                "@type": "Country",
+                name: SITE_REGION,
+              },
+              knowsLanguage: SITE_LANG,
+            }),
+          }}
+        />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-VP8MRRX6EM"
           strategy="lazyOnload"

@@ -339,7 +339,7 @@ export const batch265: BlogPost[] = [
         heading: "Kill the overhead light first",
         paragraphs: [
           "Walk through the house and switch off every ceiling fixture before the first take. Mixed color temperatures are the fastest way to make clean walls look sour on camera.",
-          "Replace that light with lamps placed behind or beside you, because a lamp at camera height gives faces shape and keeps the far wall from going grey.",
+          "Replace that light with lamps placed behind or beside you, because a lamp at camera height gives faces shape and keeps the far wall from going gray.",
           "If a room has no lamp, borrow one from the hallway and hide the cord behind the baseboard."
         ]
       },
@@ -365,7 +365,7 @@ export const batch265: BlogPost[] = [
       {
         heading: "Expose for the window, fix the rest later",
         paragraphs: [
-          "Pull the exposure down until the view outside the window has detail, then lift the dark corner with a lamp or a reflector. Trying to save everything at once gives you grey, lifeless walls.",
+          "Pull the exposure down until the view outside the window has detail, then lift the dark corner with a lamp or a reflector. Trying to save everything at once gives you gray, lifeless walls.",
           "A folded piece of white cardboard propped on a stack of books bounces enough light to open a shadow, and it costs nothing."
         ]
       },

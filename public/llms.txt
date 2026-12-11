@@ -5,9 +5,27 @@
 ## Links
 
 - [Home](https://www.goscript.app/)
-- [Blog](https://www.goscript.app/blog)
 - [Pricing](https://www.goscript.app/pricing)
+- [Blog](https://www.goscript.app/blog)
+- [Blog archive](https://www.goscript.app/blog/page/2)
+- [Sign up](https://www.goscript.app/signup)
 
 ## About
 
 GoScript is a web app for YouTube creators and scriptwriters. It deconstructs a channel's highest-performing videos into reusable patterns — hooks, retention curves, structure, and pacing — then generates new video scripts that follow those patterns.
+
+## Plans
+
+- Free: 1 channel, 3 videos, 5 scripts, 10 ideas per month, scripts up to 10 minutes.
+- Starter: $4.99/month — 5 channels, 25 videos, 30 scripts, unlimited ideas, scripts up to 20 minutes.
+- Pro: $19.99/month — 50 channels, 250 videos, 200 scripts, unlimited ideas and blueprints, scripts up to 60 minutes, priority support.
+
+## Topics covered on the blog
+
+Hooks, retention, storytelling, packaging (titles and thumbnails), channel strategy, blueprints, audience research, discovery, Shorts, and the business side of a YouTube channel.
+
+## Crawling
+
+- robots.txt: https://www.goscript.app/robots.txt
+- Sitemap: https://www.goscript.app/sitemap.xml
+- AI crawler policy: https://www.goscript.app/ai.txt

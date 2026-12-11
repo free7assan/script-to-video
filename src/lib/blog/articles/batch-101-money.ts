@@ -327,7 +327,7 @@ export const batch101: BlogPost[] = [
         bullets: [
           "Open dedicated accounts.",
           "Separation makes tax filing and profit visible.",
-          "Handle the grey areas with one rule.",
+          "Handle the gray areas with one rule.",
           "Make the transfer routine automatic.",
         ]
       },
@@ -349,7 +349,7 @@ export const batch101: BlogPost[] = [
         ]
       },
       {
-        heading: "Handle the grey areas",
+        heading: "Handle the gray areas",
         paragraphs: [
           "Some costs are partly personal, like internet, a phone, or a home office. Pick a defensible percentage, apply it consistently, and write down how you calculated it.",
           "Consistency matters more than perfection. A clear, repeated method survives scrutiny. A number that changes every month invites questions you cannot answer."

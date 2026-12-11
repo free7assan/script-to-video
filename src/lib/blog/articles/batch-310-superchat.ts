@@ -165,7 +165,7 @@ export const batch310: BlogPost[] = [
           "Name the supporter, thank them, and return to the topic.",
           "Repetition keeps thank yous fast and predictable.",
           "React to the message content instead of restating it.",
-          "Group small gifts into one shared acknowledgement.",
+          "Group small gifts into one shared acknowledgment.",
           "Match warmth to the gift, not the length of your reply."
         ]
       },
@@ -415,7 +415,7 @@ export const batch310: BlogPost[] = [
       {
         heading: "Grow slowly on purpose",
         paragraphs: [
-          "Resist adding streams until the current ones feel easy. A packed calendar with thin shows burns you out and teaches viewers that any stream might be cancelled.",
+          "Resist adding streams until the current ones feel easy. A packed calendar with thin shows burns you out and teaches viewers that any stream might be canceled.",
           "Add a slot only when the room asks for more. That demand is the signal your schedule has become part of their routine."
         ]
       }

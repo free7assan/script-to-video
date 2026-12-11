@@ -256,7 +256,7 @@ export const batch201: BlogPost[] = [
       {
         heading: "Cover the entrances",
         paragraphs: [
-          "One detail worth prioritising is how people get in and out. Doors, stairs, and gates tell the viewer the geography and set up future movement without extra explanation.",
+          "One detail worth prioritizing is how people get in and out. Doors, stairs, and gates tell the viewer the geography and set up future movement without extra explanation.",
           "When a character later walks through that same entrance, the earlier shot has already done the explaining. That is continuity doing quiet work.",
           "Entrances also give you natural cut points. A door closing is an ending, and a door opening is a beginning, both handed to you by the location itself.",
         ],
@@ -305,14 +305,14 @@ export const batch201: BlogPost[] = [
         paragraphs: [
           "When you have a location you know you will return to, spend extra time there the first visit. Capture several wide angles, a few details, and a couple of moving shots at different times of day if you can.",
           "That upfront effort buys months of use. Later, when the episode needs that place, you have a choice of frames instead of one shot you have already leaned on too hard.",
-          "Treat it as stock footage you shot yourself, shot exactly for your story and your colour.",
+          "Treat it as stock footage you shot yourself, shot exactly for your story and your color.",
         ],
       },
       {
         heading: "Match the reuse to the moment",
         paragraphs: [
           "A clip of a quiet morning street will feel wrong under a tense night scene. Keep notes on the light, the weather, and the mood of each stored shot so you grab the right one.",
-          "Then vary the treatment. A different colour grade, a trim to a different length, or a slight crop can make the same clip read as a fresh image.",
+          "Then vary the treatment. A different color grade, a trim to a different length, or a slight crop can make the same clip read as a fresh image.",
           "A little variation goes a long way. Viewers notice repetition of the exact same frame, not repetition of a location.",
         ],
       },
@@ -563,7 +563,7 @@ export const batch201: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Matching weather and time means the establishing shot has to agree with the scene it opens. If the wide shows bright sun and the closeup has rainy grey light, the viewer feels the seam even if they never name it.",
+          "Matching weather and time means the establishing shot has to agree with the scene it opens. If the wide shows bright sun and the closeup has rainy gray light, the viewer feels the seam even if they never name it.",
           "Consistency is invisible when you get it right and jarring when you do not.",
           "This is one of the few places where the audience is stricter than the filmmaker. Weather is something everyone reads without effort, so they catch a mismatch immediately.",
         ],
@@ -592,14 +592,14 @@ export const batch201: BlogPost[] = [
         heading: "Plan around the golden hours",
         paragraphs: [
           "The two hours after sunrise and before sunset give you warm, soft light that is easy to match and flattering to almost any location.",
-          "If a scene is important, schedule its establishing shot in that window. You will spend less time correcting colour and more time shooting.",
+          "If a scene is important, schedule its establishing shot in that window. You will spend less time correcting color and more time shooting.",
           "Midday is the hardest light to match because shadows are short and harsh, and they change fast as the sun moves.",
         ],
       },
       {
         heading: "Grading helps only so far",
         paragraphs: [
-          "You can nudge colour to hide small differences in light. You cannot turn noon into night without the image going strange.",
+          "You can nudge color to hide small differences in light. You cannot turn noon into night without the image going strange.",
           "So get the conditions right at the source. Grading is for polish, not for rescuing footage shot under the wrong sky.",
           "When you do grade, match the wide to the closeups first, then adjust the whole scene together. Fixing one clip in isolation creates a new mismatch somewhere else.",
         ],

@@ -224,7 +224,7 @@ export const batch344: BlogPost[] = [
         paragraphs: [
           "Odd numbers and the number seven get repeated advice online, and none of it matters if the count feels arbitrary next to your topic. What matters is that the figure matches how many real options exist. A number the topic can support reads as confident, and a number larger than the topic reads as padded.",
           "Seven mistakes that new editors make reads honest. Fifteen mistakes feels padded unless you genuinely have fifteen, and viewers can smell padding in the title before they ever press play. The title is where trust starts, and it is where trust can end.",
-          "Round numbers also invite scepticism. Ten and twenty are fine when the material supports them, but an unearned round number tells a careful viewer the list was built backwards."
+          "Round numbers also invite skepticism. Ten and twenty are fine when the material supports them, but an unearned round number tells a careful viewer the list was built backwards."
         ]
       },
       {
@@ -356,7 +356,7 @@ export const batch344: BlogPost[] = [
         paragraphs: [
           "A straight top ten with one winner forces a verdict and gives viewers a single target to aim at. It produces loud comment sections because everyone has a different number one. The clarity of a single winner is exactly what makes the argument so easy to have.",
           "A tier list spreads the fight across several rows, so viewers dispute placement instead of only the top spot. It keeps an argument alive longer because there are more places to poke at it. Each row becomes its own small debate.",
-          "A versus list, where two favourites face off, narrows everything to one clean question. It works best when both sides already have fans who will show up to defend them."
+          "A versus list, where two favorites face off, narrows everything to one clean question. It works best when both sides already have fans who will show up to defend them."
         ]
       },
       {
@@ -365,7 +365,7 @@ export const batch344: BlogPost[] = [
       {
         heading: "Keep your criteria visible",
         paragraphs: [
-          "Debate curdles into annoyance when viewers cannot tell what you were measuring. State the criteria once, early, so the argument stays about your judgement rather than about missing information. Hidden criteria make any ranking look arbitrary, even a careful one.",
+          "Debate curdles into annoyance when viewers cannot tell what you were measuring. State the criteria once, early, so the argument stays about your judgment rather than about missing information. Hidden criteria make any ranking look arbitrary, even a careful one.",
           "Criteria also shield you from the harshest replies. A viewer can still say the ranking is wrong, but they have to argue with your stated basis, which makes for a much better conversation. You are not defending your taste, you are defending a rule you set.",
           "Pick criteria that are easy to repeat. If the rule takes a minute to explain, viewers will not use it when they argue in the comments, and the thread drifts into noise."
         ]
@@ -487,7 +487,7 @@ export const batch344: BlogPost[] = [
         heading: "Give every entry the same skeleton",
         paragraphs: [
           "Name the item, say why it matters, give one piece of evidence, then move on. When every entry follows those four steps, the viewer learns the rhythm and stops bracing for surprises. Predictable structure is what lets the content carry the interest.",
-          "Consistency does not mean identical length. A few entries can run longer when they deserve it, as long as the shape of each entry stays recognisable from one to the next. The shape is the promise, and the length is the room you allow it.",
+          "Consistency does not mean identical length. A few entries can run longer when they deserve it, as long as the shape of each entry stays recognizable from one to the next. The shape is the promise, and the length is the room you allow it.",
           "The skeleton also makes editing easier. When each entry has the same parts, you can compare them side by side and spot the ones that are carrying too little or saying too much."
         ]
       },

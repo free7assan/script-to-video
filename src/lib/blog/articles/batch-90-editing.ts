@@ -122,7 +122,7 @@ export const batch90: BlogPost[] = [
           "Green skews toward illness or envy, which is why it haunts institutional settings.",
           "Yellow grabs attention fast and turns anxious when it leans acid.",
           "Red reads as passion and urgency, and it pulls the eye harder than any other hue.",
-          "Desaturated blue grey has become shorthand for cold thrillers, so it now feels familiar rather than fresh.",
+          "Desaturated blue gray has become shorthand for cold thrillers, so it now feels familiar rather than fresh.",
         ],
       },
       {
@@ -161,13 +161,13 @@ export const batch90: BlogPost[] = [
         paragraphs: [
           "A LUT is a lookup table, a saved math recipe that remaps one set of colors to another. It is a starting point, not a finished look, and treating it as the finished look is where most projects go wrong.",
           "Most editors use two kinds. A technical LUT converts flat log footage into a normal image. A creative LUT imitates a film stock or a specific mood.",
-          "They solve different problems, so mixing them up creates confusion. One restores reality, the other interprets it. The names in the file often give it away, since LUTs labelled with a camera model and log profile are technical, while ones named after a film or a mood are creative.",
+          "They solve different problems, so mixing them up creates confusion. One restores reality, the other interprets it. The names in the file often give it away, since LUTs labeled with a camera model and log profile are technical, while ones named after a film or a mood are creative.",
         ],
       },
       {
         heading: "Technical LUTs do the boring part",
         paragraphs: [
-          "Camera log profiles record a wide range of brightness so you keep detail in highlights and shadows. That footage looks washed out and grey straight off the card, which is completely normal.",
+          "Camera log profiles record a wide range of brightness so you keep detail in highlights and shadows. That footage looks washed out and gray straight off the card, which is completely normal.",
           "A technical LUT maps that flat signal back into a space your monitor can show honestly. Get this step right and everything after it becomes easier to judge.",
           "If you use the wrong conversion, skin and sky land in the wrong place and no creative grade can fix it. Match the LUT to the exact log profile your camera recorded. Different cameras need different conversions, so the same file rarely works across a mixed shoot.",
         ],
@@ -239,7 +239,7 @@ export const batch90: BlogPost[] = [
         heading: "Contrast is a shape, not a slider",
         paragraphs: [
           "Real contrast is about where you place the midpoint. Move it and you decide which tones read as shadow and which read as light.",
-          "Crushing the blacks adds punch, but do it everywhere and detail vanishes in the dark. Lifting the shadows softens the image, yet go too far and everything turns grey and flat.",
+          "Crushing the blacks adds punch, but do it everywhere and detail vanishes in the dark. Lifting the shadows softens the image, yet go too far and everything turns gray and flat.",
           "I look at the histogram before I decide. If the data already hugs both ends, adding contrast just clips the edges and destroys information the camera captured. Once that detail is gone, no slider brings it back, which is why I protect the ends and shape the middle.",
         ],
       },
@@ -391,7 +391,7 @@ export const batch90: BlogPost[] = [
         heading: "Pick one dominant hue",
         paragraphs: [
           "The eye cannot settle on four competing colors. Choose one hue to carry the thumbnail and let the rest stay quiet.",
-          "Red and orange tend to cut through a feed full of blue and grey. Notice what your competitors use, then go somewhere else on purpose.",
+          "Red and orange tend to cut through a feed full of blue and gray. Notice what your competitors use, then go somewhere else on purpose.",
           "Consistency across your channel also helps. If regular viewers learn your palette, they recognize new uploads without reading a single word. That recognition is quiet branding.",
         ],
       },
@@ -620,7 +620,7 @@ export const batch90: BlogPost[] = [
         paragraphs: [
           "Text over video fails far more often from weak contrast than from an odd color. Light text on a light background disappears no matter how pretty the palette is.",
           "Check the luminance difference between your text and the frame behind it. If they sit close in brightness, the words will vanish on a small screen.",
-          "A safe rule is to keep a clear gap in brightness between text and background, then use color only to reinforce what contrast already did. Grey text on a mid grey bar is the classic failure, because it looks tasteful in the edit and disappears on a phone in daylight.",
+          "A safe rule is to keep a clear gap in brightness between text and background, then use color only to reinforce what contrast already did. Gray text on a mid gray bar is the classic failure, because it looks tasteful in the edit and disappears on a phone in daylight.",
         ],
       },
       {
@@ -633,7 +633,7 @@ export const batch90: BlogPost[] = [
         bullets: [
           "Add a shape or label anywhere color alone signals meaning.",
           "Run subtitles over a subtle shadow or bar rather than trusting the footage.",
-          "Test your grade in greyscale to see what survives without hue.",
+          "Test your grade in grayscale to see what survives without hue.",
           "Keep essential text away from moving backgrounds that shift brightness.",
         ],
       },
@@ -658,7 +658,7 @@ export const batch90: BlogPost[] = [
           "Never let color be the only cue for a piece of information.",
           "Back up every hue with a shape, label, or position.",
           "Check luminance contrast on any text that sits over footage.",
-          "Preview in greyscale to catch meaning that depends on color alone.",
+          "Preview in grayscale to catch meaning that depends on color alone.",
         ],
       },
     ],

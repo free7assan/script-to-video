@@ -102,7 +102,7 @@ export const batch222: BlogPost[] = [
           "Set a raw file policy, since handing over source footage is a separate cost.",
           "Name the platform and the format for each piece so scope cannot drift.",
           "State the response window you need before a shoot date is locked.",
-          "Add a kill fee for work cancelled after you have started."
+          "Add a kill fee for work canceled after you have started."
         ]
       },
       {

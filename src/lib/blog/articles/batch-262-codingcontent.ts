@@ -22,7 +22,7 @@ export const batch262: BlogPost[] = [
       {
         heading: "Match your editor theme to the platform",
         paragraphs: [
-          "Most viewers watch on phones in bright rooms. A dark editor with low contrast turns your code into a grey smear. Pick a theme with strong contrast, then open the recording on your own phone before you commit to a full video.",
+          "Most viewers watch on phones in bright rooms. A dark editor with low contrast turns your code into a gray smear. Pick a theme with strong contrast, then open the recording on your own phone before you commit to a full video.",
           "Font size matters more than most people admit. If a line is comfortable to read at arm's length on a laptop, it is probably too small for a phone. Bump it up until the text feels almost comically large to you, because the compression on streaming platforms will shrink it again."
         ]
       },

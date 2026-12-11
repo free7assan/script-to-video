@@ -181,7 +181,7 @@ export const batch164: BlogPost[] = [
         heading: "When life breaks the plan",
         paragraphs: [
           "Something will come up. A family thing, a work trip, a week where you have nothing left. Announce it early, keep it short, and come back on your normal days.",
-          "Cancelling once is fine. Cancelling without a word teaches people not to count on you, and that habit is hard to reverse once it sets in.",
+          "Canceling once is fine. Canceling without a word teaches people not to count on you, and that habit is hard to reverse once it sets in.",
         ],
       },
       {

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Sparkles, Target } from "lucide-react";
 import { BlogCard } from "@/components/blog/BlogCard";
-import { formatPostDate, getAllSlugs, getPost, getRelatedPosts } from "@/lib/blog/posts";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { formatPostDate, getAllSlugs, getCanonicalSlug, getPost, getRelatedPosts } from "@/lib/blog/posts";
+import { SITE_LANG, SITE_LOCALE, SITE_NAME, SITE_REGION, SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -23,13 +23,17 @@ export async function generateMetadata({
       robots: { index: false, follow: false },
     };
   }
-  const url = `/blog/${post.slug}`;
+  const url = `/blog/${getCanonicalSlug(post.slug)}`;
   return {
     title: `${post.title} — GoScript Blog`,
     description: post.excerpt,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      languages: { "en-US": url, "x-default": url },
+    },
     openGraph: {
       type: "article",
+      locale: SITE_LOCALE,
       title: post.title,
       description: post.excerpt,
       url,
@@ -51,6 +55,9 @@ export default async function BlogArticlePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const canonical = getCanonicalSlug(slug);
+  if (canonical !== slug) permanentRedirect(`/blog/${canonical}`);
+
   const post = getPost(slug);
   if (!post) notFound();
 
@@ -78,6 +85,11 @@ export default async function BlogArticlePage({
         },
         mainEntityOfPage: { "@type": "WebPage", "@id": articleUrl },
         url: articleUrl,
+        inLanguage: SITE_LANG,
+        contentLocation: {
+          "@type": "Country",
+          name: SITE_REGION,
+        },
         keywords: post.tags.join(", "),
         articleSection: post.tags[0],
       },

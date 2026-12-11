@@ -438,7 +438,7 @@ export const batch100: BlogPost[] = [
       {
         heading: "Tie perks to retention",
         paragraphs: [
-          "If you offer a paid tier, find the one perk that keeps people. Often it is a small thing like early access, not a big archive. Ask cancelled members what they missed, and you will learn more than any survey ever tells you.",
+          "If you offer a paid tier, find the one perk that keeps people. Often it is a small thing like early access, not a big archive. Ask canceled members what they missed, and you will learn more than any survey ever tells you.",
           "Test one change at a time. Add a perk, wait a full billing cycle, then read churn. Changing three things at once tells you nothing. Slow tests with clean results beat fast guesses every time.",
           "Look at who upgrades and who cancels. Often the two groups want the same thing and only one gets it. Fix that gap and retention improves without adding a single new feature."
         ]
@@ -454,7 +454,7 @@ export const batch100: BlogPost[] = [
       {
         heading: "Key takeaways",
         bullets: [
-          "Track new, cancelled, and net subscriber change.",
+          "Track new, canceled, and net subscriber change.",
           "Separate payment failures from real cancellations.",
           "Watch average revenue per subscriber and lifetime value.",
           "Test one retention perk per billing cycle."

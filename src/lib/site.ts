@@ -15,6 +15,12 @@ export const SITE_URL = resolveSiteUrl();
 
 export const SITE_NAME = "GoScript";
 
+/** Primary market: United States. Drives lang, hreflang, og:locale and schema. */
+export const SITE_LANG = "en-US";
+export const SITE_LOCALE = "en_US";
+export const SITE_REGION = "United States";
+export const SITE_COUNTRY_CODE = "US";
+
 export const SITE_DESCRIPTION =
   "Analyze YouTube channels, extract their script methodology, and write videos built on patterns that actually work.";
 

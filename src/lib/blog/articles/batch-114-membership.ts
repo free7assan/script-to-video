@@ -351,7 +351,7 @@ export const batch114: BlogPost[] = [
   },
   {
     slug: "membership-retention-tactics",
-    title: "Practical Ways to Keep Members From Cancelling",
+    title: "Practical Ways to Keep Members From Canceling",
     excerpt: "Retention costs less than recruiting, so small habits that make members feel seen matter more than any single perk you can add over the long run.",
     date: "2027-11-16",
     author: { name: "GoScript Team", role: "Craft" },

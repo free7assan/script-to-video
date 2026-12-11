@@ -236,7 +236,7 @@ export const batch25: BlogPost[] = [
       {
         paragraphs: [
           "Titles and thumbnails do not compete for attention, they combine. The pairing decides whether someone clicks. So the useful test is the pair, not the title alone, and not the thumbnail alone.",
-          "I learned this the hard way after a thumbnail change lifted CTR while a simultaneous title change quietly cancelled it. Testing them apart made both results unreadable.",
+          "I learned this the hard way after a thumbnail change lifted CTR while a simultaneous title change quietly canceled it. Testing them apart made both results unreadable.",
         ],
       },
       {

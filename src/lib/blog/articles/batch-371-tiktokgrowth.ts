@@ -78,7 +78,7 @@ export const batch371: BlogPost[] = [
         heading: "Pick one idea per clip",
         paragraphs: [
           "A twenty minute video usually holds five or six separate ideas. Those ideas are the raw material for a month of short videos. Pull each one out, give it a hook, and let it stand alone instead of squeezing the whole video into sixty seconds.",
-          "When you try to summarise everything, you end up with a trailer that explains nothing. One idea per clip keeps the message sharp and gives the viewer something they can finish.",
+          "When you try to summarize everything, you end up with a trailer that explains nothing. One idea per clip keeps the message sharp and gives the viewer something they can finish.",
           "Name the clips as you edit the long video. A short note like the tip about lighting or the story about the first client is enough to find the moment later without scrubbing the whole timeline again.",
         ],
       },
@@ -96,7 +96,7 @@ export const batch371: BlogPost[] = [
       {
         heading: "Match the format to the moment",
         paragraphs: [
-          "Vertical framing, large captions, and a tighter pace are the baseline for TikTok. If your footage was shot horizontally, the crop has to keep the subject centred rather than cutting off faces or hands.",
+          "Vertical framing, large captions, and a tighter pace are the baseline for TikTok. If your footage was shot horizontally, the crop has to keep the subject centered rather than cutting off faces or hands.",
           "Length is part of the format. A clip that runs forty five seconds with no dead space beats a two minute clip with a slow middle, even when the two minute version was the original.",
           "Add captions again for the new video. The captions you burned into the long version are often too small and too fast for a phone, so rebuild them for the short format.",
         ],
@@ -381,7 +381,7 @@ export const batch371: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "TikTok analytics get clearer once you know which numbers actually matter. Watch time, completion, and shares tell you how a video performed, while view count mostly tells you how far it travelled.",
+          "TikTok analytics get clearer once you know which numbers actually matter. Watch time, completion, and shares tell you how a video performed, while view count mostly tells you how far it traveled.",
           "Many creators look at the biggest number and stop there. The view count says what happened, but the retention graph says why, and the why is what you can repeat.",
         ],
       },
@@ -396,7 +396,7 @@ export const batch371: BlogPost[] = [
       {
         heading: "Separate reach from response",
         paragraphs: [
-          "Views tell you how far the video travelled. Likes, comments, and shares tell you how people reacted once they arrived. High views with low engagement means the hook worked and the body did not.",
+          "Views tell you how far the video traveled. Likes, comments, and shares tell you how people reacted once they arrived. High views with low engagement means the hook worked and the body did not.",
           "Watch how shares move. When people pass a clip along, the feed sees a strong signal and pushes it further, which is why a useful or funny video can outrun a polished one.",
         ],
       },
@@ -458,7 +458,7 @@ export const batch371: BlogPost[] = [
         heading: "Use text to say the point, not the whole script",
         paragraphs: [
           "On screen text works best when it carries the key idea rather than every word you say. A short phrase that names the point beats a paragraph that competes with your voice.",
-          "Highlight the important words so the eye knows where to land. Size, colour, and a quick reveal all help, as long as they do not turn reading into work.",
+          "Highlight the important words so the eye knows where to land. Size, color, and a quick reveal all help, as long as they do not turn reading into work.",
         ],
       },
       {
@@ -478,7 +478,7 @@ export const batch371: BlogPost[] = [
           "Caption every spoken line and fix the automatic errors.",
           "Put the key idea on screen rather than the full script.",
           "Keep text away from the buttons and the caption bar.",
-          "Use size and colour to guide the eye to the important words.",
+          "Use size and color to guide the eye to the important words.",
           "Preview on a phone before you publish.",
         ],
       },
@@ -504,7 +504,7 @@ export const batch371: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Sound choices shape TikTok growth more than most creators admit. A trending audio can carry a clip further because the platform and the audience already recognise it, but a sound that fights your message hurts more than it helps.",
+          "Sound choices shape TikTok growth more than most creators admit. A trending audio can carry a clip further because the platform and the audience already recognize it, but a sound that fights your message hurts more than it helps.",
           "The right sound does one of two jobs. It either rides an existing trend or it supports your own voice, and choosing the wrong job for the moment is where clips go wrong.",
         ],
       },

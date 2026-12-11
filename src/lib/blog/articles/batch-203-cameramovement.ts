@@ -52,7 +52,7 @@ export const batch203: BlogPost[] = [
           "Land the move on a subject that earns the journey.",
           "Use slow starts and eased stops so the motion feels human.",
           "Keep the pivot steady, since a wobbling axis ruins a clean pan.",
-          "Practise the move several times before the camera is rolling."
+          "Practice the move several times before the camera is rolling."
         ]
       }
     ]
@@ -71,7 +71,7 @@ export const batch203: BlogPost[] = [
       {
         paragraphs: [
           "A dolly moves the whole camera through space, while a slider does the same thing over a shorter distance. Both create parallax, where foreground and background shift at different rates, and that shift is what sells depth.",
-          "This is why a travelling camera feels different from a zoom. Pushing the lens closer changes magnification, but moving the camera changes the relationship between everything in the frame."
+          "This is why a traveling camera feels different from a zoom. Pushing the lens closer changes magnification, but moving the camera changes the relationship between everything in the frame."
         ]
       },
       {
@@ -180,7 +180,7 @@ export const batch203: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "A gimbal holds the camera level and smooths out the operator, which makes long travelling shots easy to film. That convenience hides a trap, because a smooth move with no reason still looks empty.",
+          "A gimbal holds the camera level and smooths out the operator, which makes long traveling shots easy to film. That convenience hides a trap, because a smooth move with no reason still looks empty.",
           "The tool solves one problem, which is shaky hands. It does not decide where the camera should go or why the audience should follow it."
         ]
       },
@@ -315,7 +315,7 @@ export const batch203: BlogPost[] = [
         heading: "Warning signs in your edit",
         bullets: [
           "You feel seasick after watching a full sequence.",
-          "The subject keeps sliding off centre during dialogue.",
+          "The subject keeps sliding off center during dialogue.",
           "Two movements fight for attention in the same beat.",
           "You cut a move short because it never resolved."
         ]
@@ -511,7 +511,7 @@ export const batch203: BlogPost[] = [
       {
         paragraphs: [
           "Smooth camera movement comes from your body long before it comes from your gear. No stabiliser can fully fix an operator who has not trained the basic movements.",
-          "The good news is that you do not need a full crew or a location to practise. A few short drills at home will build the control you need on set."
+          "The good news is that you do not need a full crew or a location to practice. A few short drills at home will build the control you need on set."
         ]
       },
       {
@@ -527,7 +527,7 @@ export const batch203: BlogPost[] = [
       {
         heading: "Drills you can run anywhere",
         paragraphs: [
-          "Follow a moving object around the room and keep it perfectly centred. Then walk a straight line while holding the frame level, and finally track a slow orbit around a still subject.",
+          "Follow a moving object around the room and keep it perfectly centered. Then walk a straight line while holding the frame level, and finally track a slow orbit around a still subject.",
           "Record every drill and watch it back. Your eye will catch the bumps your hands did not feel in the moment."
         ]
       },
@@ -545,7 +545,7 @@ export const batch203: BlogPost[] = [
         bullets: [
           "Train your body before you blame your equipment.",
           "Repeat one move until it becomes automatic.",
-          "Practise for short, focused sessions every day.",
+          "Practice for short, focused sessions every day.",
           "Film your drills and review them for hidden bumps.",
           "Keep a light grip and exhale into each movement."
         ]

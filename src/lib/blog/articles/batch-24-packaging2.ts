@@ -573,7 +573,7 @@ export const batch24: BlogPost[] = [
         heading: "Key takeaways",
         bullets: [
           "Contrast is a structure, not a filter.",
-          "Squint and greyscale to test whether the subject reads.",
+          "Squint and grayscale to test whether the subject reads.",
           "Check that text is not the only signal; pair color with shape.",
           "Keep accent brightness consistent across covers.",
         ]
@@ -589,7 +589,7 @@ export const batch24: BlogPost[] = [
         heading: "Practical checks before you export",
         bullets: [
           "Squint at the cover. If the subject disappears into the background, contrast is too low.",
-          "Greyscale the image. If it still reads, the design does not depend on color alone.",
+          "Grayscale the image. If it still reads, the design does not depend on color alone.",
           "View it on a phone outdoors or at half brightness. This is closer to real viewing than your monitor at full.",
           "Check that text is not the only signal. Pair urgent color with a shape or arrow so meaning survives without hue.",
           "Keep the accent color consistent in brightness across covers so recognition does not depend on a single shade.",
@@ -607,7 +607,7 @@ export const batch24: BlogPost[] = [
       },
       {
         paragraphs: [
-          "Test the next five covers with the greyscale and squint checks. It takes two minutes per cover and catches the failures that analytics will only reveal weeks later. Contrast is the quietest part of thumbnail design and often the difference between a cover that gets seen and one that gets skipped.",
+          "Test the next five covers with the grayscale and squint checks. It takes two minutes per cover and catches the failures that analytics will only reveal weeks later. Contrast is the quietest part of thumbnail design and often the difference between a cover that gets seen and one that gets skipped.",
         ],
       },
     ],

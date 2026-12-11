@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Hash, Tag as TagIcon } from "lucide-react";
 import { BlogList } from "@/components/blog/BlogList";
 import { getAllTags, getPostsByTag, toPostSummary } from "@/lib/blog/posts";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_LOCALE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
   return getAllTags().map((tag) => ({ tag: encodeURIComponent(tag) }));
@@ -26,8 +26,21 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: { canonical: `/blog/tag/${encodeURIComponent(decoded)}` },
-    openGraph: { type: "website", title, description, url: `/blog/tag/${encodeURIComponent(decoded)}` },
+    alternates: {
+      canonical: `/blog/tag/${encodeURIComponent(decoded)}`,
+      languages: {
+        "en-US": `/blog/tag/${encodeURIComponent(decoded)}`,
+        "x-default": `/blog/tag/${encodeURIComponent(decoded)}`,
+      },
+    },
+    robots: count < 3 ? { index: false, follow: true } : { index: true, follow: true },
+    openGraph: {
+      type: "website",
+      locale: SITE_LOCALE,
+      title,
+      description,
+      url: `/blog/tag/${encodeURIComponent(decoded)}`,
+    },
   };
 }
 

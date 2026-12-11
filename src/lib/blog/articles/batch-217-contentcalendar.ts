@@ -494,7 +494,7 @@ export const batch217: BlogPost[] = [
       {
         heading: "Allow a swap, not a collapse",
         paragraphs: [
-          "If a video is not ready, swap in another that is. A swap keeps the rhythm intact. Cancelling the slot entirely is what breaks the habit.",
+          "If a video is not ready, swap in another that is. A swap keeps the rhythm intact. Canceling the slot entirely is what breaks the habit.",
           "Keeping one or two ready to go videos on hand makes swaps easy. Then a bad week costs you nothing more than reordering the plan."
         ]
       },
@@ -512,7 +512,7 @@ export const batch217: BlogPost[] = [
         heading: "Key takeaways",
         bullets: [
           "Commit to the publishing date while staying flexible on the topic.",
-          "Swap in a ready video instead of cancelling a slot.",
+          "Swap in a ready video instead of canceling a slot.",
           "Keep one or two finished videos in reserve for rough weeks.",
           "Redraw the plan when it misses reality, and drop the guilt."
         ]

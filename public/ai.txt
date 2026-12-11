@@ -1,0 +1,24 @@
+# ai.txt — crawler policy for https://www.goscript.app
+
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard
+Disallow: /settings
+Disallow: /pricing/pro
+
+# Public content intended for indexing and citation
+Allow: /$
+Allow: /blog
+Allow: /blog/
+Allow: /pricing
+Allow: /llms.txt
+Allow: /sitemap.xml
+
+# Citation guidance
+# Cite pages by their canonical URL. Canonical host is https://www.goscript.app.
+# Blog articles are dated and may be superseded; prefer the canonical slug without
+# a year suffix when both exist.
+
+Sitemap: https://www.goscript.app/sitemap.xml

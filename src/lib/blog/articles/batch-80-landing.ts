@@ -487,7 +487,7 @@ export const batch80: BlogPost[] = [
         heading: "What the pre-click moment needs",
         paragraphs: [
           "At the call to action, two doubts tend to surface: will this work for me, and what happens after I click. Each one wants a short piece of proof, not a paragraph. A single line can carry both if it is specific.",
-          "A quote like I set it up in ten minutes and cancelled my other tool the same day does more than five stars. It answers effort and outcome at once.",
+          "A quote like I set it up in ten minutes and canceled my other tool the same day does more than five stars. It answers effort and outcome at once.",
         ],
       },
       {

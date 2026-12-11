@@ -142,7 +142,7 @@ export const batch157: BlogPost[] = [
         paragraphs: [
           "Show the axis, then the bars, then the highlight. Stacking those three moves on the same beat makes the eye guess which part matters.",
           "If a chart needs to compare two moments, animate the shift between them. Send the old bar down as the new one rises, so the change is the thing the viewer sees.",
-          "Colour one series. Everything else stays neutral or grey. A rainbow of lines tells the viewer all eight categories carry the same weight, which is rarely true.",
+          "Color one series. Everything else stays neutral or gray. A rainbow of lines tells the viewer all eight categories carry the same weight, which is rarely true.",
         ],
       },
       {
@@ -159,7 +159,7 @@ export const batch157: BlogPost[] = [
       {
         heading: "Tools and habits",
         paragraphs: [
-          "Build a chart template once and reuse it. Consistent axes, consistent type, and consistent colour make a whole series of charts feel like one voice.",
+          "Build a chart template once and reuse it. Consistent axes, consistent type, and consistent color make a whole series of charts feel like one voice.",
           "Keep the grid light and the labels close. Thin rules and nearby captions cut the distance the eye travels to make sense of a value.",
           "Export a still frame of every finished chart. A clean PNG of the final state becomes a thumbnail, a slide, and a fallback if the animation ever fails.",
         ],
@@ -169,7 +169,7 @@ export const batch157: BlogPost[] = [
         bullets: [
           "Animate to reveal a value, then hold the frame so it can be read.",
           "Change one thing at a time and keep the transition between two states visible.",
-          "Colour a single series and leave the rest neutral.",
+          "Color a single series and leave the rest neutral.",
           "Round numbers when accuracy allows, since memory prefers clean figures.",
           "Save the final frame of each chart as a reusable still.",
         ],
@@ -306,7 +306,7 @@ export const batch157: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Keeping motion graphics on brand means borrowing the rules you already set: the same type, the same colours, the same motion feel, every single time.",
+          "Keeping motion graphics on brand means borrowing the rules you already set: the same type, the same colors, the same motion feel, every single time.",
           "A brand is a set of promises the viewer can predict. When the animation changes character between videos, the promise wobbles and the channel starts to feel like a different place each week.",
           "The good news is that consistency is cheaper than variety. Once the rules exist, you stop making the same decisions from scratch.",
         ],
@@ -323,17 +323,17 @@ export const batch157: BlogPost[] = [
         quote: "A brand does not live in the logo. It lives in the hundred small decisions you make the same way twice.",
       },
       {
-        heading: "Colour and type carry the most weight",
+        heading: "Color and type carry the most weight",
         paragraphs: [
-          "Pull your motion colours straight from the brand palette and resist adding a new accent for a single animation. A one-off colour trains the viewer to expect it again.",
+          "Pull your motion colors straight from the brand palette and resist adding a new accent for a single animation. A one-off color trains the viewer to expect it again.",
           "Use the brand typeface in motion exactly as you use it in print. A display face stretched to fit a graphic looks like an accident.",
-          "Keep backgrounds consistent too. If your graphics sit on a dark plate, they always sit on a dark plate, so a viewer recognises a GoScript graphic in a crowded feed.",
+          "Keep backgrounds consistent too. If your graphics sit on a dark plate, they always sit on a dark plate, so a viewer recognizes a GoScript graphic in a crowded feed.",
         ],
       },
       {
         heading: "Keep it flexible without breaking it",
         paragraphs: [
-          "Build variation into the rules, not around them. Different lengths and orders of the same moves give you plenty of range while staying recognisable.",
+          "Build variation into the rules, not around them. Different lengths and orders of the same moves give you plenty of range while staying recognizable.",
           "Let a serious video use the same system at a slower pace. The temperament can shift while the ingredients stay fixed.",
           "Review a quarter of work side by side and check whether it feels like one family. If a single piece reads as a stranger, fix that piece rather than widening the rules.",
         ],
@@ -342,7 +342,7 @@ export const batch157: BlogPost[] = [
         heading: "Key takeaways",
         bullets: [
           "Define fixed entrances, exits, and durations and reuse them.",
-          "Draw motion colours and type from the existing brand palette.",
+          "Draw motion colors and type from the existing brand palette.",
           "Keep backgrounds and plates consistent across every video.",
           "Get variation from pacing and order, not from new ingredients.",
           "Audit a batch of work side by side and fix any piece that reads as an outlier.",
@@ -383,7 +383,7 @@ export const batch157: BlogPost[] = [
       {
         heading: "Keep templates editable",
         paragraphs: [
-          "Leave the text editable, the colours on a single control, and the timings obvious. A template that requires a deep dive to change one word will not get used.",
+          "Leave the text editable, the colors on a single control, and the timings obvious. A template that requires a deep dive to change one word will not get used.",
           "Test each template with the longest string you expect. If a name breaks the layout now, it will break it the day you are in a hurry.",
           "Store a preview frame beside each template, so you can choose the right one by sight instead of by memory.",
         ],
@@ -392,7 +392,7 @@ export const batch157: BlogPost[] = [
         heading: "Do not let templates flatten your work",
         paragraphs: [
           "A template should handle the repetitive parts and leave room for the thinking parts. The lower third is reusable, but the decision to use it is still yours.",
-          "Tweak at least one thing per video, whether that is pacing, colour, or position. Small adjustments keep the output from looking stamped out.",
+          "Tweak at least one thing per video, whether that is pacing, color, or position. Small adjustments keep the output from looking stamped out.",
           "Retire templates that no longer fit your style. A library is only useful when everything in it is still current.",
         ],
       },
@@ -400,7 +400,7 @@ export const batch157: BlogPost[] = [
         heading: "Key takeaways",
         bullets: [
           "Build templates for the graphics that appear in most of your videos.",
-          "Keep text editable and colours on a single control.",
+          "Keep text editable and colors on a single control.",
           "Test each template with the longest text you would ever need.",
           "Make one deliberate change per video to avoid a stamped look.",
           "Retire templates that no longer match your current style.",
@@ -500,7 +500,7 @@ export const batch157: BlogPost[] = [
         heading: "Build a small library you trust",
         paragraphs: [
           "Collect a handful of whooshes, impacts, clicks, and risers that match your brand. Twenty careful sounds beat a folder of a thousand random ones.",
-          "Note where each one comes from, since licences matter once a video goes anywhere worth going.",
+          "Note where each one comes from, since licenses matter once a video goes anywhere worth going.",
           "Keep a quiet bed under longer graphics so the scene never feels like a dead room. Room tone does more for polish than any single effect.",
         ],
       },
