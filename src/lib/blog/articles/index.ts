@@ -1068,6 +1068,15 @@ import { batch1077 } from "./batch-1077-transformation-3-0";
 import { batch1078 } from "./batch-1078-equipment-review-3-0";
 import { batch1079 } from "./batch-1079-coaching-business-3-0";
 import { batch1080 } from "./batch-1080-wellness-trends-3-0";
+import { batch1081 } from "./batch-1081-us-local-business";
+import { batch1082 } from "./batch-1082-us-personal-finance";
+import { batch1083 } from "./batch-1083-us-holidays";
+import { batch1084 } from "./batch-1084-us-youtube-monetization";
+import { batch1085 } from "./batch-1085-goscript-product";
+import { batch1086 } from "./batch-1086-goscript-workflow";
+import { batch1087 } from "./batch-1087-goscript-niches";
+import { batch1088 } from "./batch-1088-us-creator-problems";
+import { batch1089 } from "./batch-1089-us-creator-solutions";
 
 export const allPosts = [
   ...batch01,
@@ -2138,4 +2147,13 @@ export const allPosts = [
   ...batch1078,
   ...batch1079,
   ...batch1080,
+  ...batch1081,
+  ...batch1082,
+  ...batch1083,
+  ...batch1084,
+  ...batch1085,
+  ...batch1086,
+  ...batch1087,
+  ...batch1088,
+  ...batch1089,
 ];
